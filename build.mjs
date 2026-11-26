@@ -29,6 +29,9 @@ import { LOCALES, NEUTRAL, Catalog, localizePage, pagePath } from "./i18n.mjs";
 const root = dirname(fileURLToPath(import.meta.url));
 const STORE = "https://apps.microsoft.com/detail/9N96G6H34XCT";
 const LITE_STORE = "https://apps.microsoft.com/detail/9PL2LZN8H36G";
+// One App Store record for the Mac and the iPad; `platform` opens the page on that
+// device's listing.
+const APP_STORE = "https://apps.apple.com/app/id6837759947";
 const SITE = "https://cardz.roderic.dev/";
 
 // The hand-written pages that can be published in another language: each is
@@ -147,6 +150,35 @@ function localVariants(page, language = here) {
 
 /** A Store link that opens the Store's page in the language being built. */
 const store = (url) => (here.locale.store ? `${url}?hl=${here.locale.store}` : url);
+
+/** A badge's own size, read off its SVG, so the page keeps its room before it loads. */
+const badgeSize = new Map();
+function badge(file) {
+  if (!badgeSize.has(file)) {
+    const svg = readFileSync(join(root, "assets/badges", file), "utf8");
+    const [, width, height] = svg.match(/<svg\b[^>]*?\swidth="([\d.]+)"[^>]*?\sheight="([\d.]+)"/);
+    badgeSize.set(file, ` width="${Math.round(width)}" height="${Math.round(height)}"`);
+  }
+  return badgeSize.get(file);
+}
+
+/**
+ * Where to get the app, as the stores' own badges in the language being built:
+ * the Microsoft Store for Windows, the App Store for the Mac and the iPad. Apple and
+ * Microsoft ask for their badge art, not a button of our own. Cardz Lite is Windows
+ * alone, so its page passes `apple: false` and its own Store page.
+ */
+function storeBadges(root, { microsoft = STORE, apple = true } = {}) {
+  const code = here.locale.code;
+  const img = (kind, alt) => `<img src="${root}assets/badges/${kind}-${code}.svg" alt="${alt}"${badge(`${kind}-${code}.svg`)}>`;
+  const links = [`<a href="${store(microsoft)}">${img("microsoft-store", s("badge.microsoft", "Get it from Microsoft"))}</a>`];
+  if (apple)
+    links.push(
+      `<a href="${APP_STORE}?platform=mac">${img("mac-app-store", s("badge.mac", "Download on the Mac App Store"))}</a>`,
+      `<a href="${APP_STORE}?platform=ipad">${img("app-store", s("badge.ipad", "Download on the App Store"))}</a>`
+    );
+  return `<div class="store-badges">${links.join("")}</div>`;
+}
 // A Creative Commons licence's deed, in the reader's language when CC has one.
 // Design files are CC BY 4.0, extra decks CC BY-NC 4.0.
 const DEED = { fr: "deed.fr", pt: "deed.pt-br", es: "deed.es" };
@@ -485,7 +517,7 @@ ${alternates ? `${alternates}\n` : ""}${`${scriptStrings}${offers}${languageScri
     ${
       current === "lite"
         ? `<a class="button button-small" href="${store(LITE_STORE)}">${s("header.get-lite", "Get Cardz Lite")}</a>`
-        : `<a class="button button-small" href="${store(STORE)}">${s("header.get", "Get Cardz")}</a>`
+        : `<a class="button button-small" href="${link("index.html")}#get">${s("header.get", "Get Cardz")}</a>`
     }
   </header>`,
     footer: `  <footer><a class="brand" href="${link("index.html")}"><span aria-hidden="true">✣</span> Cardz</a><p>${s("footer.tagline", "Solitaire, your way.")}</p><div>${NAV.map(
@@ -546,7 +578,7 @@ function extraCta(game, root) {
   const file = game.download.split("/").pop();
   return `      <div class="game-cta">
         <a class="button" href="${root}${game.download}" download><span class="windows-mark" aria-hidden="true">↓</span><span><small>${s("cta.download", "Download")}</small>${escape(file)}</span></a>
-        <small>${s("cta.extra-note", 'Not built into Cardz. Download and open it in <a href="{store}">Cardz</a>.', { store: store(STORE) })}</small>
+        <small>${s("cta.extra-note", 'Not built into Cardz. Download and open it in <a href="{store}">Cardz</a>.', { store: `${root}${here.locale.dir}index.html#get` })}</small>
       </div>`;
 }
 
@@ -746,7 +778,7 @@ ${designSource(page, link)}${
   extra
     ? extraCta(primary, root)
     : `      <div class="game-cta">
-        <a class="button" href="${store(STORE)}"><span class="windows-mark" aria-hidden="true">⊞</span><span><small>${s("cta.play-in", "Play it in")}</small>${s("cta.windows", "Cardz for Windows")}</span></a>
+        ${storeBadges(root)}
         <small>${s("cta.qualities", "No ads, no accounts, fully offline.")}</small>
       </div>`
 }
@@ -835,7 +867,7 @@ ${cards}
       <p>${s("license.decks", 'The downloadable decks may be shared and changed for non-commercial use under <a href="{href}">CC BY-NC 4.0</a>.', { href: deed("by-nc") })}</p>` : ""}
     </section>
     <section class="decks-cta">
-      <a class="button" href="${store(STORE)}"><span class="windows-mark" aria-hidden="true">⊞</span><span><small>${s("cta.store-small", "Get it on the")}</small>${s("cta.store", "Microsoft Store")}</span></a>
+      ${storeBadges(root)}
     </section>
   </main>
 ${footer}
@@ -919,7 +951,7 @@ ${all.filter(isExtra).map(card).join("\n")}
       </div>
     </section>
     <section class="games-cta">
-      <a class="button" href="${store(STORE)}"><span class="windows-mark" aria-hidden="true">⊞</span><span><small>${s("cta.store-small", "Get it on the")}</small>${s("cta.store", "Microsoft Store")}</span></a>
+      ${storeBadges(root)}
       <small>${s("cta.qualities", "No ads, no accounts, fully offline.")}</small>
     </section>
   </main>
@@ -978,12 +1010,15 @@ function versioned(html) {
 
 const rendered = referenceMarkdown(reference);
 const sources = Object.fromEntries(HAND_WRITTEN.map((page) => [page, readFileSync(join(root, `${page}.html`), "utf8")]));
+// A hand-written page sits at its language's root, so its assets are one folder up
+// outside English.
+const pageRoot = () => (here.locale.dir ? "../" : "");
 const regionsOf = {
-  index: () => ({}),
-  lite: () => ({}),
-  sandbox: () => ({}),
+  index: () => ({ "badges-hero": storeBadges(pageRoot()), "badges-final": storeBadges(pageRoot()) }),
+  lite: () => ({ "badges-hero": storeBadges(pageRoot(), { microsoft: LITE_STORE, apple: false }), "badges-final": storeBadges(pageRoot(), { microsoft: LITE_STORE, apple: false }) }),
+  sandbox: () => ({ badges: storeBadges(pageRoot()) }),
   privacy: () => ({}),
-  "make-a-game": () => ({ "reference-toc": tocMarkup(rendered.toc), reference: rendered.html }),
+  "make-a-game": () => ({ "reference-toc": tocMarkup(rendered.toc), reference: rendered.html, badges: storeBadges(pageRoot()) }),
 };
 const currentOf = { index: undefined, lite: "lite", sandbox: "sandbox", privacy: undefined, "make-a-game": "make-a-game" };
 

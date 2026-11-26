@@ -60,7 +60,7 @@
     "text": "Orange signal et noir sur un carton blanc os. Chaque carte affiche son rang en énorme, avec des barres de comptage sur les cartes numérotées et des As inondés de leur couleur, sur une table de pierre pâle."
   },
   "note": {
-    "en": "Cardz also has a High-contrast deck, which follows your Windows setting, and a Colourblind deck with blue hearts and diamonds against black spades and clubs.",
-    "text": "Cardz propose aussi un jeu à contraste élevé, qui suit votre réglage Windows, et un jeu pour daltoniens avec les cœurs et les carreaux en bleu face aux piques et aux trèfles en noir."
+    "en": "Cardz also has a High-contrast deck, which Windows turns on by itself in high-contrast mode, and a Colourblind deck with blue hearts and diamonds against black spades and clubs.",
+    "text": "Cardz propose aussi un jeu à contraste élevé, que Windows active de lui-même en mode contraste élevé, et un jeu pour daltoniens avec les cœurs et les carreaux en bleu face aux piques et aux trèfles en noir."
   }
 }

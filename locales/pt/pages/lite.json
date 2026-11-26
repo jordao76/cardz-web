@@ -12,12 +12,8 @@
     "text": "Paciência.<br><em>Grátis.</em>"
   },
   "hero.lede": {
-    "en": "Cardz Lite is the free edition of Cardz: seven solitaire games and six decks, with hints, scores and statistics.",
-    "text": "O Cardz Lite é a edição gratuita do Cardz: sete jogos de paciência e seis baralhos, com dicas, pontuações e estatísticas."
-  },
-  "cta.store": {
-    "en": "<small>Free from the</small>Microsoft Store",
-    "text": "<small>Grátis na</small>Microsoft Store"
+    "en": "Cardz Lite is the free edition of Cardz for Windows: seven solitaire games and six decks, with hints, scores and statistics.",
+    "text": "O Cardz Lite é a edição gratuita do Cardz para Windows: sete jogos de paciência e seis baralhos, com dicas, pontuações e estatísticas."
   },
   "hero.games": {
     "en": "See the games <span aria-hidden=\"true\">↓</span>",
@@ -190,6 +186,10 @@
   "final.windows": {
     "en": "For Windows 10 and Windows 11",
     "text": "Para Windows 10 e Windows 11"
+  },
+  "final.apple": {
+    "en": "On a Mac or an iPad? There, <a href=\"index.html#get\">Cardz itself is free to start</a>.",
+    "text": "Está num Mac ou num iPad? Lá, <a href=\"index.html#get\">o próprio Cardz é grátis para começar</a>."
   },
   "meta.description": {
     "en": "Cardz Lite is the free edition of Cardz: Klondike, Spider, FreeCell, Yukon, Golf, Tri Peaks and Pyramid, with no ads, no accounts and nothing online.",

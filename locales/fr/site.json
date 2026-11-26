@@ -199,14 +199,6 @@
     "en": "You may share and change it under <a href=\"{href}\">CC BY 4.0</a>.",
     "text": "Vous pouvez le partager et le modifier selon les termes de la licence <a href=\"{href}\">CC BY 4.0</a>."
   },
-  "cta.play-in": {
-    "en": "Play it in",
-    "text": "Jouez-y dans"
-  },
-  "cta.windows": {
-    "en": "Cardz for Windows",
-    "text": "Cardz pour Windows"
-  },
   "cta.qualities": {
     "en": "No ads, no accounts, fully offline.",
     "text": "Sans publicité, sans compte, entièrement hors ligne."
@@ -327,14 +319,6 @@
     "en": "New",
     "text": "Nouveau"
   },
-  "cta.store-small": {
-    "en": "Get it on the",
-    "text": "Disponible sur le"
-  },
-  "cta.store": {
-    "en": "Microsoft Store",
-    "text": "Microsoft Store"
-  },
   "decks.alt": {
     "en": "Three cards from the {name} deck: the back, the King of Spades, and the Ace of Hearts",
     "text": "Trois cartes du jeu {name} : le dos, le Roi de pique et l'As de cœur"
@@ -374,5 +358,17 @@
   "english-only": {
     "en": "This page is only available in English.",
     "text": "Cette page n'existe qu'en anglais."
+  },
+  "badge.microsoft": {
+    "en": "Get it from Microsoft",
+    "text": "Obtenir auprès de Microsoft"
+  },
+  "badge.mac": {
+    "en": "Download on the Mac App Store",
+    "text": "Télécharger dans le Mac App Store"
+  },
+  "badge.ipad": {
+    "en": "Download on the App Store",
+    "text": "Télécharger dans l'App Store"
   }
 }

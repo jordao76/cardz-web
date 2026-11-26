@@ -8,8 +8,8 @@
     "text": "Pular para o conteúdo"
   },
   "hero.eyebrow": {
-    "en": "Solitaire for Windows",
-    "text": "Paciência para Windows"
+    "en": "Solitaire for Windows, Mac and iPad",
+    "text": "Paciência para Windows, Mac e iPad"
   },
   "hero.heading": {
     "en": "Solitaire.<br><em>Your way.</em>",
@@ -19,13 +19,9 @@
     "en": "Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
     "text": "Jogue os clássicos seguindo as regras, desligue as regras quando quiser, ou comece somente com um baralho e invente um jogo só seu."
   },
-  "cta.store": {
-    "en": "<small>Download from the</small>Microsoft Store",
-    "text": "<small>Baixe na</small>Microsoft Store"
-  },
-  "hero.lite": {
-    "en": "Or try Cardz Lite, free <span aria-hidden=\"true\">→</span>",
-    "text": "Ou experimente o Cardz Lite, grátis <span aria-hidden=\"true\">→</span>"
+  "hero.free": {
+    "en": "Free to start on the Mac and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
+    "text": "Grátis para começar no Mac e no iPad. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
   },
   "hero.no-ads": {
     "en": "No ads",
@@ -168,8 +164,8 @@
     "text": "Qualquer entrada"
   },
   "details.input-text": {
-    "en": "Touch, pen, mouse or keyboard.",
-    "text": "Toque, caneta, mouse ou teclado."
+    "en": "Touch, pen, mouse or trackpad, and full keyboard play on Windows and the Mac.",
+    "text": "Toque, caneta, mouse ou trackpad, e jogo completo pelo teclado no Windows e no Mac."
   },
   "details.saves": {
     "en": "Saves as you play",
@@ -192,28 +188,32 @@
     "text": "Acessível"
   },
   "details.accessible-text": {
-    "en": "High contrast, a colourblind-friendly deck, reduced motion, screen-reader narration and full keyboard play.",
-    "text": "Alto contraste, um baralho adequado para daltônicos, movimento reduzido, narração para leitores de tela e jogo completo pelo teclado."
+    "en": "A high-contrast deck, a colourblind-friendly one and reduced motion. On Windows and the Mac, screen-reader narration too.",
+    "text": "Um baralho de alto contraste, outro adequado para daltônicos e movimento reduzido. No Windows e no Mac, também narração para leitores de tela."
   },
   "final.heading": {
     "en": "Deal yourself<br><em>a good hand.</em>",
     "text": "Dê as cartas.<br><em>A mesa é sua.</em>"
   },
-  "final.windows": {
-    "en": "For Windows 10 and Windows 11 · <a href=\"lite.html\">Or try Cardz Lite, free</a>",
-    "text": "Para Windows 10 e Windows 11 · <a href=\"lite.html\">Ou experimente o Cardz Lite, grátis</a>"
+  "final.free": {
+    "en": "On the Mac and the iPad, Cardz is free to start: the seven games of Cardz Lite, and one purchase unlocks the rest. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
+    "text": "No Mac e no iPad, o Cardz é grátis para começar: os sete jogos do Cardz Lite, e uma única compra libera o resto. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
+  },
+  "final.platforms": {
+    "en": "Windows 10 and 11 · macOS 15 and later · iPadOS 17 and later",
+    "text": "Windows 10 e 11 · macOS 15 ou posterior · iPadOS 17 ou posterior"
   },
   "meta.description": {
-    "en": "Cardz is a solitaire collection for Windows. Play the classics by the book, switch the rules off, or make a game of your own. No ads, no accounts, fully offline.",
-    "text": "O Cardz é uma coleção de jogos de paciência para Windows. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu. Sem anúncios, sem contas, totalmente offline."
+    "en": "Cardz is a solitaire collection for Windows, the Mac and the iPad. Play the classics by the book, switch the rules off, or make a game of your own. No ads, no accounts, fully offline.",
+    "text": "O Cardz é uma coleção de jogos de paciência para Windows, Mac e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu. Sem anúncios, sem contas, totalmente offline."
   },
   "meta.og-title": {
     "en": "Cardz — Solitaire, your way",
     "text": "Cardz — Paciência do seu jeito"
   },
   "meta.og-description": {
-    "en": "A solitaire collection for Windows. Play the classics by the book, switch the rules off, or make a game of your own.",
-    "text": "Uma coleção de jogos de paciência para Windows. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu."
+    "en": "A solitaire collection for Windows, the Mac and the iPad. Play the classics by the book, switch the rules off, or make a game of your own.",
+    "text": "Uma coleção de jogos de paciência para Windows, Mac e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu."
   },
   "hero.qualities": {
     "en": "Product qualities",

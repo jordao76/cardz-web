@@ -116,6 +116,12 @@ figure { margin: 0; }
 .feature-grid p { margin: 0; }
 .final-cta, .sandbox-cta { text-align: center; padding: 4rem 1.5rem 5rem; }
 .final-cta > small { display: block; margin-top: 1rem; color: var(--soft); }
+/* Where to get it: the stores' own badges, at one height. */
+.store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.store-badges img { display: block; width: auto; height: 48px; }
+.final-cta .store-badges, .sandbox-cta .store-badges { justify-content: center; margin-top: 1.6rem; }
+.hero-free { flex-basis: 100%; margin: 0; color: var(--soft); }
+.final-free { max-width: 34rem; margin: 1.2rem auto 0; color: var(--soft); }
 footer { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; padding: 2rem var(--gutter); background: var(--felt-deep); color: var(--soft); font-size: .88rem; }
 footer .brand { margin-right: auto; color: var(--ivory); }
 footer p { margin: 0; }

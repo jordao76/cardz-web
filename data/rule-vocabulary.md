@@ -6,7 +6,7 @@ Reference for Cardz `.cardz` game files: cards, board layout, rules, deals, and 
 
 ## Game files
 
-A `.cardz` file is JSON. Double-click it, or use **Import…** in *Your games*, to add it
+A `.cardz` file is JSON. Open it (double-click it, or tap it in Files on the iPad), or use **Import…** in *Your games*, to add it
 to Cardz. It holds either the game object itself or the export wrapper
 `{ "schemaVersion": 1, "setup": { … } }`.
 

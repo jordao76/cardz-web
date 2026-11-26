@@ -44,8 +44,8 @@
     "text": "Ou deixe ligado"
   },
   "basics.lock-text": {
-    "en": "Hold Ctrl as you press the key, or long-press the chip, and the mode stays on until you switch it off.",
-    "text": "Segure Ctrl ao apertar a tecla, ou mantenha o chip pressionado, e o modo fica ligado até você desligá-lo."
+    "en": "Hold Ctrl (⌘ on the Mac) as you press the key, or long-press the chip, and the mode stays on until you switch it off.",
+    "text": "Segure Ctrl (⌘ no Mac) ao apertar a tecla, ou mantenha o chip pressionado, e o modo fica ligado até você desligá-lo."
   },
   "basics.combine": {
     "en": "Combine them",
@@ -168,8 +168,8 @@
     "text": "Corral"
   },
   "corral.text": {
-    "en": "Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip to pick the shape.",
-    "text": "Arraste uma carta de um amontoado sobreposto e as outras se juntam a ela, formando uma pilha, coluna, linha ou leque. Clique com o botão direito no chip para escolher a forma."
+    "en": "Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip, or press and hold it, to pick the shape.",
+    "text": "Arraste uma carta de um amontoado sobreposto e as outras se juntam a ela, formando uma pilha, coluna, linha ou leque. Clique com o botão direito no chip, ou mantenha-o pressionado, para escolher a forma."
   },
   "corral.description": {
     "en": "Watch four overlapping cards gather under the queen of hearts into a squared pile. The seven of clubs touches none of them, so it stays put.",
@@ -272,8 +272,8 @@
     "text": "Depósito"
   },
   "depot.text": {
-    "en": "Choose Depot, then click the felt to stamp a landing spot with no rules: a pile, column, row or fan. Stamp it onto a messy pile and the cards take its shape. Right-click the chip to choose the shape.",
-    "text": "Escolha Depósito e clique no feltro para criar um lugar de pouso sem regras: uma pilha, coluna, linha ou leque. Coloque-o sobre uma pilha bagunçada e as cartas tomam a forma dele. Clique com o botão direito no chip para escolher a forma."
+    "en": "Choose Depot, then click or tap the felt to stamp a landing spot with no rules: a pile, column, row or fan. Stamp it onto a messy pile and the cards take its shape. Right-click the chip, or press and hold it, to choose the shape.",
+    "text": "Escolha Depósito e clique ou toque no feltro para criar um lugar de pouso sem regras: uma pilha, coluna, linha ou leque. Coloque-o sobre uma pilha bagunçada e as cartas tomam a forma dele. Clique com o botão direito no chip, ou mantenha-o pressionado, para escolher a forma."
   },
   "depot.description": {
     "en": "Watch a fan-shaped landing spot drop onto a messy pile, and every card take its shape.",
@@ -330,10 +330,6 @@
   "cta.heading": {
     "en": "What will you<br>do with the deck?",
     "text": "O que você vai<br>fazer com o baralho?"
-  },
-  "cta.store": {
-    "en": "<small>Download from the</small>Microsoft Store",
-    "text": "<small>Baixe na</small>Microsoft Store"
   },
   "meta.description": {
     "en": "Arrange your own card table in Cardz Sandbox. Move cards freely, keep your layout and its deal, and play it again from Your games.",
