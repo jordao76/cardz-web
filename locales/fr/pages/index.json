@@ -196,8 +196,8 @@
     "text": "Distribuez-vous<br><em>une bonne main.</em>"
   },
   "final.free": {
-    "en": "On the Mac and the iPad, Cardz is free to start: the seven games of Cardz Lite, and one purchase unlocks the rest. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
-    "text": "Sur Mac et iPad, Cardz est gratuit pour commencer : les sept jeux de Cardz Lite, et un seul achat débloque le reste. Sur Windows, <a href=\"lite.html\">essayez Cardz Lite, gratuit</a>."
+    "en": "On the Mac and the iPad, Cardz is free to start: the seven games of Cardz Lite, and one purchase unlocks the rest. On the App Store, look for Cardz Solitaire. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
+    "text": "Sur Mac et iPad, Cardz est gratuit pour commencer : les sept jeux de Cardz Lite, et un seul achat débloque le reste. Sur l'App Store, cherchez Cardz Solitaire. Sur Windows, <a href=\"lite.html\">essayez Cardz Lite, gratuit</a>."
   },
   "final.platforms": {
     "en": "Windows 10 and 11 · macOS 15 and later · iPadOS 17 and later",
