@@ -59,6 +59,14 @@
     "en": "Signal orange and black on bone-white stock. Every card wears its rank huge, with tally bars on the number cards and aces flooded in their colour, on a pale stone table.",
     "text": "Naranja señal y negro sobre cartulina blanco hueso. Cada carta lleva su valor enorme, con barras de conteo en las cartas numeradas y ases inundados de su color, sobre una mesa de piedra clara."
   },
+  "whist.blurb": {
+    "en": "The English pattern of the old whist packs: the suicide king, the one-eyed jacks, plain pips in pure red and black, and a dancing jester for each joker, on green baize.",
+    "text": "El patrón inglés de las antiguas barajas de whist: el rey suicida, las sotas tuertas, palos en rojo puro y negro, y un bufón danzante en cada comodín, sobre un tapete verde."
+  },
+  "whist.credit": {
+    "en": "Card art by Dmitry Fomin, from his English-pattern and Atlas decks on Wikimedia Commons. Released into the public domain (CC0 1.0), and so is this deck.",
+    "text": "Ilustraciones de Dmitry Fomin, de sus barajas de patrón inglés y Atlas en Wikimedia Commons. Cedidas al dominio público (CC0 1.0), igual que esta baraja."
+  },
   "note": {
     "en": "Cardz also has a High-contrast deck, which Windows turns on by itself in high-contrast mode, and a Colourblind deck with blue hearts and diamonds against black spades and clubs.",
     "text": "Cardz también tiene una baraja de alto contraste, que Windows activa por sí solo en el modo de alto contraste, y una baraja para daltónicos con corazones y diamantes en azul frente a picas y tréboles en negro."

@@ -348,8 +348,8 @@
     "text": "Barajas ilustradas"
   },
   "license.decks": {
-    "en": "The downloadable decks may be shared and changed for non-commercial use under <a href=\"{href}\">CC BY-NC 4.0</a>.",
-    "text": "Las barajas descargables pueden compartirse y modificarse para uso no comercial, según los términos de la licencia <a href=\"{href}\">CC BY-NC 4.0</a>."
+    "en": "The downloadable decks may be shared and changed for non-commercial use under <a href=\"{href}\">CC BY-NC 4.0</a>, except one whose credit places it in the public domain.",
+    "text": "Las barajas descargables pueden compartirse y modificarse para uso no comercial, según los términos de la licencia <a href=\"{href}\">CC BY-NC 4.0</a>, salvo aquella cuyo crédito la cede al dominio público."
   },
   "header.get-lite": {
     "en": "Get Cardz Lite",

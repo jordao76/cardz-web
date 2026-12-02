@@ -68,5 +68,10 @@
     "file": "mono.webp",
     "width": 595,
     "height": 384
+  },
+  "whist": {
+    "file": "whist.webp",
+    "width": 595,
+    "height": 384
   }
 }

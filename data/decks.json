@@ -71,6 +71,12 @@
       "slug": "mono",
       "name": "Mono",
       "blurb": "Signal orange and black on bone-white stock. Every card wears its rank huge, with tally bars on the number cards and aces flooded in their colour, on a pale stone table."
+    },
+    {
+      "slug": "whist",
+      "name": "Whist",
+      "blurb": "The English pattern of the old whist packs: the suicide king, the one-eyed jacks, plain pips in pure red and black, and a dancing jester for each joker, on green baize.",
+      "credit": "Card art by Dmitry Fomin, from his English-pattern and Atlas decks on Wikimedia Commons. Released into the public domain (CC0 1.0), and so is this deck."
     }
   ],
   "note": "Cardz also has a High-contrast deck, which Windows turns on by itself in high-contrast mode, and a Colourblind deck with blue hearts and diamonds against black spades and clubs."

@@ -864,7 +864,7 @@ ${cards}
     </section>
     <section class="decks-note">
       <p>${escape(d("note", decks.note))}</p>${deckDownloads.decks.length ? `
-      <p>${s("license.decks", 'The downloadable decks may be shared and changed for non-commercial use under <a href="{href}">CC BY-NC 4.0</a>.', { href: deed("by-nc") })}</p>` : ""}
+      <p>${s("license.decks", 'The downloadable decks may be shared and changed for non-commercial use under <a href="{href}">CC BY-NC 4.0</a>, except one whose credit places it in the public domain.', { href: deed("by-nc") })}</p>` : ""}
     </section>
     <section class="decks-cta">
       ${storeBadges(root)}

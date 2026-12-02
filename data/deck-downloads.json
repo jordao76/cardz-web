@@ -16,6 +16,14 @@
       "version": "1.0.0",
       "file": "decks/mono.cardzdeck",
       "bytes": 155175
+    },
+    {
+      "slug": "whist",
+      "name": "Whist",
+      "author": "Dmitry Fomin (faces), Cardz",
+      "version": "1.0.0",
+      "file": "decks/whist.cardzdeck",
+      "bytes": 2158289
     }
   ]
 }
