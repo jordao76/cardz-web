@@ -67,6 +67,14 @@
     "en": "Card art by Dmitry Fomin, from his English-pattern and Atlas decks on Wikimedia Commons, with the Ace of Spades and the jokers' lettering by Loren Osborn. Released into the public domain (CC0 1.0).",
     "text": "Illustrations de Dmitry Fomin, tirées de ses jeux au portrait anglais et Atlas sur Wikimedia Commons, avec l'As de pique et le lettrage des jokers de Loren Osborn. Placées dans le domaine public (CC0 1.0)."
   },
+  "pocket.blurb": {
+    "en": "Made to read at a glance on a small screen or a crowded table: every card wears a big rank and suit side by side across the top, the number cards one large suit, and the courts a portrait from the English pattern, on green baize.",
+    "text": "Fait pour se lire d'un coup d'œil sur un petit écran ou une table chargée : chaque carte porte un grand rang et son enseigne côte à côte en haut, les cartes numérotées une seule grande enseigne, et les figures un buste tiré du portrait anglais, sur un tapis de feutre vert."
+  },
+  "pocket.credit": {
+    "en": "Suits and court portraits from Dmitry Fomin's English-pattern and Atlas decks on Wikimedia Commons, released into the public domain (CC0 1.0). Ranks set in Inter, by The Inter Project Authors, under the SIL Open Font License.",
+    "text": "Enseignes et bustes tirés des jeux au portrait anglais et Atlas de Dmitry Fomin sur Wikimedia Commons, placés dans le domaine public (CC0 1.0). Rangs composés en Inter, de The Inter Project Authors, sous licence SIL Open Font License."
+  },
   "note": {
     "en": "Cardz also has a High-contrast deck, which Windows turns on by itself in high-contrast mode, and a Colourblind deck with blue hearts and diamonds against black spades and clubs.",
     "text": "Cardz propose aussi un jeu à contraste élevé, que Windows active de lui-même en mode contraste élevé, et un jeu pour daltoniens avec les cœurs et les carreaux en bleu face aux piques et aux trèfles en noir."

@@ -18,6 +18,14 @@
       "bytes": 155175
     },
     {
+      "slug": "pocket",
+      "name": "Pocket",
+      "author": "Dmitry Fomin, Cardz",
+      "version": "1.0.0",
+      "file": "decks/pocket.cardzdeck",
+      "bytes": 1548520
+    },
+    {
       "slug": "whist",
       "name": "Whist",
       "author": "Dmitry Fomin, Loren Osborn, Cardz",
