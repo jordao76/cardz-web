@@ -21,9 +21,9 @@
       "slug": "whist",
       "name": "Whist",
       "author": "Dmitry Fomin, Loren Osborn, Cardz",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "file": "decks/whist.cardzdeck",
-      "bytes": 2181219
+      "bytes": 2229689
     }
   ]
 }
