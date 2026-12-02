@@ -348,8 +348,8 @@
     "text": "Jeux illustrés"
   },
   "license.decks": {
-    "en": "The downloadable decks may be shared and changed for non-commercial use under <a href=\"{href}\">CC BY-NC 4.0</a>, except one whose credit places it in the public domain.",
-    "text": "Les jeux de cartes à télécharger peuvent être partagés et modifiés pour un usage non commercial, selon les termes de la licence <a href=\"{href}\">CC BY-NC 4.0</a>, sauf celui dont la mention le place dans le domaine public."
+    "en": "The downloadable decks may be shared and changed for non-commercial use under <a href=\"{href}\">CC BY-NC 4.0</a>.",
+    "text": "Les jeux de cartes à télécharger peuvent être partagés et modifiés pour un usage non commercial, selon les termes de la licence <a href=\"{href}\">CC BY-NC 4.0</a>."
   },
   "header.get-lite": {
     "en": "Get Cardz Lite",
