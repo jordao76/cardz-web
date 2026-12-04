@@ -21,9 +21,9 @@
       "slug": "pocket",
       "name": "Pocket",
       "author": "Dmitry Fomin, Cardz",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file": "decks/pocket.cardzdeck",
-      "bytes": 1548520
+      "bytes": 1868358
     },
     {
       "slug": "whist",
