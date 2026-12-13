@@ -32,6 +32,14 @@
       "version": "1.2.0",
       "file": "decks/whist.cardzdeck",
       "bytes": 2229689
+    },
+    {
+      "slug": "ink-and-steel",
+      "name": "Ink and Steel",
+      "author": "Cardz",
+      "version": "1.0.0",
+      "file": "decks/ink-and-steel.cardzdeck",
+      "bytes": 5257444
     }
   ]
 }

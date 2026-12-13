@@ -83,6 +83,11 @@
       "name": "Pocket",
       "blurb": "Made to read at a glance on a small screen or a crowded table: every card wears a big rank and suit side by side across the top, the number cards one large suit, and the courts a portrait from the English pattern, on green baize.",
       "credit": "Suits and court portraits from Dmitry Fomin's English-pattern and Atlas decks on Wikimedia Commons, released into the public domain (CC0 1.0). Ranks set in Inter, by The Inter Project Authors, under the SIL Open Font License."
+    },
+    {
+      "slug": "ink-and-steel",
+      "name": "Ink and Steel",
+      "blurb": "A crane in flight, a windswept pine, plum blossom and Mount Fuji. Four brush paintings mark the aces, with black and vermilion pips above pale landscapes on the number cards."
     }
   ],
   "note": "Cardz also has a High-contrast deck, which Windows turns on by itself in high-contrast mode, and a Colourblind deck with blue hearts and diamonds against black spades and clubs."

@@ -78,5 +78,10 @@
     "file": "whist.webp",
     "width": 595,
     "height": 384
+  },
+  "ink-and-steel": {
+    "file": "ink-and-steel.webp",
+    "width": 595,
+    "height": 384
   }
 }
