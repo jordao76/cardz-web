@@ -39,7 +39,7 @@
       <div><p class="eyebrow light"><span></span> <span>Sandbox</span></p><h1>Só um baralho.<br><em>Nenhuma regra.</em></h1><p class="lede">Coloque qualquer carta em qualquer lugar. Invente um jogo, relembre um favorito da família, teste uma ideia — ou simplesmente faça uma bagunça gostosa.</p></div>
       <div class="sandbox-deck" aria-hidden="true"><img class="demo-card" src="../assets/cards/filigree-queen-spades.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="../assets/cards/scarab-back.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="../assets/cards/ornamental-seven-diamonds.webp" alt="" width="252" height="342" loading="lazy"></div>
     </section>
-    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span>Como funciona</span></p><h2>Três gestos.<br>Doze modos.</h2></div><div><p>Arraste para mover, toque duas vezes para virar, e solte perto de um depósito para encaixar. É só disso que você precisa. Quando quiser mais controle, os modos da barra de ferramentas mudam o que o próximo gesto faz.</p></div></section>
+    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span>Como funciona</span></p><h2>Três gestos.<br>Treze modos.</h2></div><div><p>Arraste para mover, toque duas vezes para virar, e solte perto de um depósito para encaixar. É só disso que você precisa. Quando quiser mais controle, os modos da barra de ferramentas mudam o que o próximo gesto faz.</p></div></section>
     <section aria-label="Como os modos funcionam">
       <ul class="mode-basics">
         <li><h3>Para um gesto só</h3><p>Clique em um chip ou aperte a tecla dele. O modo vale para o próximo arraste ou toque duplo, e depois se desliga sozinho.</p></li>
@@ -75,7 +75,7 @@
           <p id="grab-description">Veja três cartas vermelhas saírem juntas do meio do leque, deixando as cartas dos dois lados onde estavam.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/grab-poster.webp" width="1214" height="500" aria-label="Demonstração do modo Grab" aria-describedby="grab-description">
+          <video controls playsinline preload="none" poster="../assets/demos/grab-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Grab" aria-describedby="grab-description">
             <source src="../assets/demos/grab.mp4" type="video/mp4">
             <a href="../assets/demos/grab.mp4">Assista à demonstração do Grab</a>
           </video>
@@ -89,16 +89,27 @@
           <p id="trawl-description">Veja a dama de copas varrer a mesa para a esquerda e recolher três cartas soltas pelo caminho.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/trawl-poster.webp" width="1218" height="486" aria-label="Demonstração do modo Trawl" aria-describedby="trawl-description">
+          <video controls playsinline preload="none" poster="../assets/demos/trawl-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Trawl" aria-describedby="trawl-description">
             <source src="../assets/demos/trawl.mp4" type="video/mp4">
             <a href="../assets/demos/trawl.mp4">Assista à demonstração do Trawl</a>
           </video>
           <figcaption>Gravado no Cardz · Trawl</figcaption>
         </figure>
       </article>
-      <div class="modes-grid">
-        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3>All</h3></div><p>Pegue todas as cartas da pilha que se tocam, por mais bagunçada que esteja. No toque duplo, vire o grupo inteiro de uma vez.</p></article>
-      </div>
+      <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 id="all-title">All</h3></div>
+          <p>Pegue todas as cartas da pilha que se tocam, por mais bagunçada que esteja. No toque duplo, vire o grupo inteiro de uma vez.</p>
+          <p id="all-description">Veja a dama de copas levar consigo as quatro cartas sobrepostas que estão embaixo dela.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/all-poster.webp" width="1210" height="500" aria-label="Demonstração do modo All" aria-describedby="all-description">
+            <source src="../assets/demos/all.mp4" type="video/mp4">
+            <a href="../assets/demos/all.mp4">Assista à demonstração do All</a>
+          </video>
+          <figcaption>Gravado no Cardz · All</figcaption>
+        </figure>
+      </article>
     </section>
 
     <section class="mode-group" aria-labelledby="land-title">
@@ -113,7 +124,7 @@
           <p id="spread-description">Veja a pilha se abrir atrás da dama de copas enquanto ela é arrastada para a direita.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/spread-poster.webp" width="1214" height="494" aria-label="Demonstração do modo Spread" aria-describedby="spread-description">
+          <video controls playsinline preload="none" poster="../assets/demos/spread-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Spread" aria-describedby="spread-description">
             <source src="../assets/demos/spread.mp4" type="video/mp4">
             <a href="../assets/demos/spread.mp4">Assista à demonstração do Spread</a>
           </video>
@@ -127,7 +138,7 @@
           <p id="corral-description">Veja quatro cartas sobrepostas se juntarem sob a dama de copas em uma pilha alinhada. O sete de paus não toca em nenhuma delas, então fica onde está.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/corral-poster.webp" width="1212" height="500" aria-label="Demonstração do modo Corral" aria-describedby="corral-description">
+          <video controls playsinline preload="none" poster="../assets/demos/corral-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Corral" aria-describedby="corral-description">
             <source src="../assets/demos/corral.mp4" type="video/mp4">
             <a href="../assets/demos/corral.mp4">Assista à demonstração do Corral</a>
           </video>
@@ -148,34 +159,91 @@
           <figcaption>Gravado no Cardz · Order</figcaption>
         </figure>
       </article>
-      <div class="modes-grid">
-        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3>Rotate</h3></div><p>Gire uma carta enquanto arrasta. Combine com All, Spread, Fish ou Grab para girar um grupo inteiro.</p></article>
-      </div>
+      <article class="mode-demo" id="rotate-demo" aria-labelledby="rotate-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3 id="rotate-title">Rotate</h3></div>
+          <p>Gire uma carta enquanto arrasta. Combine com All, Spread, Fish ou Grab para girar um grupo inteiro.</p>
+          <p id="rotate-description">Veja a dama de copas dar um quarto de volta no sentido horário.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/rotate-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Rotate" aria-describedby="rotate-description">
+            <source src="../assets/demos/rotate.mp4" type="video/mp4">
+            <a href="../assets/demos/rotate.mp4">Assista à demonstração do Rotate</a>
+          </video>
+          <figcaption>Gravado no Cardz · Rotate</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="hand-demo" aria-labelledby="hand-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">N</span><h3 id="hand-title">Hand</h3></div>
+          <p>Arraste uma carta ao longo do leque para mudar sua posição. Sem soltar a carta, afaste-a do leque para retirá-la.</p>
+          <p id="hand-description">Veja a dama de copas passar por três cartas e sair do leque.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/hand-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Hand" aria-describedby="hand-description">
+            <source src="../assets/demos/hand.mp4" type="video/mp4">
+            <a href="../assets/demos/hand.mp4">Assista à demonstração do Hand</a>
+          </video>
+          <figcaption>Gravado no Cardz · Hand</figcaption>
+        </figure>
+      </article>
     </section>
 
-    <section class="mode-group" aria-label="Profundidade e toques duplos">
-      <div class="mode-group-pair">
-        <div>
-          <div class="mode-group-head">
-            <h2 id="depth-title">Por cima ou por baixo</h2>
-            <p>Todo arraste pousa por cima, a não ser que você diga o contrário.</p>
-          </div>
-          <div class="modes-grid">
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3>Dive</h3></div><p>Mande as cartas que você arrasta para trás em vez de para a frente, para que fiquem por baixo do que estiver onde você soltar.</p></article>
-          </div>
-        </div>
-        <div>
-          <div class="mode-group-head">
-            <h2 id="tap-title">O que um toque duplo faz</h2>
-            <p>Um toque duplo vira uma carta. Estes modos fazem com que ele faça outra coisa.</p>
-          </div>
-          <div class="modes-grid">
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3>Shuffle</h3></div><p>O próximo toque duplo embaralha a pilha ali mesmo em vez de virá-la. A segunda opção coloca a pilha em ordem.</p></article>
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3>Orient</h3></div><p>O próximo toque duplo vira todas as cartas para cima, ou para baixo na segunda opção. Arruma uma pilha misturada com um toque.</p></article>
-          </div>
-          <p class="mode-group-note">All e Grab também funcionam aqui: aja sobre a pilha inteira que se toca, ou só sobre as cartas de cima.</p>
-        </div>
+    <section class="mode-group" aria-labelledby="depth-title">
+      <div class="mode-group-head">
+        <h2 id="depth-title">Por cima ou por baixo</h2>
+        <p>Todo arraste pousa por cima, a não ser que você diga o contrário.</p>
       </div>
+      <article class="mode-demo" id="dive-demo" aria-labelledby="dive-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3 id="dive-title">Dive</h3></div>
+          <p>Mande as cartas que você arrasta para trás em vez de para a frente, para que fiquem por baixo do que estiver onde você soltar.</p>
+          <p id="dive-description">Veja a dama de copas deslizar para baixo da dama de paus na ponta esquerda da fileira.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/dive-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Dive" aria-describedby="dive-description">
+            <source src="../assets/demos/dive.mp4" type="video/mp4">
+            <a href="../assets/demos/dive.mp4">Assista à demonstração do Dive</a>
+          </video>
+          <figcaption>Gravado no Cardz · Dive</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section class="mode-group" aria-labelledby="tap-title">
+      <div class="mode-group-head">
+        <h2 id="tap-title">O que um toque duplo faz</h2>
+        <p>Um toque duplo vira uma carta. Estes modos fazem com que ele faça outra coisa.</p>
+      </div>
+      <article class="mode-demo" id="shuffle-demo" aria-labelledby="shuffle-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3 id="shuffle-title">Shuffle</h3></div>
+          <p>O próximo toque duplo embaralha a pilha ali mesmo em vez de virá-la. A segunda opção coloca a pilha em ordem.</p>
+          <p id="shuffle-description">Veja a dama de copas sair da ponta direita e ficar em terceiro lugar a partir da esquerda quando as sete cartas são embaralhadas.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/shuffle-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Shuffle" aria-describedby="shuffle-description">
+            <source src="../assets/demos/shuffle.mp4" type="video/mp4">
+            <a href="../assets/demos/shuffle.mp4">Assista à demonstração do Shuffle</a>
+          </video>
+          <figcaption>Gravado no Cardz · Shuffle</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="orient-demo" aria-labelledby="orient-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3 id="orient-title">Orient</h3></div>
+          <p>O próximo toque duplo vira todas as cartas para cima, ou para baixo na segunda opção. Arruma uma pilha misturada com um toque.</p>
+          <p id="orient-description">Veja quatro cartas virarem para cima enquanto as outras três continuam como estão.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/orient-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Orient" aria-describedby="orient-description">
+            <source src="../assets/demos/orient.mp4" type="video/mp4">
+            <a href="../assets/demos/orient.mp4">Assista à demonstração do Orient</a>
+          </video>
+          <figcaption>Gravado no Cardz · Orient</figcaption>
+        </figure>
+      </article>
+      <p class="mode-group-note">All e Grab também funcionam aqui: aja sobre a pilha inteira que se toca, ou só sobre as cartas de cima.</p>
     </section>
 
     <section class="keep-layout section" id="keep-layout" aria-labelledby="keep-title">

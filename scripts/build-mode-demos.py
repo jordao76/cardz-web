@@ -15,39 +15,33 @@ import re
 import subprocess
 import imageio_ffmpeg
 
-# The clips sandbox.html plays, each with an optional end cut in seconds.
-# grab.mp4 runs on after its cards land until the toolbar fades at 6.4 s, so it
-# stops just before that. DESIGN-REVIEW.md §2 has every take as recorded.
-CLIPS = {
-    "fish": None,
-    "order": None,
-    "spread": None,
-    "corral": None,
-    "trawl": None,
-    "grab": 6.3,
-    "depot": None,
-}
+# Recordings are already trimmed to the gesture, including any settling animation.
+CLIPS = (
+    "fish", "grab", "trawl", "all", "spread", "corral", "order",
+    "rotate", "hand", "dive", "shuffle", "orient", "depot",
+)
 
 parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 parser.add_argument("recordings", type=Path, help="Folder containing " + ", ".join(f"{name}.mp4" for name in CLIPS))
+parser.add_argument("--only", nargs="+", choices=CLIPS, help="Encode just these modes")
 args = parser.parse_args()
+selected = args.only or CLIPS
 root = Path(__file__).resolve().parents[1]
 output = root / "assets/demos"
 output.mkdir(parents=True, exist_ok=True)
 ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
 
-missing = [name for name in CLIPS if not (args.recordings / f"{name}.mp4").is_file()]
+missing = [name for name in selected if not (args.recordings / f"{name}.mp4").is_file()]
 if missing:
     raise SystemExit(f"Missing from {args.recordings}: " + ", ".join(f"{name}.mp4" for name in missing))
 
-for name, cut in CLIPS.items():
+for name in selected:
     source = args.recordings / f"{name}.mp4"
     target = output / f"{name}.mp4"
     if source.resolve() == target.resolve():
         raise ValueError("Source recordings must be outside the output folder")
-    trim = ["-t", str(cut)] if cut else []
     subprocess.run([
-        ffmpeg, "-y", "-v", "error", *trim, "-i", str(source), "-an",
+        ffmpeg, "-y", "-v", "error", "-i", str(source), "-an",
         "-vf", "tpad=stop_mode=clone:stop_duration=1",
         "-c:v", "libx264", "-crf", "23", "-preset", "slow",
         "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(target),

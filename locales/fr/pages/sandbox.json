@@ -24,8 +24,8 @@
     "text": "Comment ça marche"
   },
   "intro.heading": {
-    "en": "Three gestures.<br>Twelve modes.",
-    "text": "Trois gestes.<br>Douze modes."
+    "en": "Three gestures.<br>Thirteen modes.",
+    "text": "Trois gestes.<br>Treize modes."
   },
   "intro.text": {
     "en": "Drag to move, double-tap to flip, and drop near a depot to snap. That is all you need. When you want more control, the toolbar's modes change what your next gesture does.",
@@ -135,6 +135,18 @@
     "en": "Pick up every card in the connected pile, however messy. On a double-tap, flip the whole group together.",
     "text": "Ramassez toutes les cartes de la pile qui se touchent, aussi désordonnée soit-elle. Sur un double appui, retournez tout le groupe d'un coup."
   },
+  "all.description": {
+    "en": "Watch the queen of hearts carry all four overlapping cards with her.",
+    "text": "Regardez la dame de cœur emporter les quatre cartes qui se chevauchent sous elle."
+  },
+  "all.fallback": {
+    "en": "Watch the All demonstration",
+    "text": "Voir la démonstration de All"
+  },
+  "all.caption": {
+    "en": "Recorded in Cardz · All",
+    "text": "Enregistré dans Cardz · All"
+  },
   "land.heading": {
     "en": "How the cards land",
     "text": "Comment les cartes se posent"
@@ -211,6 +223,38 @@
     "en": "Turn a card as you drag. Combine it with All, Spread, Fish or Grab to turn a whole group.",
     "text": "Faites pivoter une carte pendant que vous la glissez. Combinez-le avec All, Spread, Fish ou Grab pour faire pivoter tout un groupe."
   },
+  "rotate.description": {
+    "en": "Watch the queen of hearts turn a quarter turn clockwise.",
+    "text": "Regardez la dame de cœur faire un quart de tour dans le sens des aiguilles d'une montre."
+  },
+  "rotate.fallback": {
+    "en": "Watch the Rotate demonstration",
+    "text": "Voir la démonstration de Rotate"
+  },
+  "rotate.caption": {
+    "en": "Recorded in Cardz · Rotate",
+    "text": "Enregistré dans Cardz · Rotate"
+  },
+  "hand.name": {
+    "en": "Hand",
+    "text": "Hand"
+  },
+  "hand.text": {
+    "en": "Drag a card along a fan to change its place. Pull it clear of the fan to take it out, all in one gesture.",
+    "text": "Faites glisser une carte le long de l'éventail pour la changer de place. Sans la lâcher, tirez-la hors de l'éventail pour la sortir."
+  },
+  "hand.description": {
+    "en": "Watch the queen of hearts slide past three cards and then leave the fan.",
+    "text": "Regardez la dame de cœur glisser le long de trois cartes puis quitter l'éventail."
+  },
+  "hand.fallback": {
+    "en": "Watch the Hand demonstration",
+    "text": "Voir la démonstration de Hand"
+  },
+  "hand.caption": {
+    "en": "Recorded in Cardz · Hand",
+    "text": "Enregistré dans Cardz · Hand"
+  },
   "depth.heading": {
     "en": "Above or below",
     "text": "Dessus ou dessous"
@@ -226,6 +270,18 @@
   "dive.text": {
     "en": "Send the cards you drag to the back instead of the front, so they tuck under whatever you drop them on.",
     "text": "Envoyez les cartes que vous glissez à l'arrière plutôt qu'à l'avant, pour qu'elles se glissent sous ce sur quoi vous les lâchez."
+  },
+  "dive.description": {
+    "en": "Watch the queen of hearts slip under the queen of clubs at the left end of the row.",
+    "text": "Regardez la dame de cœur se glisser sous la dame de trèfle à gauche de la rangée."
+  },
+  "dive.fallback": {
+    "en": "Watch the Dive demonstration",
+    "text": "Voir la démonstration de Dive"
+  },
+  "dive.caption": {
+    "en": "Recorded in Cardz · Dive",
+    "text": "Enregistré dans Cardz · Dive"
   },
   "tap.heading": {
     "en": "What a double-tap does",
@@ -243,6 +299,18 @@
     "en": "Make the next double-tap shuffle the pile in place instead of flipping it. Its second setting sorts the pile into order.",
     "text": "Le prochain double appui mélange la pile sur place au lieu de la retourner. Son second réglage trie la pile dans l'ordre."
   },
+  "shuffle.description": {
+    "en": "Watch the queen of hearts move from the right end to third from the left as the seven cards change places.",
+    "text": "Regardez la dame de cœur passer de l'extrémité droite à la troisième place en partant de la gauche quand les sept cartes sont mélangées."
+  },
+  "shuffle.fallback": {
+    "en": "Watch the Shuffle demonstration",
+    "text": "Voir la démonstration de Shuffle"
+  },
+  "shuffle.caption": {
+    "en": "Recorded in Cardz · Shuffle",
+    "text": "Enregistré dans Cardz · Shuffle"
+  },
   "orient.name": {
     "en": "Orient",
     "text": "Orient"
@@ -250,6 +318,18 @@
   "orient.text": {
     "en": "Make the next double-tap turn every card face-up, or on its second setting face-down. Tidies a mixed pile in one tap.",
     "text": "Le prochain double appui met toutes les cartes face visible, ou face cachée avec son second réglage. Range une pile mélangée en un seul appui."
+  },
+  "orient.description": {
+    "en": "Watch four cards turn face up while the other three stay as they are.",
+    "text": "Regardez quatre cartes se retourner face visible tandis que les trois autres restent telles quelles."
+  },
+  "orient.fallback": {
+    "en": "Watch the Orient demonstration",
+    "text": "Voir la démonstration de Orient"
+  },
+  "orient.caption": {
+    "en": "Recorded in Cardz · Orient",
+    "text": "Enregistré dans Cardz · Orient"
   },
   "tap.note": {
     "en": "All and Grab work here too: act on the whole connected pile, or just its top cards.",
@@ -351,6 +431,10 @@
     "en": "Trawl mode demonstration",
     "text": "Démonstration du mode Trawl"
   },
+  "all.video": {
+    "en": "All mode demonstration",
+    "text": "Démonstration du mode All"
+  },
   "spread.video": {
     "en": "Spread mode demonstration",
     "text": "Démonstration du mode Spread"
@@ -363,9 +447,25 @@
     "en": "Order mode demonstration",
     "text": "Démonstration du mode Order"
   },
-  "pair.label": {
-    "en": "Depth and double-taps",
-    "text": "Profondeur et doubles appuis"
+  "rotate.video": {
+    "en": "Rotate mode demonstration",
+    "text": "Démonstration du mode Rotate"
+  },
+  "hand.video": {
+    "en": "Hand mode demonstration",
+    "text": "Démonstration du mode Hand"
+  },
+  "dive.video": {
+    "en": "Dive mode demonstration",
+    "text": "Démonstration du mode Dive"
+  },
+  "shuffle.video": {
+    "en": "Shuffle mode demonstration",
+    "text": "Démonstration du mode Shuffle"
+  },
+  "orient.video": {
+    "en": "Orient mode demonstration",
+    "text": "Démonstration du mode Orient"
   },
   "depot.video": {
     "en": "Depot mode demonstration",
