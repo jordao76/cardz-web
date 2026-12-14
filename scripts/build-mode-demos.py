@@ -18,7 +18,8 @@ import imageio_ffmpeg
 # Recordings are already trimmed to the gesture, including any settling animation.
 CLIPS = (
     "fish", "grab", "trawl", "all", "spread", "corral", "order",
-    "rotate", "hand", "dive", "shuffle", "orient", "depot",
+    "rotate", "hand", "dive", "shuffle", "orient",
+    "grab-hand", "trawl-corral", "depot",
 )
 
 parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

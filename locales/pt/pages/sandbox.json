@@ -335,6 +335,50 @@
     "en": "All and Grab work here too: act on the whole connected pile, or just its top cards.",
     "text": "All e Grab também funcionam aqui: aja sobre a pilha inteira que se toca, ou só sobre as cartas de cima."
   },
+  "combos.heading": {
+    "en": "Combine two modes",
+    "text": "Combine dois modos"
+  },
+  "grab-hand.text": {
+    "en": "Click Grab twice to select three cards, then choose Hand. Drag the queen of hearts from the left fan onto the two sevens in the right fan.",
+    "text": "Clique duas vezes em Grab para selecionar três cartas e escolha Hand. Arraste a dama de copas do leque da esquerda para cima dos dois setes do leque da direita."
+  },
+  "grab-hand.description": {
+    "en": "Watch the three red cards slide past the eight and the six, then settle into the second fan together.",
+    "text": "Veja as três cartas vermelhas passarem pelo oito e pelo seis e se encaixarem juntas no segundo leque."
+  },
+  "trawl-corral.text": {
+    "en": "Choose Trawl and set Corral to Pile. Start with two overlapping cards and drag the top one across the loose cards.",
+    "text": "Escolha Trawl e selecione Pilha em Corral. Comece com duas cartas sobrepostas e arraste a de cima sobre as cartas soltas."
+  },
+  "trawl-corral.description": {
+    "en": "Watch the queen of hearts sweep up three more cards and bring all five back to the centre in one pile.",
+    "text": "Veja a dama de copas recolher mais três cartas e levar as cinco de volta ao centro em uma só pilha."
+  },
+  "grab-hand.name": {
+    "en": "Grab + Hand",
+    "text": "Grab + Hand"
+  },
+  "grab-hand.fallback": {
+    "en": "Watch the Grab + Hand demonstration",
+    "text": "Assista à demonstração de Grab + Hand"
+  },
+  "grab-hand.caption": {
+    "en": "Recorded in Cardz · Grab + Hand",
+    "text": "Gravado no Cardz · Grab + Hand"
+  },
+  "trawl-corral.name": {
+    "en": "Trawl + Corral",
+    "text": "Trawl + Corral"
+  },
+  "trawl-corral.fallback": {
+    "en": "Watch the Trawl + Corral demonstration",
+    "text": "Assista à demonstração de Trawl + Corral"
+  },
+  "trawl-corral.caption": {
+    "en": "Recorded in Cardz · Trawl + Corral",
+    "text": "Gravado no Cardz · Trawl + Corral"
+  },
   "keep.eyebrow": {
     "en": "Keep",
     "text": "Keep"
@@ -466,6 +510,14 @@
   "orient.video": {
     "en": "Orient mode demonstration",
     "text": "Demonstração do modo Orient"
+  },
+  "grab-hand.video": {
+    "en": "Grab + Hand demonstration",
+    "text": "Demonstração de Grab + Hand"
+  },
+  "trawl-corral.video": {
+    "en": "Trawl + Corral demonstration",
+    "text": "Demonstração de Trawl + Corral"
   },
   "depot.video": {
     "en": "Depot mode demonstration",
