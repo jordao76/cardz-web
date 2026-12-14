@@ -36,100 +36,84 @@
     "text": "Para un solo gesto"
   },
   "basics.once-text": {
-    "en": "Click a chip or press its key. The mode applies to your next drag or double-tap, then switches itself off.",
-    "text": "Haz clic en un chip o pulsa su tecla. El modo se aplica a tu siguiente arrastre o doble toque, y luego se desactiva solo."
+    "en": "Tap a chip or press its key. Most modes switch off after your next drag or double-tap.",
+    "text": "Toca un chip o pulsa su tecla. La mayoría de los modos se desactivan tras el siguiente arrastre o doble toque."
   },
   "basics.lock": {
     "en": "Or keep it on",
     "text": "O déjalo activado"
   },
   "basics.lock-text": {
-    "en": "Hold Ctrl (⌘ on the Mac) as you press the key, or long-press the chip, and the mode stays on until you switch it off.",
-    "text": "Mantén pulsado Ctrl (⌘ en Mac) al pulsar la tecla, o mantén pulsado el chip, y el modo sigue activo hasta que lo desactives."
+    "en": "Double-tap a chip to keep it on. Tap once to switch it off. With Grab, double-tapping changes the count. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.",
+    "text": "Toca dos veces un chip para mantener el modo activo y una vez para desactivarlo. En Grab, el doble toque cambia la cantidad. Con el teclado, mantén pulsada Ctrl (⌘ en Mac) y pulsa la tecla del modo."
   },
   "basics.combine": {
     "en": "Combine them",
     "text": "Combínalos"
   },
   "basics.combine-text": {
-    "en": "Grab sets a count that Fish, Spread and Order then use. Rotate turns whatever All, Spread, Fish or Grab picks up.",
-    "text": "Grab fija una cantidad que luego usan Fish, Spread y Order. Rotate gira todo lo que levanten All, Spread, Fish o Grab."
+    "en": "Use Grab to set how many cards Fish, Spread, Order or Hand moves. Try Trawl with Corral to gather loose cards into a pile.",
+    "text": "Usa Grab para elegir cuántas cartas mover con Fish, Spread, Order o Hand. Combina Trawl con Corral para reunir las cartas sueltas en una pila."
   },
-  "carry.eyebrow": {
+  "modes.heading": {
     "en": "Table modes",
     "text": "Modos de mesa"
   },
-  "carry.heading": {
-    "en": "What comes with the card",
-    "text": "Lo que viaja con la carta"
+  "all.name": {
+    "en": "All",
+    "text": "All"
   },
-  "carry.lede": {
-    "en": "A drag lifts the card you press and everything fanned on top of it. These modes change what travels.",
-    "text": "Un arrastre levanta la carta que tocas y todo lo que está en abanico encima de ella. Estos modos cambian lo que viaja."
+  "spread.name": {
+    "en": "Spread",
+    "text": "Spread"
+  },
+  "order.name": {
+    "en": "Order",
+    "text": "Order"
   },
   "fish.name": {
     "en": "Fish",
     "text": "Fish"
   },
-  "fish.text": {
-    "en": "Drag one card out of a pile. The cards on top of it stay behind; in a depot, the rest close the gap.",
-    "text": "Saca una sola carta de un montón. Las cartas que tiene encima se quedan atrás; en un depósito, las demás cierran el hueco."
+  "hand.name": {
+    "en": "Hand",
+    "text": "Hand"
   },
-  "fish.description": {
-    "en": "Watch the queen of hearts slide out from under the six of clubs and drop into the empty pile, while the fan closes up behind her.",
-    "text": "Mira cómo la reina de corazones se desliza de debajo del seis de tréboles y cae en el montón vacío, mientras el abanico se cierra tras ella."
-  },
-  "fish.fallback": {
-    "en": "Watch the Fish demonstration",
-    "text": "Ver la demostración de Fish"
-  },
-  "fish.caption": {
-    "en": "Recorded in Cardz · Fish",
-    "text": "Grabado en Cardz · Fish"
+  "corral.name": {
+    "en": "Corral",
+    "text": "Corral"
   },
   "grab.name": {
     "en": "Grab",
     "text": "Grab"
   },
-  "grab.text": {
-    "en": "Take the top cards of a pile as one packet. Click the chip to cycle through 2, 3 and 5, or press a number from 2 to 9. With Fish, the packet can come from anywhere in the pile.",
-    "text": "Toma las cartas de arriba de un montón como un solo paquete. Haz clic en el chip para pasar por 2, 3 y 5, o pulsa un número del 2 al 9. Con Fish, el paquete puede salir de cualquier punto del montón."
-  },
-  "grab.description": {
-    "en": "Watch three red cards come out of the middle of the fan together, leaving the cards on either side where they were.",
-    "text": "Mira cómo tres cartas rojas salen juntas del centro del abanico, y las cartas de cada lado se quedan donde estaban."
-  },
-  "grab.fallback": {
-    "en": "Watch the Grab demonstration",
-    "text": "Ver la demostración de Grab"
-  },
-  "grab.caption": {
-    "en": "Recorded in Cardz · Grab + Fish",
-    "text": "Grabado en Cardz · Grab + Fish"
-  },
   "trawl.name": {
     "en": "Trawl",
     "text": "Trawl"
   },
-  "trawl.text": {
-    "en": "Drag through loose cards and each one joins your drag as you pass over it. Cards in a depot are never swept up.",
-    "text": "Arrastra sobre cartas sueltas y cada una se une a tu arrastre al pasar por encima. Las cartas de un depósito nunca se recogen."
+  "rotate.name": {
+    "en": "Rotate",
+    "text": "Rotate"
   },
-  "trawl.description": {
-    "en": "Watch the queen of hearts sweep left across the table and pick up three loose cards on her way.",
-    "text": "Mira cómo la reina de corazones barre la mesa hacia la izquierda y recoge tres cartas sueltas por el camino."
+  "dive.name": {
+    "en": "Dive",
+    "text": "Dive"
   },
-  "trawl.fallback": {
-    "en": "Watch the Trawl demonstration",
-    "text": "Ver la demostración de Trawl"
+  "shuffle.name": {
+    "en": "Shuffle",
+    "text": "Shuffle"
   },
-  "trawl.caption": {
-    "en": "Recorded in Cardz · Trawl",
-    "text": "Grabado en Cardz · Trawl"
+  "orient.name": {
+    "en": "Orient",
+    "text": "Orient"
   },
-  "all.name": {
-    "en": "All",
-    "text": "All"
+  "depot.name": {
+    "en": "Depot",
+    "text": "Depósito"
+  },
+  "keep.eyebrow": {
+    "en": "Keep",
+    "text": "Keep"
   },
   "all.text": {
     "en": "Pick up every card in the connected pile, however messy. On a double-tap, flip the whole group together.",
@@ -147,18 +131,6 @@
     "en": "Recorded in Cardz · All",
     "text": "Grabado en Cardz · All"
   },
-  "land.heading": {
-    "en": "How the cards land",
-    "text": "Cómo caen las cartas"
-  },
-  "land.lede": {
-    "en": "Shape the cards as they move: open them out, gather them up, or put one in its place.",
-    "text": "Da forma a las cartas mientras se mueven: ábrelas, júntalas o pon una en su sitio."
-  },
-  "spread.name": {
-    "en": "Spread",
-    "text": "Spread"
-  },
   "spread.text": {
     "en": "Drag the top card of a pile and the pile opens into a fan behind it, in whatever direction you drag. The bottom card stays put.",
     "text": "Arrastra la carta de arriba de un montón y el montón se abre en abanico tras ella, en la dirección en que arrastres. La carta de abajo se queda donde está."
@@ -174,30 +146,6 @@
   "spread.caption": {
     "en": "Recorded in Cardz · Spread",
     "text": "Grabado en Cardz · Spread"
-  },
-  "corral.name": {
-    "en": "Corral",
-    "text": "Corral"
-  },
-  "corral.text": {
-    "en": "Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip, or press and hold it, to pick the shape.",
-    "text": "Arrastra una carta de un grupo superpuesto y las demás se reúnen con ella, formando una pila, columna, fila o abanico. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma."
-  },
-  "corral.description": {
-    "en": "Watch four overlapping cards gather under the queen of hearts into a squared pile. The seven of clubs touches none of them, so it stays put.",
-    "text": "Mira cómo cuatro cartas superpuestas se reúnen bajo la reina de corazones en una pila bien cuadrada. El siete de tréboles no toca ninguna, así que se queda donde está."
-  },
-  "corral.fallback": {
-    "en": "Watch the Corral demonstration",
-    "text": "Ver la demostración de Corral"
-  },
-  "corral.caption": {
-    "en": "Recorded in Cardz · Corral",
-    "text": "Grabado en Cardz · Corral"
-  },
-  "order.name": {
-    "en": "Order",
-    "text": "Order"
   },
   "order.text": {
     "en": "Drag a card along its own fan to a new position. The neighbouring cards slide aside to make room.",
@@ -215,29 +163,21 @@
     "en": "Recorded in Cardz · Order",
     "text": "Grabado en Cardz · Order"
   },
-  "rotate.name": {
-    "en": "Rotate",
-    "text": "Rotate"
+  "fish.text": {
+    "en": "Drag one card out of a pile. The cards on top of it stay behind; in a depot, the rest close the gap.",
+    "text": "Saca una sola carta de un montón. Las cartas que tiene encima se quedan atrás; en un depósito, las demás cierran el hueco."
   },
-  "rotate.text": {
-    "en": "Turn a card as you drag. Combine it with All, Spread, Fish or Grab to turn a whole group.",
-    "text": "Gira una carta mientras la arrastras. Combínalo con All, Spread, Fish o Grab para girar un grupo entero."
+  "fish.description": {
+    "en": "Watch the queen of hearts slide out from under the six of clubs and drop into the empty pile, while the fan closes up behind her.",
+    "text": "Mira cómo la reina de corazones se desliza de debajo del seis de tréboles y cae en el montón vacío, mientras el abanico se cierra tras ella."
   },
-  "rotate.description": {
-    "en": "Watch the queen of hearts turn a quarter turn clockwise.",
-    "text": "Mira cómo la reina de corazones gira un cuarto de vuelta en el sentido de las agujas del reloj."
+  "fish.fallback": {
+    "en": "Watch the Fish demonstration",
+    "text": "Ver la demostración de Fish"
   },
-  "rotate.fallback": {
-    "en": "Watch the Rotate demonstration",
-    "text": "Ver la demostración de Rotate"
-  },
-  "rotate.caption": {
-    "en": "Recorded in Cardz · Rotate",
-    "text": "Grabado en Cardz · Rotate"
-  },
-  "hand.name": {
-    "en": "Hand",
-    "text": "Hand"
+  "fish.caption": {
+    "en": "Recorded in Cardz · Fish",
+    "text": "Grabado en Cardz · Fish"
   },
   "hand.text": {
     "en": "Drag a card along a fan to change its place. Pull it clear of the fan to take it out, all in one gesture.",
@@ -255,17 +195,69 @@
     "en": "Recorded in Cardz · Hand",
     "text": "Grabado en Cardz · Hand"
   },
-  "depth.heading": {
-    "en": "Above or below",
-    "text": "Encima o debajo"
+  "corral.text": {
+    "en": "Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip, or press and hold it, to pick the shape.",
+    "text": "Arrastra una carta de un grupo superpuesto y las demás se reúnen con ella, formando una pila, columna, fila o abanico. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma."
   },
-  "depth.lede": {
-    "en": "Every drag lands on top, unless you say otherwise.",
-    "text": "Todo arrastre cae encima, a menos que digas lo contrario."
+  "corral.description": {
+    "en": "Watch four overlapping cards gather under the queen of hearts into a squared pile. The seven of clubs touches none of them, so it stays put.",
+    "text": "Mira cómo cuatro cartas superpuestas se reúnen bajo la reina de corazones en una pila bien cuadrada. El siete de tréboles no toca ninguna, así que se queda donde está."
   },
-  "dive.name": {
-    "en": "Dive",
-    "text": "Dive"
+  "corral.fallback": {
+    "en": "Watch the Corral demonstration",
+    "text": "Ver la demostración de Corral"
+  },
+  "corral.caption": {
+    "en": "Recorded in Cardz · Corral",
+    "text": "Grabado en Cardz · Corral"
+  },
+  "grab.text": {
+    "en": "Take the top cards of a pile as one packet. Click the chip to cycle through 2, 3 and 5, or press a number from 2 to 9. With Fish, the packet can come from anywhere in the pile.",
+    "text": "Toma las cartas de arriba de un montón como un solo paquete. Haz clic en el chip para pasar por 2, 3 y 5, o pulsa un número del 2 al 9. Con Fish, el paquete puede salir de cualquier punto del montón."
+  },
+  "grab.description": {
+    "en": "Watch Grab and Fish pull three red cards out of the middle of the fan together, leaving the cards on either side in place.",
+    "text": "Mira cómo Grab y Fish sacan juntas tres cartas rojas del centro del abanico sin mover las cartas de los lados."
+  },
+  "grab.fallback": {
+    "en": "Watch the Grab demonstration",
+    "text": "Ver la demostración de Grab"
+  },
+  "grab.caption": {
+    "en": "Recorded in Cardz · Grab + Fish",
+    "text": "Grabado en Cardz · Grab + Fish"
+  },
+  "trawl.text": {
+    "en": "Drag through loose cards and each one joins your drag as you pass over it. Cards in a depot are never swept up.",
+    "text": "Arrastra sobre cartas sueltas y cada una se une a tu arrastre al pasar por encima. Las cartas de un depósito nunca se recogen."
+  },
+  "trawl.description": {
+    "en": "Watch the queen of hearts sweep left across the table and pick up three loose cards on her way.",
+    "text": "Mira cómo la reina de corazones barre la mesa hacia la izquierda y recoge tres cartas sueltas por el camino."
+  },
+  "trawl.fallback": {
+    "en": "Watch the Trawl demonstration",
+    "text": "Ver la demostración de Trawl"
+  },
+  "trawl.caption": {
+    "en": "Recorded in Cardz · Trawl",
+    "text": "Grabado en Cardz · Trawl"
+  },
+  "rotate.text": {
+    "en": "Turn a card as you drag. Combine it with All, Spread, Fish or Grab to turn a whole group.",
+    "text": "Gira una carta mientras la arrastras. Combínalo con All, Spread, Fish o Grab para girar un grupo entero."
+  },
+  "rotate.description": {
+    "en": "Watch the queen of hearts turn a quarter turn clockwise.",
+    "text": "Mira cómo la reina de corazones gira un cuarto de vuelta en el sentido de las agujas del reloj."
+  },
+  "rotate.fallback": {
+    "en": "Watch the Rotate demonstration",
+    "text": "Ver la demostración de Rotate"
+  },
+  "rotate.caption": {
+    "en": "Recorded in Cardz · Rotate",
+    "text": "Grabado en Cardz · Rotate"
   },
   "dive.text": {
     "en": "Send the cards you drag to the back instead of the front, so they tuck under whatever you drop them on.",
@@ -283,18 +275,6 @@
     "en": "Recorded in Cardz · Dive",
     "text": "Grabado en Cardz · Dive"
   },
-  "tap.heading": {
-    "en": "What a double-tap does",
-    "text": "Qué hace un doble toque"
-  },
-  "tap.lede": {
-    "en": "A double-tap flips a card. These make it do something else.",
-    "text": "Un doble toque voltea una carta. Estos modos hacen que haga otra cosa."
-  },
-  "shuffle.name": {
-    "en": "Shuffle",
-    "text": "Shuffle"
-  },
   "shuffle.text": {
     "en": "Make the next double-tap shuffle the pile in place instead of flipping it. Its second setting sorts the pile into order.",
     "text": "El siguiente doble toque baraja el montón en su sitio en lugar de voltearlo. Su segunda opción ordena el montón."
@@ -310,10 +290,6 @@
   "shuffle.caption": {
     "en": "Recorded in Cardz · Shuffle",
     "text": "Grabado en Cardz · Shuffle"
-  },
-  "orient.name": {
-    "en": "Orient",
-    "text": "Orient"
   },
   "orient.text": {
     "en": "Make the next double-tap turn every card face-up, or on its second setting face-down. Tidies a mixed pile in one tap.",
@@ -332,56 +308,8 @@
     "text": "Grabado en Cardz · Orient"
   },
   "tap.note": {
-    "en": "All and Grab work here too: act on the whole connected pile, or just its top cards.",
-    "text": "All y Grab también funcionan aquí: actúa sobre todo el montón que se toca, o solo sobre las cartas de arriba."
-  },
-  "combos.heading": {
-    "en": "Combine two modes",
-    "text": "Combina dos modos"
-  },
-  "grab-hand.text": {
-    "en": "Click Grab twice to select three cards, then choose Hand. Drag the queen of hearts from the left fan onto the two sevens in the right fan.",
-    "text": "Haz clic dos veces en Grab para seleccionar tres cartas y elige Hand. Arrastra la reina de corazones del abanico izquierdo sobre los dos sietes del abanico derecho."
-  },
-  "grab-hand.description": {
-    "en": "Watch the three red cards slide past the eight and the six, then settle into the second fan together.",
-    "text": "Mira cómo las tres cartas rojas pasan por delante del ocho y del seis y se acomodan juntas en el segundo abanico."
-  },
-  "trawl-corral.text": {
-    "en": "Choose Trawl and set Corral to Pile. Start with two overlapping cards and drag the top one across the loose cards.",
-    "text": "Elige Trawl y selecciona Montón en Corral. Empieza con dos cartas superpuestas y arrastra la de arriba sobre las cartas sueltas."
-  },
-  "trawl-corral.description": {
-    "en": "Watch the queen of hearts sweep up three more cards and bring all five back to the centre in one pile.",
-    "text": "Mira cómo la reina de corazones recoge tres cartas más y lleva las cinco al centro en un solo montón."
-  },
-  "grab-hand.name": {
-    "en": "Grab + Hand",
-    "text": "Grab + Hand"
-  },
-  "grab-hand.fallback": {
-    "en": "Watch the Grab + Hand demonstration",
-    "text": "Ver la demostración de Grab + Hand"
-  },
-  "grab-hand.caption": {
-    "en": "Recorded in Cardz · Grab + Hand",
-    "text": "Grabado en Cardz · Grab + Hand"
-  },
-  "trawl-corral.name": {
-    "en": "Trawl + Corral",
-    "text": "Trawl + Corral"
-  },
-  "trawl-corral.fallback": {
-    "en": "Watch the Trawl + Corral demonstration",
-    "text": "Ver la demostración de Trawl + Corral"
-  },
-  "trawl-corral.caption": {
-    "en": "Recorded in Cardz · Trawl + Corral",
-    "text": "Grabado en Cardz · Trawl + Corral"
-  },
-  "keep.eyebrow": {
-    "en": "Keep",
-    "text": "Keep"
+    "en": "Combine Shuffle or Orient with All to affect the whole connected pile, or with Grab to affect just the top cards.",
+    "text": "Combina Shuffle u Orient con All para actuar sobre todo el montón de cartas superpuestas, o con Grab para actuar solo sobre las de arriba."
   },
   "keep.heading": {
     "en": "Lay it out. Deal it.<br><em>Keep it.</em>",
@@ -390,10 +318,6 @@
   "keep.lede": {
     "en": "Keep saves a table's layout and its deal.",
     "text": "Keep guarda la disposición de una mesa y su reparto."
-  },
-  "depot.name": {
-    "en": "Depot",
-    "text": "Depósito"
   },
   "depot.text": {
     "en": "Choose Depot and pick a shape from the toolbar. Click the felt to place each depot. The guides help you line them up. Press Esc to finish.",
@@ -455,6 +379,50 @@
     "en": "Want rules too? Make your own game <span aria-hidden=\"true\">→</span>",
     "text": "¿También quieres reglas? Crea tu propio juego <span aria-hidden=\"true\">→</span>"
   },
+  "combos.heading": {
+    "en": "Combine two modes",
+    "text": "Combina dos modos"
+  },
+  "grab-hand.name": {
+    "en": "Grab + Hand",
+    "text": "Grab + Hand"
+  },
+  "grab-hand.text": {
+    "en": "Click Grab twice to select three cards, then choose Hand. Drag the queen of hearts from the left fan onto the two sevens in the right fan.",
+    "text": "Haz clic dos veces en Grab para seleccionar tres cartas y elige Hand. Arrastra la reina de corazones del abanico izquierdo sobre los dos sietes del abanico derecho."
+  },
+  "grab-hand.description": {
+    "en": "Watch the three red cards slide past the eight and the six, then settle into the second fan together.",
+    "text": "Mira cómo las tres cartas rojas pasan por delante del ocho y del seis y se acomodan juntas en el segundo abanico."
+  },
+  "grab-hand.fallback": {
+    "en": "Watch the Grab + Hand demonstration",
+    "text": "Ver la demostración de Grab + Hand"
+  },
+  "grab-hand.caption": {
+    "en": "Recorded in Cardz · Grab + Hand",
+    "text": "Grabado en Cardz · Grab + Hand"
+  },
+  "trawl-corral.name": {
+    "en": "Trawl + Corral",
+    "text": "Trawl + Corral"
+  },
+  "trawl-corral.text": {
+    "en": "Choose Trawl and set Corral to Pile. Start with two overlapping cards and drag the top one across the loose cards.",
+    "text": "Elige Trawl y selecciona Montón en Corral. Empieza con dos cartas superpuestas y arrastra la de arriba sobre las cartas sueltas."
+  },
+  "trawl-corral.description": {
+    "en": "Watch the queen of hearts sweep up three more cards and bring all five back to the centre in one pile.",
+    "text": "Mira cómo la reina de corazones recoge tres cartas más y lleva las cinco al centro en un solo montón."
+  },
+  "trawl-corral.fallback": {
+    "en": "Watch the Trawl + Corral demonstration",
+    "text": "Ver la demostración de Trawl + Corral"
+  },
+  "trawl-corral.caption": {
+    "en": "Recorded in Cardz · Trawl + Corral",
+    "text": "Grabado en Cardz · Trawl + Corral"
+  },
   "cta.heading": {
     "en": "What will you<br>do with the deck?",
     "text": "¿Qué harás<br>con la baraja?"
@@ -467,9 +435,29 @@
     "en": "How modes work",
     "text": "Cómo funcionan los modos"
   },
+  "all.video": {
+    "en": "All mode demonstration",
+    "text": "Demostración del modo All"
+  },
+  "spread.video": {
+    "en": "Spread mode demonstration",
+    "text": "Demostración del modo Spread"
+  },
+  "order.video": {
+    "en": "Order mode demonstration",
+    "text": "Demostración del modo Order"
+  },
   "fish.video": {
     "en": "Fish mode demonstration",
     "text": "Demostración del modo Fish"
+  },
+  "hand.video": {
+    "en": "Hand mode demonstration",
+    "text": "Demostración del modo Hand"
+  },
+  "corral.video": {
+    "en": "Corral mode demonstration",
+    "text": "Demostración del modo Corral"
   },
   "grab.video": {
     "en": "Grab mode demonstration",
@@ -479,29 +467,9 @@
     "en": "Trawl mode demonstration",
     "text": "Demostración del modo Trawl"
   },
-  "all.video": {
-    "en": "All mode demonstration",
-    "text": "Demostración del modo All"
-  },
-  "spread.video": {
-    "en": "Spread mode demonstration",
-    "text": "Demostración del modo Spread"
-  },
-  "corral.video": {
-    "en": "Corral mode demonstration",
-    "text": "Demostración del modo Corral"
-  },
-  "order.video": {
-    "en": "Order mode demonstration",
-    "text": "Demostración del modo Order"
-  },
   "rotate.video": {
     "en": "Rotate mode demonstration",
     "text": "Demostración del modo Rotate"
-  },
-  "hand.video": {
-    "en": "Hand mode demonstration",
-    "text": "Demostración del modo Hand"
   },
   "dive.video": {
     "en": "Dive mode demonstration",
@@ -515,6 +483,14 @@
     "en": "Orient mode demonstration",
     "text": "Demostración del modo Orient"
   },
+  "depot.video": {
+    "en": "Depot mode demonstration",
+    "text": "Demostración del modo Depósito"
+  },
+  "depot.seek": {
+    "en": "Seek through the Mini Klondike demo",
+    "text": "Avanzar o retroceder en la demo de Mini Klondike"
+  },
   "grab-hand.video": {
     "en": "Grab + Hand demonstration",
     "text": "Demostración de Grab + Hand"
@@ -522,13 +498,5 @@
   "trawl-corral.video": {
     "en": "Trawl + Corral demonstration",
     "text": "Demostración de Trawl + Corral"
-  },
-  "depot.seek": {
-    "en": "Seek through the Mini Klondike demo",
-    "text": "Avanzar o retroceder en la demo de Mini Klondike"
-  },
-  "depot.video": {
-    "en": "Depot mode demonstration",
-    "text": "Demostración del modo Depósito"
   }
 }

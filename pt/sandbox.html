@@ -12,6 +12,20 @@
       .demo-seek input { order: -1; flex-basis: 100%; }
       .demo-seek:not([hidden]) { justify-content: space-between; }
     }
+    .mode-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+    .mode-links div { display: flex; flex-wrap: wrap; gap: 1px; background: var(--slot); border: 1px solid var(--slot); border-radius: .75rem; overflow: hidden; }
+    .mode-links a { flex: auto; padding: .8rem .7rem; text-align: center; background: var(--felt-deep); color: var(--ivory); font-size: .9rem; text-decoration: none; }
+    .mode-links a:hover, .mode-links a:focus-visible { background: var(--card); color: var(--ink); outline-offset: -4px; }
+    .mode-demo, .keep-steps { scroll-margin-top: 1.5rem; }
+    @media (min-width: 641px) and (max-width: 990px) {
+      .mode-links { display: grid; grid-template-columns: 1fr 1fr; }
+      .mode-links div { display: grid; grid-template-columns: repeat(3, 1fr); }
+      .mode-links div:last-child { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .mode-links div { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+      .mode-links div:last-child { grid-template-columns: 1fr 1fr; }
+    }
   </style>
   <title>Sandbox — Cardz</title>
   <link rel="icon" href="../assets/cardz-logo.png">
@@ -50,18 +64,78 @@
     <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span>Como funciona</span></p><h2>Três gestos.<br>Treze modos.</h2></div><div><p>Arraste para mover, toque duas vezes para virar, e solte perto de um depósito para encaixar. É só disso que você precisa. Quando quiser mais controle, os modos da barra de ferramentas mudam o que o próximo gesto faz.</p></div></section>
     <section aria-label="Como os modos funcionam">
       <ul class="mode-basics">
-        <li><h3>Para um gesto só</h3><p>Clique em um chip ou aperte a tecla dele. O modo vale para o próximo arraste ou toque duplo, e depois se desliga sozinho.</p></li>
-        <li><h3>Ou deixe ligado</h3><p>Segure Ctrl (⌘ no Mac) ao apertar a tecla, ou mantenha o chip pressionado, e o modo fica ligado até você desligá-lo.</p></li>
-        <li><h3>Combine os modos</h3><p>Grab define uma quantidade que Fish, Spread e Order usam em seguida. Rotate gira tudo o que All, Spread, Fish ou Grab pegar.</p></li>
+        <li><h3>Para um gesto só</h3><p>Toque em um chip ou pressione a tecla correspondente. A maioria dos modos se desliga após o próximo arraste ou toque duplo.</p></li>
+        <li><h3>Ou deixe ligado</h3><p>Dê um toque duplo no chip para manter o modo ligado e um toque para desligá-lo. Em Grab, o toque duplo muda a quantidade. No teclado, segure Ctrl (⌘ no Mac) e pressione a tecla do modo.</p></li>
+        <li><h3>Combine os modos</h3><p>Use Grab para escolher quantas cartas mover com Fish, Spread, Order ou Hand. Combine Trawl com Corral para juntar as cartas soltas em uma pilha.</p></li>
       </ul>
     </section>
 
-    <section class="mode-group" id="modes" aria-labelledby="carry-title">
-      <div class="mode-group-head">
-        <p class="eyebrow"><span></span> <span>Modos de mesa</span></p>
-        <h2 id="carry-title">O que vai junto com a carta</h2>
-        <p>Um arraste levanta a carta que você toca e tudo o que está em leque por cima dela. Estes modos mudam o que vai junto.</p>
-      </div>
+    <section class="mode-group" id="modes" aria-labelledby="modes-title">
+      <h2 id="modes-title">Modos de mesa</h2>
+      <nav class="mode-links" aria-labelledby="modes-title">
+        <div>
+          <a href="#all-demo">All</a>
+          <a href="#spread-demo">Spread</a>
+          <a href="#order-demo">Order</a>
+          <a href="#fish-demo">Fish</a>
+          <a href="#hand-demo">Hand</a>
+          <a href="#corral-demo">Corral</a>
+        </div>
+        <div>
+          <a href="#grab-demo">Grab</a>
+          <a href="#trawl-demo">Trawl</a>
+          <a href="#rotate-demo">Rotate</a>
+          <a href="#dive-demo">Dive</a>
+          <a href="#shuffle-demo">Shuffle</a>
+          <a href="#orient-demo">Orient</a>
+        </div>
+        <div>
+          <a href="#depot-demo">Depósito</a>
+          <a href="#keep-steps">Keep</a>
+        </div>
+      </nav>
+      <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 id="all-title">All</h3></div>
+          <p>Pegue todas as cartas da pilha que se tocam, por mais bagunçada que esteja. No toque duplo, vire o grupo inteiro de uma vez.</p>
+          <p id="all-description">Veja a dama de copas levar consigo as quatro cartas sobrepostas que estão embaixo dela.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/all-poster.webp" width="1210" height="500" aria-label="Demonstração do modo All" aria-describedby="all-description">
+            <source src="../assets/demos/all.mp4" type="video/mp4">
+            <a href="../assets/demos/all.mp4">Assista à demonstração do All</a>
+          </video>
+          <figcaption>Gravado no Cardz · All</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title">Spread</h3></div>
+          <p>Arraste a carta de cima de uma pilha e a pilha se abre em leque atrás dela, na direção em que você arrastar. A carta de baixo fica onde está.</p>
+          <p id="spread-description">Veja a pilha se abrir atrás da dama de copas enquanto ela é arrastada para a direita.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/spread-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Spread" aria-describedby="spread-description">
+            <source src="../assets/demos/spread.mp4" type="video/mp4">
+            <a href="../assets/demos/spread.mp4">Assista à demonstração do Spread</a>
+          </video>
+          <figcaption>Gravado no Cardz · Spread</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title">Order</h3></div>
+          <p>Arraste uma carta ao longo do próprio leque até uma nova posição. As cartas vizinhas deslizam para abrir espaço.</p>
+          <p id="order-description">Veja a dama de copas ir do meio do leque até a ponta esquerda enquanto as outras cartas deslizam para o lado.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/order-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Order" aria-describedby="order-description">
+            <source src="../assets/demos/order.mp4" type="video/mp4">
+            <a href="../assets/demos/order.mp4">Assista à demonstração do Order</a>
+          </video>
+          <figcaption>Gravado no Cardz · Order</figcaption>
+        </figure>
+      </article>
       <article class="mode-demo" id="fish-demo" aria-labelledby="fish-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">F</span><h3 id="fish-title">Fish</h3></div>
@@ -76,11 +150,39 @@
           <figcaption>Gravado no Cardz · Fish</figcaption>
         </figure>
       </article>
+      <article class="mode-demo" id="hand-demo" aria-labelledby="hand-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">N</span><h3 id="hand-title">Hand</h3></div>
+          <p>Arraste uma carta ao longo do leque para mudar sua posição. Sem soltar a carta, afaste-a do leque para retirá-la.</p>
+          <p id="hand-description">Veja a dama de copas passar por três cartas e sair do leque.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/hand-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Hand" aria-describedby="hand-description">
+            <source src="../assets/demos/hand.mp4" type="video/mp4">
+            <a href="../assets/demos/hand.mp4">Assista à demonstração do Hand</a>
+          </video>
+          <figcaption>Gravado no Cardz · Hand</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title">Corral</h3></div>
+          <p>Arraste uma carta de um amontoado sobreposto e as outras se juntam a ela, formando uma pilha, coluna, linha ou leque. Clique com o botão direito no chip, ou mantenha-o pressionado, para escolher a forma.</p>
+          <p id="corral-description">Veja quatro cartas sobrepostas se juntarem sob a dama de copas em uma pilha alinhada. O sete de paus não toca em nenhuma delas, então fica onde está.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/corral-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Corral" aria-describedby="corral-description">
+            <source src="../assets/demos/corral.mp4" type="video/mp4">
+            <a href="../assets/demos/corral.mp4">Assista à demonstração do Corral</a>
+          </video>
+          <figcaption>Gravado no Cardz · Corral</figcaption>
+        </figure>
+      </article>
       <article class="mode-demo" id="grab-demo" aria-labelledby="grab-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">G</span><h3 id="grab-title">Grab</h3></div>
           <p>Pegue as cartas de cima de uma pilha como um único maço. Clique no chip para alternar entre 2, 3 e 5, ou aperte um número de 2 a 9. Com Fish, o maço pode vir de qualquer ponto da pilha.</p>
-          <p id="grab-description">Veja três cartas vermelhas saírem juntas do meio do leque, deixando as cartas dos dois lados onde estavam.</p>
+          <p id="grab-description">Veja como Grab e Fish retiram juntas três cartas vermelhas do meio do leque sem mover as cartas dos lados.</p>
         </div>
         <figure class="mode-demo-film">
           <video controls playsinline preload="none" poster="../assets/demos/grab-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Grab" aria-describedby="grab-description">
@@ -104,69 +206,6 @@
           <figcaption>Gravado no Cardz · Trawl</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 id="all-title">All</h3></div>
-          <p>Pegue todas as cartas da pilha que se tocam, por mais bagunçada que esteja. No toque duplo, vire o grupo inteiro de uma vez.</p>
-          <p id="all-description">Veja a dama de copas levar consigo as quatro cartas sobrepostas que estão embaixo dela.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/all-poster.webp" width="1210" height="500" aria-label="Demonstração do modo All" aria-describedby="all-description">
-            <source src="../assets/demos/all.mp4" type="video/mp4">
-            <a href="../assets/demos/all.mp4">Assista à demonstração do All</a>
-          </video>
-          <figcaption>Gravado no Cardz · All</figcaption>
-        </figure>
-      </article>
-    </section>
-
-    <section class="mode-group" aria-labelledby="land-title">
-      <div class="mode-group-head">
-        <h2 id="land-title">Como as cartas pousam</h2>
-        <p>Dê forma às cartas enquanto elas se movem: abra-as em leque, junte-as, ou coloque uma no lugar certo.</p>
-      </div>
-      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title">Spread</h3></div>
-          <p>Arraste a carta de cima de uma pilha e a pilha se abre em leque atrás dela, na direção em que você arrastar. A carta de baixo fica onde está.</p>
-          <p id="spread-description">Veja a pilha se abrir atrás da dama de copas enquanto ela é arrastada para a direita.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/spread-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Spread" aria-describedby="spread-description">
-            <source src="../assets/demos/spread.mp4" type="video/mp4">
-            <a href="../assets/demos/spread.mp4">Assista à demonstração do Spread</a>
-          </video>
-          <figcaption>Gravado no Cardz · Spread</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title">Corral</h3></div>
-          <p>Arraste uma carta de um amontoado sobreposto e as outras se juntam a ela, formando uma pilha, coluna, linha ou leque. Clique com o botão direito no chip, ou mantenha-o pressionado, para escolher a forma.</p>
-          <p id="corral-description">Veja quatro cartas sobrepostas se juntarem sob a dama de copas em uma pilha alinhada. O sete de paus não toca em nenhuma delas, então fica onde está.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/corral-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Corral" aria-describedby="corral-description">
-            <source src="../assets/demos/corral.mp4" type="video/mp4">
-            <a href="../assets/demos/corral.mp4">Assista à demonstração do Corral</a>
-          </video>
-          <figcaption>Gravado no Cardz · Corral</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title">Order</h3></div>
-          <p>Arraste uma carta ao longo do próprio leque até uma nova posição. As cartas vizinhas deslizam para abrir espaço.</p>
-          <p id="order-description">Veja a dama de copas ir do meio do leque até a ponta esquerda enquanto as outras cartas deslizam para o lado.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/order-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Order" aria-describedby="order-description">
-            <source src="../assets/demos/order.mp4" type="video/mp4">
-            <a href="../assets/demos/order.mp4">Assista à demonstração do Order</a>
-          </video>
-          <figcaption>Gravado no Cardz · Order</figcaption>
-        </figure>
-      </article>
       <article class="mode-demo" id="rotate-demo" aria-labelledby="rotate-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3 id="rotate-title">Rotate</h3></div>
@@ -181,27 +220,6 @@
           <figcaption>Gravado no Cardz · Rotate</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="hand-demo" aria-labelledby="hand-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">N</span><h3 id="hand-title">Hand</h3></div>
-          <p>Arraste uma carta ao longo do leque para mudar sua posição. Sem soltar a carta, afaste-a do leque para retirá-la.</p>
-          <p id="hand-description">Veja a dama de copas passar por três cartas e sair do leque.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/hand-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Hand" aria-describedby="hand-description">
-            <source src="../assets/demos/hand.mp4" type="video/mp4">
-            <a href="../assets/demos/hand.mp4">Assista à demonstração do Hand</a>
-          </video>
-          <figcaption>Gravado no Cardz · Hand</figcaption>
-        </figure>
-      </article>
-    </section>
-
-    <section class="mode-group" aria-labelledby="depth-title">
-      <div class="mode-group-head">
-        <h2 id="depth-title">Por cima ou por baixo</h2>
-        <p>Todo arraste pousa por cima, a não ser que você diga o contrário.</p>
-      </div>
       <article class="mode-demo" id="dive-demo" aria-labelledby="dive-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3 id="dive-title">Dive</h3></div>
@@ -216,13 +234,6 @@
           <figcaption>Gravado no Cardz · Dive</figcaption>
         </figure>
       </article>
-    </section>
-
-    <section class="mode-group" aria-labelledby="tap-title">
-      <div class="mode-group-head">
-        <h2 id="tap-title">O que um toque duplo faz</h2>
-        <p>Um toque duplo vira uma carta. Estes modos fazem com que ele faça outra coisa.</p>
-      </div>
       <article class="mode-demo" id="shuffle-demo" aria-labelledby="shuffle-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3 id="shuffle-title">Shuffle</h3></div>
@@ -251,7 +262,41 @@
           <figcaption>Gravado no Cardz · Orient</figcaption>
         </figure>
       </article>
-      <p class="mode-group-note">All e Grab também funcionam aqui: aja sobre a pilha inteira que se toca, ou só sobre as cartas de cima.</p>
+      <p class="mode-group-note">Combine Shuffle ou Orient com All para agir sobre a pilha inteira de cartas sobrepostas ou com Grab para agir só nas cartas de cima.</p>
+    </section>
+
+    <section class="keep-layout section" id="keep-layout" aria-labelledby="keep-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> <span>Keep</span></p>
+        <h2 id="keep-title">Monte. Distribua.<br><em>Guarde.</em></h2>
+        <p>Keep salva a disposição de uma mesa e sua distribuição.</p>
+      </div>
+      <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Depósito</h3></div>
+          <p>Escolha Depósito e selecione uma forma na barra de ferramentas. Clique no feltro para colocar cada depósito. As guias ajudam a alinhá-los. Pressione Esc para terminar.</p>
+          <p id="depot-description">Veja como criar o Mini Klondike. Salve a distribuição com Keep e o Cardz abre o novo jogo com outras cartas.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Demonstração do modo Depósito" aria-describedby="depot-description">
+            <source src="../assets/demos/depot.mp4" type="video/mp4">
+            <a href="../assets/demos/depot.mp4">Assista à demonstração do Depósito</a>
+          </video>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Avançar ou retroceder na demonstração de Mini Klondike">
+            <button type="button" class="demo-toggle">Tela cheia</button>
+          </div>
+          <figcaption>Mini Klondike · Depósito, Grab e Keep</figcaption>
+        </figure>
+      </article>
+      <ol class="keep-steps" id="keep-steps">
+        <li><h3>Abra espaço para o seu jogo</h3><p>Use Pilha para o descarte e as quatro fundações, depois Coluna para as quatro pilhas do tabuleiro.</p></li>
+        <li><h3>Distribua as cartas</h3><p>Arraste uma carta do monte. Para as próximas três colunas, pressione 2, 3 e 4, respectivamente, antes de arrastar. Grab aceita qualquer número de 2 a 9. Clique duas vezes na carta de cima de cada coluna para virá-la.</p></li>
+        <li><h3>Guarde</h3><p>Escolha Keep e dê um nome à sua mesa. Deixe <em>Distribuir as cartas como estão</em> marcado para salvar a distribuição também.</p></li>
+        <li><h3>Volte e jogue</h3><p>Encontre-a em Seus jogos. Cada nova partida embaralha e distribui sua mesa de novo.</p></li>
+      </ol>
+      <p class="keep-note">Keep salva a quantidade de cartas em cada depósito e quais ficam viradas para cima ou para baixo. As cartas soltas ficam fora da distribuição. Você decide as regras.</p>
+      <a class="feature-link" href="make-a-game.html">Quer regras também? Crie seu próprio jogo <span aria-hidden="true">→</span></a>
     </section>
 
     <section class="mode-group" id="combinations" aria-labelledby="combos-title">
@@ -288,39 +333,6 @@
       </article>
     </section>
 
-    <section class="keep-layout section" id="keep-layout" aria-labelledby="keep-title">
-      <div class="section-heading">
-        <p class="eyebrow"><span></span> <span>Keep</span></p>
-        <h2 id="keep-title">Monte. Distribua.<br><em>Guarde.</em></h2>
-        <p>Keep salva a disposição de uma mesa e sua distribuição.</p>
-      </div>
-      <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Depósito</h3></div>
-          <p>Escolha Depósito e selecione uma forma na barra de ferramentas. Clique no feltro para colocar cada depósito. As guias ajudam a alinhá-los. Pressione Esc para terminar.</p>
-          <p id="depot-description">Veja como criar o Mini Klondike. Salve a distribuição com Keep e o Cardz abre o novo jogo com outras cartas.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Demonstração do modo Depósito" aria-describedby="depot-description">
-            <source src="../assets/demos/depot.mp4" type="video/mp4">
-            <a href="../assets/demos/depot.mp4">Assista à demonstração do Depósito</a>
-          </video>
-          <div class="demo-seek" hidden>
-            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Avançar ou retroceder na demonstração de Mini Klondike">
-            <button type="button" class="demo-toggle">Tela cheia</button>
-          </div>
-          <figcaption>Mini Klondike · Depósito, Grab e Keep</figcaption>
-        </figure>
-      </article>
-      <ol class="keep-steps">
-        <li><h3>Abra espaço para o seu jogo</h3><p>Use Pilha para o descarte e as quatro fundações, depois Coluna para as quatro pilhas do tabuleiro.</p></li>
-        <li><h3>Distribua as cartas</h3><p>Arraste uma carta do monte. Para as próximas três colunas, pressione 2, 3 e 4, respectivamente, antes de arrastar. Grab aceita qualquer número de 2 a 9. Clique duas vezes na carta de cima de cada coluna para virá-la.</p></li>
-        <li><h3>Guarde</h3><p>Escolha Keep e dê um nome à sua mesa. Deixe <em>Distribuir as cartas como estão</em> marcado para salvar a distribuição também.</p></li>
-        <li><h3>Volte e jogue</h3><p>Encontre-a em Seus jogos. Cada nova partida embaralha e distribui sua mesa de novo.</p></li>
-      </ol>
-      <p class="keep-note">Keep salva a quantidade de cartas em cada depósito e quais ficam viradas para cima ou para baixo. As cartas soltas ficam fora da distribuição. Você decide as regras.</p>
-      <a class="feature-link" href="make-a-game.html">Quer regras também? Crie seu próprio jogo <span aria-hidden="true">→</span></a>
-    </section>
     <section class="sandbox-cta"><h2>O que você vai<br>fazer com o baralho?</h2>
 <!-- build:badges -->
 <div class="store-badges"><a href="https://apps.microsoft.com/detail/9N96G6H34XCT?hl=pt-br"><img src="../assets/badges/microsoft-store-pt.svg" alt="Obtenha na Microsoft" width="161" height="44"></a><a href="https://apps.apple.com/app/id6837759947?platform=mac"><img src="../assets/badges/mac-app-store-pt.svg" alt="Baixar na Mac App Store" width="156" height="40"></a><a href="https://apps.apple.com/app/id6837759947?platform=ipad"><img src="../assets/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40"></a></div>
