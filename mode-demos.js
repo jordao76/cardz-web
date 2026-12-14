@@ -18,7 +18,6 @@ const demos = [...document.querySelectorAll('.mode-demo video')].map((video) => 
   video.id = `${video.closest('.mode-demo').id}-video`;
   button.setAttribute('aria-controls', video.id);
   video.after(button);
-  setupTimeline(video, button);
   video.controls = false;
   video.muted = true;
   video.loop = true;
@@ -42,36 +41,6 @@ const demos = [...document.querySelectorAll('.mode-demo video')].map((video) => 
   return demo;
 });
 
-// The longer walkthrough needs seeking without covering the tool island.
-function setupTimeline(video, play) {
-  const bar = video.parentElement.querySelector('.demo-seek');
-  if (!bar) return;
-  const slider = bar.querySelector('input');
-  const expand = bar.querySelector('button');
-  slider.disabled = true;
-  video.addEventListener('loadedmetadata', () => {
-    slider.max = video.duration;
-    slider.disabled = false;
-  });
-  video.addEventListener('timeupdate', () => { slider.value = video.currentTime; });
-  slider.addEventListener('input', () => { video.currentTime = Number(slider.value); });
-
-  if (document.fullscreenEnabled && video.requestFullscreen) {
-    expand.addEventListener('click', () => {
-      video.requestFullscreen().catch(() => { video.controls = true; });
-    });
-    video.addEventListener('fullscreenchange', () => {
-      video.controls = document.fullscreenElement === video;
-    });
-  } else if (video.webkitEnterFullscreen) {
-    expand.addEventListener('click', () => video.webkitEnterFullscreen());
-  } else {
-    expand.hidden = true;
-  }
-  bar.prepend(play);
-  bar.hidden = false;
-}
-
 function sync(demo) {
   if (demo.enabled && demo.visible && !document.hidden) {
     demo.video.play().catch(() => {
@@ -82,16 +51,6 @@ function sync(demo) {
   }
 }
 
-// Fetch the still a little before the demo enters view, even with reduced motion.
-// Keep this separate from the playback threshold so offscreen videos stay idle.
-const posters = new IntersectionObserver((entries, observer) => {
-  for (const { target, isIntersecting } of entries) {
-    if (!isIntersecting) continue;
-    target.poster = target.dataset.poster;
-    observer.unobserve(target);
-  }
-}, { rootMargin: '320px 0px' });
-
 const visibility = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     const demo = demos.find((item) => item.video === entry.target);
@@ -99,10 +58,7 @@ const visibility = new IntersectionObserver((entries) => {
     sync(demo);
   }
 }, { threshold: [0, .35] });
-for (const { video } of demos) {
-  if (video.dataset.poster) posters.observe(video);
-  visibility.observe(video);
-}
+demos.forEach((demo) => visibility.observe(demo.video));
 document.addEventListener('visibilitychange', () => demos.forEach(sync));
 reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches) {

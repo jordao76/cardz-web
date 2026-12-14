@@ -5,81 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" data-l10n-content="meta.description" content="Arrange your own card table in Cardz Sandbox. Move cards freely, keep your layout and its deal, and play it again from Your games.">
   <meta name="theme-color" content="#100f14">
-  <style>
-    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
-    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
-    @media (max-width: 640px) {
-      .demo-seek input { order: -1; flex-basis: 100%; }
-      .demo-seek:not([hidden]) { justify-content: space-between; }
-    }
-    .mode-links {
-      --rim: color-mix(in srgb, var(--focus) 52%, transparent);
-      display: grid;
-      grid-template-columns: 6fr 6fr 2.4fr;
-      gap: .55rem;
-      margin-top: 1.5rem;
-      padding: .65rem;
-      background: var(--felt-deep);
-      border: 1px solid var(--slot);
-      border-radius: 1.25rem;
-      box-shadow: var(--lift);
-    }
-    .mode-links div {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      padding: .2rem;
-      border: 1px solid var(--slot);
-      border-color: var(--rim);
-      border-radius: .85rem;
-    }
-    .mode-links div:last-child { grid-template-columns: 1fr 1fr; }
-    .mode-links a {
-      position: relative;
-      display: grid;
-      justify-items: center;
-      gap: .35rem;
-      padding: .55rem .15rem;
-      border-radius: .55rem;
-      color: var(--ivory);
-      font: 650 .72rem/1.15 var(--sans);
-      letter-spacing: .07em;
-      text-transform: uppercase;
-      text-decoration: none;
-    }
-    .mode-links a + a::before {
-      content: "";
-      position: absolute;
-      inset: .45rem auto .45rem 0;
-      border-left: 1px solid var(--slot);
-    }
-    .mode-links svg {
-      width: 1.5rem;
-      height: 1.5rem;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 1.6;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-    .mode-links a:hover, .mode-links a:focus-visible, .mode-links a:active {
-      background: var(--focus);
-      color: var(--felt-deep);
-      outline-offset: 1px;
-    }
-    .mode-demo, .keep-steps { scroll-margin-top: 1.5rem; }
-    @media (min-width: 62rem) and (max-width: 70rem) {
-      .mode-links a { font-size: .68rem; letter-spacing: .04em; }
-    }
-    @media (max-width: 62rem) {
-      .mode-links { grid-template-columns: 1fr 1fr; }
-      .mode-links div { grid-template-columns: repeat(3, 1fr); row-gap: .35rem; }
-      .mode-links div:last-child { grid-column: 1 / -1; }
-      .mode-links a:nth-child(4)::before { display: none; }
-    }
-    @media (max-width: 40rem) {
-      .mode-links { grid-template-columns: 1fr; }
-    }
-  </style>
   <title data-l10n="meta.title">Sandbox — Cardz</title>
   <link rel="icon" href="assets/cardz-logo.png">
   <link rel="stylesheet" href="styles.css?v=abf1d9e9">
@@ -114,123 +39,21 @@
       <div><p class="eyebrow light"><span></span> <span data-l10n="hero.eyebrow">Sandbox</span></p><h1 data-l10n="hero.heading">Just a deck.<br><em>No rules.</em></h1><p class="lede" data-l10n="hero.lede">Put any card anywhere. Make up a game, replay a family favourite, test an idea—or simply make a satisfying mess.</p></div>
       <div class="sandbox-deck" aria-hidden="true"><img class="demo-card" src="assets/cards/filigree-queen-spades.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="assets/cards/scarab-back.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="assets/cards/ornamental-seven-diamonds.webp" alt="" width="252" height="342" loading="lazy"></div>
     </section>
-    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span data-l10n="intro.eyebrow">How it works</span></p><h2 data-l10n="intro.heading">Three gestures.<br>Thirteen modes.</h2></div><div><p data-l10n="intro.text">Drag to move, double-tap to flip, and drop near a depot to snap. That is all you need. When you want more control, the toolbar's modes change what your next gesture does.</p></div></section>
+    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span data-l10n="intro.eyebrow">How it works</span></p><h2 data-l10n="intro.heading">Three gestures.<br>Twelve modes.</h2></div><div><p data-l10n="intro.text">Drag to move, double-tap to flip, and drop near a depot to snap. That is all you need. When you want more control, the toolbar's modes change what your next gesture does.</p></div></section>
     <section aria-label="How modes work" data-l10n-aria-label="basics.label">
       <ul class="mode-basics">
-        <li><h3 data-l10n="basics.once">For one gesture</h3><p data-l10n="basics.once-text">Tap a chip or press its key. Most modes switch off after your next drag or double-tap.</p></li>
-        <li><h3 data-l10n="basics.lock">Or keep it on</h3><p data-l10n="basics.lock-text">For most modes, double-tap the chip to keep it on. Tap once to switch it off. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.</p></li>
-        <li><h3 data-l10n="basics.combine">Combine them</h3><p data-l10n="basics.combine-text">Use Grab to set how many cards Fish, Spread, Order or Hand moves. Try Trawl with Corral to gather loose cards into a pile.</p></li>
+        <li><h3 data-l10n="basics.once">For one gesture</h3><p data-l10n="basics.once-text">Click a chip or press its key. The mode applies to your next drag or double-tap, then switches itself off.</p></li>
+        <li><h3 data-l10n="basics.lock">Or keep it on</h3><p data-l10n="basics.lock-text">Hold Ctrl (⌘ on the Mac) as you press the key, or long-press the chip, and the mode stays on until you switch it off.</p></li>
+        <li><h3 data-l10n="basics.combine">Combine them</h3><p data-l10n="basics.combine-text">Grab sets a count that Fish, Spread and Order then use. Rotate turns whatever All, Spread, Fish or Grab picks up.</p></li>
       </ul>
     </section>
 
-    <section class="mode-group" id="modes" aria-labelledby="modes-title">
-      <h2 id="modes-title" data-l10n="modes.heading">Table modes</h2>
-      <nav class="mode-links" aria-labelledby="modes-title">
-        <div>
-          <a href="#all-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#all"></use></svg>
-            <span data-l10n="all.name">All</span>
-          </a>
-          <a href="#spread-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#spread"></use></svg>
-            <span data-l10n="spread.name">Spread</span>
-          </a>
-          <a href="#order-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#order"></use></svg>
-            <span data-l10n="order.name">Order</span>
-          </a>
-          <a href="#fish-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#fish"></use></svg>
-            <span data-l10n="fish.name">Fish</span>
-          </a>
-          <a href="#hand-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#hand"></use></svg>
-            <span data-l10n="hand.name">Hand</span>
-          </a>
-          <a href="#corral-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#corral"></use></svg>
-            <span data-l10n="corral.name">Corral</span>
-          </a>
-        </div>
-        <div>
-          <a href="#grab-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#grab"></use></svg>
-            <span data-l10n="grab.name">Grab</span>
-          </a>
-          <a href="#trawl-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#trawl"></use></svg>
-            <span data-l10n="trawl.name">Trawl</span>
-          </a>
-          <a href="#rotate-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#rotate"></use></svg>
-            <span data-l10n="rotate.name">Rotate</span>
-          </a>
-          <a href="#dive-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#dive"></use></svg>
-            <span data-l10n="dive.name">Dive</span>
-          </a>
-          <a href="#shuffle-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#shuffle"></use></svg>
-            <span data-l10n="shuffle.name">Shuffle</span>
-          </a>
-          <a href="#orient-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#orient"></use></svg>
-            <span data-l10n="orient.name">Orient</span>
-          </a>
-        </div>
-        <div>
-          <a href="#depot-demo">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#depot"></use></svg>
-            <span data-l10n="depot.name">Depot</span>
-          </a>
-          <a href="#keep-steps">
-            <svg aria-hidden="true" focusable="false"><use href="assets/tool-island.svg#keep"></use></svg>
-            <span data-l10n="keep.eyebrow">Keep</span>
-          </a>
-        </div>
-      </nav>
-      <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 id="all-title" data-l10n="all.name">All</h3></div>
-          <p data-l10n="all.text">Pick up every card in the connected pile, however messy. On a double-tap, flip the whole group together.</p>
-          <p id="all-description" data-l10n="all.description">Watch the queen of hearts carry all four overlapping cards with her.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/all-poster.webp" width="1210" height="500" aria-label="All mode demonstration" data-l10n-aria-label="all.video" aria-describedby="all-description">
-            <source src="assets/demos/all.mp4" type="video/mp4">
-            <a href="assets/demos/all.mp4" data-l10n="all.fallback">Watch the All demonstration</a>
-          </video>
-          <figcaption data-l10n="all.caption">Recorded in Cardz · All</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title" data-l10n="spread.name">Spread</h3></div>
-          <p data-l10n="spread.text">Drag the top card of a pile and the pile opens into a fan behind it, in whatever direction you drag. The bottom card stays put.</p>
-          <p id="spread-description" data-l10n="spread.description">Watch the pile open behind the queen of hearts as she is dragged to the right.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/spread-poster.webp" width="1210" height="500" aria-label="Spread mode demonstration" data-l10n-aria-label="spread.video" aria-describedby="spread-description">
-            <source src="assets/demos/spread.mp4" type="video/mp4">
-            <a href="assets/demos/spread.mp4" data-l10n="spread.fallback">Watch the Spread demonstration</a>
-          </video>
-          <figcaption data-l10n="spread.caption">Recorded in Cardz · Spread</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title" data-l10n="order.name">Order</h3></div>
-          <p data-l10n="order.text">Drag a card along its own fan to a new position. The neighbouring cards slide aside to make room.</p>
-          <p id="order-description" data-l10n="order.description">Watch the queen of hearts move from the middle of the fan to its left end as the other cards slide aside.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/order-poster.webp" width="1210" height="500" aria-label="Order mode demonstration" data-l10n-aria-label="order.video" aria-describedby="order-description">
-            <source src="assets/demos/order.mp4" type="video/mp4">
-            <a href="assets/demos/order.mp4" data-l10n="order.fallback">Watch the Order demonstration</a>
-          </video>
-          <figcaption data-l10n="order.caption">Recorded in Cardz · Order</figcaption>
-        </figure>
-      </article>
+    <section class="mode-group" id="modes" aria-labelledby="carry-title">
+      <div class="mode-group-head">
+        <p class="eyebrow"><span></span> <span data-l10n="carry.eyebrow">Table modes</span></p>
+        <h2 id="carry-title" data-l10n="carry.heading">What comes with the card</h2>
+        <p data-l10n="carry.lede">A drag lifts the card you press and everything fanned on top of it. These modes change what travels.</p>
+      </div>
       <article class="mode-demo" id="fish-demo" aria-labelledby="fish-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">F</span><h3 id="fish-title" data-l10n="fish.name">Fish</h3></div>
@@ -238,49 +61,21 @@
           <p id="fish-description" data-l10n="fish.description">Watch the queen of hearts slide out from under the six of clubs and drop into the empty pile, while the fan closes up behind her.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/fish-poster.webp" width="1210" height="500" aria-label="Fish mode demonstration" data-l10n-aria-label="fish.video" aria-describedby="fish-description">
+          <video controls playsinline preload="none" poster="assets/demos/fish-poster.webp" width="1210" height="500" aria-label="Fish mode demonstration" data-l10n-aria-label="fish.video" aria-describedby="fish-description">
             <source src="assets/demos/fish.mp4" type="video/mp4">
             <a href="assets/demos/fish.mp4" data-l10n="fish.fallback">Watch the Fish demonstration</a>
           </video>
           <figcaption data-l10n="fish.caption">Recorded in Cardz · Fish</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="hand-demo" aria-labelledby="hand-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">N</span><h3 id="hand-title" data-l10n="hand.name">Hand</h3></div>
-          <p data-l10n="hand.text">Drag a card along a fan to change its place. Pull it clear of the fan to take it out, all in one gesture.</p>
-          <p id="hand-description" data-l10n="hand.description">Watch the queen of hearts slide past three cards and then leave the fan.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/hand-poster.webp" width="1210" height="500" aria-label="Hand mode demonstration" data-l10n-aria-label="hand.video" aria-describedby="hand-description">
-            <source src="assets/demos/hand.mp4" type="video/mp4">
-            <a href="assets/demos/hand.mp4" data-l10n="hand.fallback">Watch the Hand demonstration</a>
-          </video>
-          <figcaption data-l10n="hand.caption">Recorded in Cardz · Hand</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title" data-l10n="corral.name">Corral</h3></div>
-          <p data-l10n="corral.text">Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip, or press and hold it, to pick the shape.</p>
-          <p id="corral-description" data-l10n="corral.description">Watch four overlapping cards gather under the queen of hearts into a squared pile. The seven of clubs touches none of them, so it stays put.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/corral-poster.webp" width="1210" height="500" aria-label="Corral mode demonstration" data-l10n-aria-label="corral.video" aria-describedby="corral-description">
-            <source src="assets/demos/corral.mp4" type="video/mp4">
-            <a href="assets/demos/corral.mp4" data-l10n="corral.fallback">Watch the Corral demonstration</a>
-          </video>
-          <figcaption data-l10n="corral.caption">Recorded in Cardz · Corral</figcaption>
-        </figure>
-      </article>
       <article class="mode-demo" id="grab-demo" aria-labelledby="grab-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">G</span><h3 id="grab-title" data-l10n="grab.name">Grab</h3></div>
-          <p data-l10n="grab.text">Take several cards from the top of a pile together. Press a number from 2 to 9 to choose how many. Combine Grab with Fish to take cards from the middle.</p>
-          <p id="grab-description" data-l10n="grab.description">Watch Grab and Fish pull three red cards out of the middle of the fan together, leaving the cards on either side in place.</p>
+          <p data-l10n="grab.text">Take the top cards of a pile as one packet. Click the chip to cycle through 2, 3 and 5, or press a number from 2 to 9. With Fish, the packet can come from anywhere in the pile.</p>
+          <p id="grab-description" data-l10n="grab.description">Watch three red cards come out of the middle of the fan together, leaving the cards on either side where they were.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/grab-poster.webp" width="1210" height="500" aria-label="Grab mode demonstration" data-l10n-aria-label="grab.video" aria-describedby="grab-description">
+          <video controls playsinline preload="none" poster="assets/demos/grab-poster.webp" width="1214" height="500" aria-label="Grab mode demonstration" data-l10n-aria-label="grab.video" aria-describedby="grab-description">
             <source src="assets/demos/grab.mp4" type="video/mp4">
             <a href="assets/demos/grab.mp4" data-l10n="grab.fallback">Watch the Grab demonstration</a>
           </video>
@@ -294,70 +89,93 @@
           <p id="trawl-description" data-l10n="trawl.description">Watch the queen of hearts sweep left across the table and pick up three loose cards on her way.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/trawl-poster.webp" width="1210" height="500" aria-label="Trawl mode demonstration" data-l10n-aria-label="trawl.video" aria-describedby="trawl-description">
+          <video controls playsinline preload="none" poster="assets/demos/trawl-poster.webp" width="1218" height="486" aria-label="Trawl mode demonstration" data-l10n-aria-label="trawl.video" aria-describedby="trawl-description">
             <source src="assets/demos/trawl.mp4" type="video/mp4">
             <a href="assets/demos/trawl.mp4" data-l10n="trawl.fallback">Watch the Trawl demonstration</a>
           </video>
           <figcaption data-l10n="trawl.caption">Recorded in Cardz · Trawl</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="rotate-demo" aria-labelledby="rotate-title">
+      <div class="modes-grid">
+        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 data-l10n="all.name">All</h3></div><p data-l10n="all.text">Pick up every card in the connected pile, however messy. On a double-tap, flip the whole group together.</p></article>
+      </div>
+    </section>
+
+    <section class="mode-group" aria-labelledby="land-title">
+      <div class="mode-group-head">
+        <h2 id="land-title" data-l10n="land.heading">How the cards land</h2>
+        <p data-l10n="land.lede">Shape the cards as they move: open them out, gather them up, or put one in its place.</p>
+      </div>
+      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3 id="rotate-title" data-l10n="rotate.name">Rotate</h3></div>
-          <p data-l10n="rotate.text">Turn a card as you drag. Combine it with All, Spread, Fish or Grab to turn a whole group.</p>
-          <p id="rotate-description" data-l10n="rotate.description">Watch the queen of hearts turn a quarter turn clockwise.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title" data-l10n="spread.name">Spread</h3></div>
+          <p data-l10n="spread.text">Drag the top card of a pile and the pile opens into a fan behind it, in whatever direction you drag. The bottom card stays put.</p>
+          <p id="spread-description" data-l10n="spread.description">Watch the pile open behind the queen of hearts as she is dragged to the right.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/rotate-poster.webp" width="1210" height="500" aria-label="Rotate mode demonstration" data-l10n-aria-label="rotate.video" aria-describedby="rotate-description">
-            <source src="assets/demos/rotate.mp4" type="video/mp4">
-            <a href="assets/demos/rotate.mp4" data-l10n="rotate.fallback">Watch the Rotate demonstration</a>
+          <video controls playsinline preload="none" poster="assets/demos/spread-poster.webp" width="1214" height="494" aria-label="Spread mode demonstration" data-l10n-aria-label="spread.video" aria-describedby="spread-description">
+            <source src="assets/demos/spread.mp4" type="video/mp4">
+            <a href="assets/demos/spread.mp4" data-l10n="spread.fallback">Watch the Spread demonstration</a>
           </video>
-          <figcaption data-l10n="rotate.caption">Recorded in Cardz · Rotate</figcaption>
+          <figcaption data-l10n="spread.caption">Recorded in Cardz · Spread</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="dive-demo" aria-labelledby="dive-title">
+      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3 id="dive-title" data-l10n="dive.name">Dive</h3></div>
-          <p data-l10n="dive.text">Send the cards you drag to the back instead of the front, so they tuck under whatever you drop them on.</p>
-          <p id="dive-description" data-l10n="dive.description">Watch the queen of hearts slip under the queen of clubs at the left end of the row.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title" data-l10n="corral.name">Corral</h3></div>
+          <p data-l10n="corral.text">Drag one card of an overlapping cluster and the rest gather to it, settling into a pile, column, row or fan. Right-click the chip, or press and hold it, to pick the shape.</p>
+          <p id="corral-description" data-l10n="corral.description">Watch four overlapping cards gather under the queen of hearts into a squared pile. The seven of clubs touches none of them, so it stays put.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/dive-poster.webp" width="1210" height="500" aria-label="Dive mode demonstration" data-l10n-aria-label="dive.video" aria-describedby="dive-description">
-            <source src="assets/demos/dive.mp4" type="video/mp4">
-            <a href="assets/demos/dive.mp4" data-l10n="dive.fallback">Watch the Dive demonstration</a>
+          <video controls playsinline preload="none" poster="assets/demos/corral-poster.webp" width="1212" height="500" aria-label="Corral mode demonstration" data-l10n-aria-label="corral.video" aria-describedby="corral-description">
+            <source src="assets/demos/corral.mp4" type="video/mp4">
+            <a href="assets/demos/corral.mp4" data-l10n="corral.fallback">Watch the Corral demonstration</a>
           </video>
-          <figcaption data-l10n="dive.caption">Recorded in Cardz · Dive</figcaption>
+          <figcaption data-l10n="corral.caption">Recorded in Cardz · Corral</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="shuffle-demo" aria-labelledby="shuffle-title">
+      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3 id="shuffle-title" data-l10n="shuffle.name">Shuffle</h3></div>
-          <p data-l10n="shuffle.text">Make the next double-tap shuffle the pile in place instead of flipping it. Its second setting sorts the pile into order.</p>
-          <p id="shuffle-description" data-l10n="shuffle.description">Watch the queen of hearts move from the right end to third from the left as the seven cards change places.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title" data-l10n="order.name">Order</h3></div>
+          <p data-l10n="order.text">Drag a card along its own fan to a new position. The neighbouring cards slide aside to make room.</p>
+          <p id="order-description" data-l10n="order.description">Watch the queen of hearts move from the middle of the fan to its left end as the other cards slide aside.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/shuffle-poster.webp" width="1210" height="500" aria-label="Shuffle mode demonstration" data-l10n-aria-label="shuffle.video" aria-describedby="shuffle-description">
-            <source src="assets/demos/shuffle.mp4" type="video/mp4">
-            <a href="assets/demos/shuffle.mp4" data-l10n="shuffle.fallback">Watch the Shuffle demonstration</a>
+          <video controls playsinline preload="none" poster="assets/demos/order-poster.webp" width="1210" height="500" aria-label="Order mode demonstration" data-l10n-aria-label="order.video" aria-describedby="order-description">
+            <source src="assets/demos/order.mp4" type="video/mp4">
+            <a href="assets/demos/order.mp4" data-l10n="order.fallback">Watch the Order demonstration</a>
           </video>
-          <figcaption data-l10n="shuffle.caption">Recorded in Cardz · Shuffle</figcaption>
+          <figcaption data-l10n="order.caption">Recorded in Cardz · Order</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="orient-demo" aria-labelledby="orient-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3 id="orient-title" data-l10n="orient.name">Orient</h3></div>
-          <p data-l10n="orient.text">Make the next double-tap turn every card face-up, or on its second setting face-down. Tidies a mixed pile in one tap.</p>
-          <p id="orient-description" data-l10n="orient.description">Watch four cards turn face up while the other three stay as they are.</p>
+      <div class="modes-grid">
+        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3 data-l10n="rotate.name">Rotate</h3></div><p data-l10n="rotate.text">Turn a card as you drag. Combine it with All, Spread, Fish or Grab to turn a whole group.</p></article>
+      </div>
+    </section>
+
+    <section class="mode-group" aria-label="Depth and double-taps" data-l10n-aria-label="pair.label">
+      <div class="mode-group-pair">
+        <div>
+          <div class="mode-group-head">
+            <h2 id="depth-title" data-l10n="depth.heading">Above or below</h2>
+            <p data-l10n="depth.lede">Every drag lands on top, unless you say otherwise.</p>
+          </div>
+          <div class="modes-grid">
+            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3 data-l10n="dive.name">Dive</h3></div><p data-l10n="dive.text">Send the cards you drag to the back instead of the front, so they tuck under whatever you drop them on.</p></article>
+          </div>
         </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/orient-poster.webp" width="1210" height="500" aria-label="Orient mode demonstration" data-l10n-aria-label="orient.video" aria-describedby="orient-description">
-            <source src="assets/demos/orient.mp4" type="video/mp4">
-            <a href="assets/demos/orient.mp4" data-l10n="orient.fallback">Watch the Orient demonstration</a>
-          </video>
-          <figcaption data-l10n="orient.caption">Recorded in Cardz · Orient</figcaption>
-        </figure>
-      </article>
-      <p class="mode-group-note" data-l10n="tap.note">Combine Shuffle or Orient with All to affect the whole connected pile, or with Grab to affect just the top cards.</p>
+        <div>
+          <div class="mode-group-head">
+            <h2 id="tap-title" data-l10n="tap.heading">What a double-tap does</h2>
+            <p data-l10n="tap.lede">A double-tap flips a card. These make it do something else.</p>
+          </div>
+          <div class="modes-grid">
+            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3 data-l10n="shuffle.name">Shuffle</h3></div><p data-l10n="shuffle.text">Make the next double-tap shuffle the pile in place instead of flipping it. Its second setting sorts the pile into order.</p></article>
+            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3 data-l10n="orient.name">Orient</h3></div><p data-l10n="orient.text">Make the next double-tap turn every card face-up, or on its second setting face-down. Tidies a mixed pile in one tap.</p></article>
+          </div>
+          <p class="mode-group-note" data-l10n="tap.note">All and Grab work here too: act on the whole connected pile, or just its top cards.</p>
+        </div>
+      </div>
     </section>
 
     <section class="keep-layout section" id="keep-layout" aria-labelledby="keep-title">
@@ -369,65 +187,26 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title" data-l10n="depot.name">Depot</h3></div>
-          <p data-l10n="depot.text">Choose Depot and pick a shape from the toolbar. Click the felt to place each depot. The guides help you line them up. Press Esc to finish.</p>
-          <p id="depot-description" data-l10n="depot.description">Watch Mini Klondike take shape. Save the deal with Keep and Cardz opens the new game with fresh cards.</p>
+          <p data-l10n="depot.text">Choose Depot, then click or tap the felt to stamp a landing spot with no rules: a pile, column, row or fan. Stamp it onto a messy pile and the cards take its shape. Right-click the chip, or press and hold it, to choose the shape.</p>
+          <p id="depot-description" data-l10n="depot.description">Watch a fan-shaped landing spot drop onto a messy pile, and every card take its shape.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/depot-poster.webp" width="1376" height="920" aria-label="Depot mode demonstration" data-l10n-aria-label="depot.video" aria-describedby="depot-description">
+          <video controls playsinline preload="none" poster="assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Depot mode demonstration" data-l10n-aria-label="depot.video" aria-describedby="depot-description">
             <source src="assets/demos/depot.mp4" type="video/mp4">
             <a href="assets/demos/depot.mp4" data-l10n="depot.fallback">Watch the Depot demonstration</a>
           </video>
-          <div class="demo-seek" hidden>
-            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Seek through the Mini Klondike demo" data-l10n-aria-label="depot.seek">
-            <button type="button" class="demo-toggle" data-l10n="depot.fullscreen">Full screen</button>
-          </div>
-          <figcaption data-l10n="depot.caption">Mini Klondike · Depot, Grab and Keep</figcaption>
+          <figcaption data-l10n="depot.caption">Recorded in Cardz · Depot</figcaption>
         </figure>
       </article>
-      <ol class="keep-steps" id="keep-steps">
-        <li><h3 data-l10n="keep.step1">Make room for your game</h3><p data-l10n="keep.step1-text">Use Pile for the waste and four foundations, then Column for the four tableau piles.</p></li>
-        <li><h3 data-l10n="keep.step2">Deal it out</h3><p data-l10n="keep.step2-text">Drag one card from the stock. For the next three columns, press 2, 3, then 4 before dragging. Grab accepts any number from 2 to 9. Double-click each top card to flip it.</p></li>
+      <ol class="keep-steps">
+        <li><h3 data-l10n="keep.step1">Make room for your game</h3><p data-l10n="keep.step1-text">Stamp a depot for each pile your game needs.</p></li>
+        <li><h3 data-l10n="keep.step2">Deal it out</h3><p data-l10n="keep.step2-text">Deal cards from the stock onto them, face up or face down.</p></li>
         <li><h3 data-l10n="keep.step3">Keep it</h3><p data-l10n="keep.step3-text">Choose Keep and name your table. Leave <em>Deal the cards as they lie</em> ticked to save the deal too.</p></li>
         <li><h3 data-l10n="keep.step4">Come back and play</h3><p data-l10n="keep.step4-text">Find it in Your games. Every new game shuffles and deals your table again.</p></li>
       </ol>
-      <p class="keep-note" data-l10n="keep.note">Keep saves the number of cards in each depot and which way they face. Loose cards stay out of the deal. You play by your own rules.</p>
+      <p class="keep-note" data-l10n="keep.note">A kept deal is its shape, not its cards: three face down and one face up on this pile, never the ace of spades. Cards loose on the felt are left out.</p>
       <a class="feature-link" href="make-a-game.html" data-l10n="keep.make">Want rules too? Make your own game <span aria-hidden="true">→</span></a>
     </section>
-
-    <section class="mode-group" id="combinations" aria-labelledby="combos-title">
-      <div class="mode-group-head">
-        <h2 id="combos-title" data-l10n="combos.heading">Combine two modes</h2>
-      </div>
-      <article class="mode-demo" id="grab-hand-demo" aria-labelledby="grab-hand-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><h3 id="grab-hand-title" data-l10n="grab-hand.name">Grab + Hand</h3></div>
-          <p data-l10n="grab-hand.text">Click Grab twice to select three cards, then choose Hand. Drag the queen of hearts from the left fan onto the two sevens in the right fan.</p>
-          <p id="grab-hand-description" data-l10n="grab-hand.description">Watch the three red cards slide past the eight and the six, then settle into the second fan together.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/grab-hand-poster.webp" width="1210" height="500" aria-label="Grab + Hand demonstration" data-l10n-aria-label="grab-hand.video" aria-describedby="grab-hand-description">
-            <source src="assets/demos/grab-hand.mp4" type="video/mp4">
-            <a href="assets/demos/grab-hand.mp4" data-l10n="grab-hand.fallback">Watch the Grab + Hand demonstration</a>
-          </video>
-          <figcaption data-l10n="grab-hand.caption">Recorded in Cardz · Grab + Hand</figcaption>
-        </figure>
-      </article>
-      <article class="mode-demo" id="trawl-corral-demo" aria-labelledby="trawl-corral-title">
-        <div class="mode-demo-copy">
-          <div class="mode-top"><h3 id="trawl-corral-title" data-l10n="trawl-corral.name">Trawl + Corral</h3></div>
-          <p data-l10n="trawl-corral.text">Choose Trawl and set Corral to Pile. Start with two overlapping cards and drag the top one across the loose cards.</p>
-          <p id="trawl-corral-description" data-l10n="trawl-corral.description">Watch the queen of hearts sweep up three more cards and bring all five back to the centre in one pile.</p>
-        </div>
-        <figure class="mode-demo-film">
-          <video controls playsinline preload="none" data-poster="assets/demos/trawl-corral-poster.webp" width="1210" height="500" aria-label="Trawl + Corral demonstration" data-l10n-aria-label="trawl-corral.video" aria-describedby="trawl-corral-description">
-            <source src="assets/demos/trawl-corral.mp4" type="video/mp4">
-            <a href="assets/demos/trawl-corral.mp4" data-l10n="trawl-corral.fallback">Watch the Trawl + Corral demonstration</a>
-          </video>
-          <figcaption data-l10n="trawl-corral.caption">Recorded in Cardz · Trawl + Corral</figcaption>
-        </figure>
-      </article>
-    </section>
-
     <section class="sandbox-cta"><h2 data-l10n="cta.heading">What will you<br>do with the deck?</h2>
 <!-- build:badges -->
 <div class="store-badges"><a href="https://apps.microsoft.com/detail/9N96G6H34XCT"><img src="assets/badges/microsoft-store-en.svg" alt="Get it from Microsoft" width="161" height="44"></a><a href="https://apps.apple.com/app/id6837759947?platform=mac"><img src="assets/badges/mac-app-store-en.svg" alt="Download on the Mac App Store" width="156" height="40"></a><a href="https://apps.apple.com/app/id6837759947?platform=ipad"><img src="assets/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a></div>
@@ -437,6 +216,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>Solitaire, your way.</p><div><a href="games/">Games</a><a href="decks.html">Decks</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Make a game</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Privacy</a><a href="mailto:cardz@roderic.dev">Contact</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="mode-demos.js?v=bdb5f717"></script>
+  <script src="mode-demos.js?v=863bb74b"></script>
 </body>
 </html>
