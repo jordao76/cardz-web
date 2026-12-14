@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "culture": "pt",
-  "generated": "2026-11-25T20:09:22Z",
+  "generated": "2026-12-14T21:43:50Z",
   "layout": {
     "cardWidth": 84,
     "cardHeight": 114,
@@ -3495,7 +3495,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 0.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3503,7 +3503,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 1.55,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3511,7 +3511,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 2.35,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3519,7 +3519,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 3.15,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3527,7 +3527,7 @@
             "type": "stock",
             "col": 0.5,
             "row": 3.95,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3535,7 +3535,7 @@
             "type": "waste",
             "col": 0.5,
             "row": 4.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3575,7 +3575,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3590,7 +3590,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3642,7 +3642,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3657,7 +3657,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3695,7 +3695,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3710,7 +3710,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3762,7 +3762,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3777,7 +3777,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3815,7 +3815,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3830,7 +3830,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3882,7 +3882,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3897,7 +3897,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3935,7 +3935,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3950,7 +3950,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4002,7 +4002,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4017,7 +4017,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4105,28 +4105,28 @@
             "type": "tableau",
             "col": 3,
             "row": 0,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-2",
             "type": "tableau",
             "col": 3,
             "row": 1,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-3",
             "type": "tableau",
             "col": 3,
             "row": 2,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-4",
             "type": "tableau",
             "col": 3,
             "row": 3,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "right-1",
@@ -5200,8 +5200,22 @@
       "name": "Klondike with Jokers",
       "family": "Klondike",
       "sandbox": false,
-      "rules": "**Objetivo:** monte as quatro fundações do Ás ao Rei, cada uma em um só naipe.\n\n- Jogue como no Klondike: as colunas do tableau descem em **cores alternadas**, uma coluna vazia aceita um **Rei**, e o monte vira uma carta por vez para o descarte, quantas vezes você quiser.\n- Os dois **Curingas** valem por qualquer carta. Numa coluna, um Curinga vale pela carta que a coluna esperava; numa coluna vazia, por um Rei.\n- Um Curinga pode ir para uma **fundação**, onde vale pela próxima carta; numa fundação vazia, é um Ás de qualquer naipe.\n- Quando aparecer uma carta que o Curinga substitui, solte-a na coluna ou na fundação do Curinga, mesmo com ele coberto: a carta **toma o lugar dele** e o Curinga volta para onde a carta estava, pronto para jogar de novo.\n- Você vence quando as 52 cartas estiverem nas fundações; os Curingas podem terminar em qualquer lugar.\n- Sua **pontuação**, guardada numa vitória: 10 por carta nas fundações (um Curinga não conta), 5 por carta do tableau virada, e 100 a menos cada vez que o descarte volta para o monte. Nunca fica abaixo de 0.",
+      "rules": "**Objetivo:** monte as quatro fundações do Ás ao Rei, cada uma em um só naipe.\n\n- Jogue como no Klondike: as colunas do tableau descem em **cores alternadas**, uma coluna vazia aceita um **Rei**, e o monte vira para o descarte **uma carta por vez**, ou **três cartas por vez** na Compra 3, em que apenas a carta do topo do descarte está em jogo. Recicle o descarte quantas vezes quiser.\n- Os dois **Curingas** valem por qualquer carta. Numa coluna, um Curinga vale pela carta que a coluna esperava; numa coluna vazia, por um Rei.\n- Um Curinga pode ir para uma **fundação**, onde vale pela próxima carta; numa fundação vazia, é um Ás de qualquer naipe. Você pode tirar a carta do topo de uma fundação e colocá-la de volta em jogo.\n- Quando aparecer uma carta que o Curinga substitui, solte-a na coluna ou na fundação do Curinga, mesmo com ele coberto: a carta **toma o lugar dele** e o Curinga volta para onde a carta estava, pronto para jogar de novo.\n- Você vence quando as 52 cartas estiverem nas fundações; os Curingas podem terminar em qualquer lugar.\n- Sua **pontuação**, guardada numa vitória: 10 por carta nas fundações (um Curinga não conta), 5 por carta do tableau virada, e 100 a menos cada vez que o descarte volta para o monte (na Compra 3, 20 a menos a cada vez depois da terceira passagem). Nunca fica abaixo de 0.",
       "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Compra",
+        "label": "1",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Compra",
+            "value": "one",
+            "label": "1"
+          }
+        ]
+      },
       "decks": {
         "packs": 1,
         "cards": 54,
@@ -5223,6 +5237,129 @@
             "col": 1,
             "row": 0,
             "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6,
+            "row": 1,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "klondike-with-jokers-draw-3",
+      "name": "Klondike with Jokers (Draw 3)",
+      "family": "Klondike",
+      "sandbox": false,
+      "rules": "**Objetivo:** monte as quatro fundações do Ás ao Rei, cada uma em um só naipe.\n\n- Jogue como no Klondike: as colunas do tableau descem em **cores alternadas**, uma coluna vazia aceita um **Rei**, e o monte vira para o descarte **uma carta por vez**, ou **três cartas por vez** na Compra 3, em que apenas a carta do topo do descarte está em jogo. Recicle o descarte quantas vezes quiser.\n- Os dois **Curingas** valem por qualquer carta. Numa coluna, um Curinga vale pela carta que a coluna esperava; numa coluna vazia, por um Rei.\n- Um Curinga pode ir para uma **fundação**, onde vale pela próxima carta; numa fundação vazia, é um Ás de qualquer naipe. Você pode tirar a carta do topo de uma fundação e colocá-la de volta em jogo.\n- Quando aparecer uma carta que o Curinga substitui, solte-a na coluna ou na fundação do Curinga, mesmo com ele coberto: a carta **toma o lugar dele** e o Curinga volta para onde a carta estava, pronto para jogar de novo.\n- Você vence quando as 52 cartas estiverem nas fundações; os Curingas podem terminar em qualquer lugar.\n- Sua **pontuação**, guardada numa vitória: 10 por carta nas fundações (um Curinga não conta), 5 por carta do tableau virada, e 100 a menos cada vez que o descarte volta para o monte (na Compra 3, 20 a menos a cada vez depois da terceira passagem). Nunca fica abaixo de 0.",
+      "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Compra",
+        "label": "3",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Compra",
+            "value": "three",
+            "label": "3"
+          }
+        ]
+      },
+      "decks": {
+        "packs": 1,
+        "cards": 54,
+        "jokers": 2
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "right"
           },
           {
             "name": "found-1",
@@ -6322,7 +6459,6 @@
     {
       "slug": "puss-in-the-corner",
       "name": "Puss in the Corner",
-      "family": "Calculation",
       "sandbox": false,
       "rules": "**Objetivo:** leve todas as cartas para as quatro fundações.\n\n- As fundações começam com os quatro **Ases** e sobem **pela cor** até o Rei: vermelho sobre vermelho, preto sobre preto, seja qual for o naipe.\n- Jogue a carta virada do monte direto numa fundação, ou estacione-a em uma das quatro pilhas de espera.\n- As pilhas de espera aceitam cartas do monte em qualquer ordem, mas só a carta do topo pode sair, e só para uma fundação.\n- Quando o monte acabar, toque nele **uma vez** para recolher as pilhas de espera em ordem como um novo monte.\n- Sua **pontuação** é o número de cartas nas fundações, 52 numa vitória.",
       "inApp": true,
@@ -7092,7 +7228,7 @@
         "Addiction"
       ],
       "sandbox": false,
-      "rules": "**Objetivo:** ordene cada fileira do **Dois ao Rei** num só naipe.\n\n- Os Ases são retirados, deixando quatro buracos.\n- Preencha um buraco com a carta **um acima, do mesmo naipe**, da carta à sua esquerda. Um buraco na **primeira coluna** aceita qualquer **Dois**.\n- Um buraco à direita de um Rei, ou de outro buraco, fica vazio.\n- **Sem jogadas?** Toque no monte para redistribuir, **duas vezes** no máximo. Cada fileira mantém sua sequência a partir de um Dois na primeira coluna; as outras cartas são embaralhadas e distribuídas de novo, com um buraco depois de cada sequência.",
+      "rules": "**Objetivo:** ordene cada fileira do **Dois ao Rei** num só naipe.\n\n- Os Ases são retirados, deixando quatro buracos.\n- Preencha um buraco com a carta **um acima, do mesmo naipe**, da carta à sua esquerda. Um buraco na **primeira coluna** aceita qualquer **Dois**.\n- Um buraco à direita de um Rei, ou de outro buraco, fica vazio.\n- **Sem jogadas?** Toque no monte para redistribuir, **duas vezes** no máximo. Cada fileira mantém sua sequência a partir de um Dois na primeira coluna; as outras cartas são embaralhadas e distribuídas de novo, com um buraco depois de cada sequência.\n- Com a tela na vertical, as fileiras viram colunas, lidas de cima para baixo.",
       "inApp": true,
       "decks": {
         "packs": 1,
@@ -8066,6 +8202,149 @@
             "col": 4,
             "row": 2.75,
             "fan": "none"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boomerang",
+      "name": "Boomerang",
+      "sandbox": false,
+      "rules": "**Objetivo:** monte os dois baralhos em quatro fundações, uma por naipe. Cada uma **sobe do 7 ao Ás e depois desce do Rei ao 7**, e termina no outro Ás: 7 8 9 10 J Q K A K Q J 10 9 8 7 A. O jogo usa dois baralhos de piquet, 64 cartas sem os 2 a 6.\n\n- Um **7** começa uma fundação vazia, uma só fundação por naipe.\n- **Doze pilhas** de uma carta cada formam o tableau. Uma pilha sobe **ou desce no mesmo naipe**, uma carta por vez, mas **mantém o sentido** que suas duas primeiras cartas definem. O Ás conta abaixo do 7 e não vai sobre um Rei.\n- Um **espaço vazio** é preenchido na hora pelo descarte, ou pelo monte quando o descarte está vazio.\n- Vire o monte **uma carta por vez** para o descarte; a carta do topo do descarte está disponível. **Não há redistribuição**.\n- Sua **pontuação** é o número de cartas nas fundações, 64 numa vitória.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 0,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 1,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-9",
+            "type": "tableau",
+            "col": 2,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-10",
+            "type": "tableau",
+            "col": 3,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-11",
+            "type": "tableau",
+            "col": 4,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-12",
+            "type": "tableau",
+            "col": 5,
+            "row": 2.36,
+            "fan": "down"
           }
         ]
       }
@@ -9452,6 +9731,145 @@
             "type": "tableau",
             "col": 9.192,
             "row": 4.008,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "persian",
+      "name": "Persian",
+      "aliases": [
+        "Persian Patience"
+      ],
+      "sandbox": false,
+      "rules": "**Objetivo:** monte as oito fundações em um único naipe: **o Ás, depois do 7 ao Rei**. O jogo usa dois baralhos de piquet, 64 cartas sem os 2 a 6.\n\n- Todas as cartas são distribuídas viradas para cima em **oito colunas**. Jogue cada **Ás** em uma fundação assim que ele ficar livre.\n- As colunas descem **em cores alternadas** (p. ex. um 9 vermelho sobre um 10 preto). Uma **coluna vazia** aceita qualquer carta.\n- Não há células livres, então você move **uma carta por vez**. Uma sequência em cores alternadas pode ser arrastada como um grupo, mas apenas a quantidade de cartas que você poderia mover uma a uma: **uma carta, dobrando a cada coluna vazia**.\n- **Travou? Toque no estoque** para recolher as colunas, embaralhar e distribuí-las de novo em oito. Você pode redistribuir **duas vezes por partida**.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-5",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-6",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-7",
+            "type": "foundation",
+            "col": 7,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-8",
+            "type": "foundation",
+            "col": 8,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 7.5,
+            "row": 1,
             "fan": "down"
           }
         ]

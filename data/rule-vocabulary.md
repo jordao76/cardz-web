@@ -76,6 +76,7 @@ explained below.
 | `aids` | object | — | marks on the cards to help play this game; see **Card aids** below |
 | `depotOnly` | bool | `false` | a card dropped on open table, not on a depot, bounces back. Usually on for ruled games. |
 | `compoundMoves` | `Free`, `Staged` | `Free` | `Free` moves any valid run as a unit; `Staged` limits runs to `(1 + free cells) × 2^(empty columns)`, as in FreeCell |
+| `shuffle` | `Cardz`, `Microsoft` | `Cardz` | how a deal number shuffles the cards: `Cardz` is Cardz's own shuffle; `Microsoft` is Windows FreeCell's |
 | `tools` | `Unset`, `Free`, `None` | `Unset` | `None` hides the table modes, the free-handling tools (Fish, Grab, Order, Spread…) |
 | `anchor` | `TopCenter`, `TopLeft` | `TopCenter` | where the board sits when it is smaller than the window |
 | `fanOffsetFaceUp`, `fanOffsetFaceDown` | number | built-in | fan step in px for face-up / face-down cards; depots may override it |
@@ -121,8 +122,13 @@ Copies alternate between two card backs. A pack that sets `back` shows that back
 | `label` | string | text written at the foot of the depot's slot |
 | `type` | `Stock`, `Waste`, `Foundation`, `Tableau`, `Cell`, `Reserve`, `Hand`, `Layout` | required. Decks without a `to` start on a `Stock`. `Layout` is a rule-free spot for unruled tables. A `Hand` holds a player's cards: unless it says otherwise, its cards land face up and leave one at a time. |
 | placement | `col`/`row` (grid, fractional) or `x`/`y` (px); `angle` (radians) | `x`/`y` win over `col`/`row` |
+| `vw`, `vh` | number, 0 to 100; `vh` on a `repeat` also a list | a place on the screen, by viewport width (`vw`) and viewport height (`vh`): how far across (`vw`) or down (`vh`) the visible table the depot starts, in percent. Its `col`/`row` is the least it may be. On a `repeat`, `vh` places its first row, and the rows it wraps into follow; a list gives one per row: `[0, 60]` keeps the first row at its `row`, and starts the second 60 percent down. Ignored where `x`/`y` is set. |
+| `scale` | number, 0.25 to 4 | the size of the depot's cards, as a multiple of the table's: `0.5` is a pile of half-size cards. Its `col`/`row` is where the smaller card's top-left corner sits, so it lines up with full-size piles in the same column. Every other distance on the depot takes its scale into account. Default 1. |
 | `repeat` | integer | create N copies, named with 1-based suffixes (`column-1` … `column-7`), each one grid column right of the last |
 | `perRow` | integer | with `repeat`, wrap the copies: this many to a row, each row one grid row below the last, numbered in reading order |
+| `rowStep` | number | with `perRow`, put each wrapped row this many rows below the last, leaving room for the fans above. Default 1. |
+| `perColumn` | integer | with `repeat`, instead of `perRow`: put the copies in columns, each copy one grid row below the last, and a new column to the right after this many. A row is then one place down every column: `vh` places the top of every column, and a list gives one value for each place down. |
+| `portrait` | `{ "col", "row", "perRow", "rowStep", "perColumn", "vw", "vh", "angle", "scale", "fanOffsetFaceUp", "fanOffsetFaceDown" }` | the depot layout properties on a phone held upright: each field declared overrides the depot's field. A `perRow` or `perColumn` there replaces the depot's wrapping; with neither, a `repeat` wraps as it does on a wide screen. To turn off a depot's own `vw` or `vh`, use 0. |
 | `offTable` | bool | keep the depot off the visible table, e.g. a stock that only deals |
 | `fanDirection` | `None`, `Down`, `Up`, `Left`, `Right`, `Radial` | `None` is a squared pile; `Radial` is a held-hand arc. Default `Down` for a `Tableau`, `Radial` for a `Hand`, `None` otherwise. |
 | `fanWindow` | integer | fan only the top N cards; ignored by `Radial` |
@@ -254,6 +260,9 @@ so does an eject `Run` unit (below).
 - **`build`**: `direction` is `Up`, `Down` or `Either`. `step` is 0–12,
   default 1 (0 matches equal ranks). `wrap` builds through King↔Ace. Cards that pair
   by a total, as in Pyramid, use an expression instead (see "Rule expressions").
+- A `step` counts the ranks the deck holds, not all thirteen. On a piquet pack
+  (`"ranks": ["Ace","Seven","Eight","Nine","Ten","Jack","Queen","King"]`) a Seven builds
+  up on an Ace, and `wrap` goes from King to Ace after eight ranks.
 - **`suit`**: `Any` (default), `Same`, `AlternateColor` or `SameColor`.
 
 ### `ejectRule` — what may leave
@@ -509,7 +518,7 @@ There are also the following functions:
 | `adjacent(a, b)` | whether two depots touch on the grid, diagonals included. A depot placed with `x`/`y` touches nothing. |
 | `coveredBy(depot)` | the depots its `uncoveredBy` names, the ones lying over it. |
 | `cameFrom(depot)` | the depot its top card was last moved from. |
-| `step(rank, k)` | the rank `k` steps above it, or below it for a negative `k`, going round from King to Ace: `step(King, 1)` is `Ace`. |
+| `step(rank, k)` | the rank `k` steps above it, or below it for a negative `k`, going round from King to Ace: `step(King, 1)` is `Ace`. It counts the ranks the deck holds, as a build does: on a piquet pack `step(Seven, -1)` is `Ace`. |
 | `if(condition, a, b)` | Short-circuiting conditional expression. `a` and `b` must be of the same kind: `if(empty(depot), 0, top(depot).value)`. |
 
 The functions that iterate over a list (`count`, `all`, `any`, `first`, `last`, `min`, `max`, `sum`)
@@ -927,7 +936,7 @@ Common patterns, with JSON quotes left out:
   `{ seed: King, build: { direction: Down }, suit: AlternateColor }`, ejects `faceUp`,
   and sets `autoFlipTop: true`.
 - **FreeCell**: cells accept `{ emptyOnly: true, single: true }`; `compoundMoves: Staged`;
-  the stock is `offTable`.
+  the stock is `offTable`; `shuffle: Microsoft`, so its deal numbers are Windows'.
 - **Spider**: decks `[{ suits: [Spades], count: 8 }]`. Foundations accept
   `{ emptyOnly: true, seed: King, build: { direction: Down }, minCount: 13 }`. The tableau
   ejects `{ gate: FaceUp, unit: { kind: Run, build: { direction: Down } } }` with

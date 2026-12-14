@@ -1,4 +1,5 @@
 {
+  "requires": "2.8",
   "name": "Grandfather's Clock",
   "description": "**Goal:** complete the clock. Each of its twelve foundations builds **up in suit** until its top card shows the hour it stands at: Jack for eleven, Queen for twelve, Ace for one.\n\n- The twelve starting cards are set out before the deal: 9♣ at twelve o'clock, then clockwise 10♥ J♠ Q♦ K♣ 2♥ 3♠ 4♦ 5♣ 6♥ 7♠ 8♦. Ranks wrap from King to Ace.\n- The other forty cards are dealt **face up** into eight columns of five, four each side of the clock.\n- Columns build **down regardless of suit**. Move one card at a time.\n- Any card may fill an empty column.",
   "rules": {
@@ -36,10 +37,10 @@
       "ejectRule": "locked", "angle": 2.0943951023931953 },
     { "type": "Foundation", "col": 5.635, "row": 0.25, "name": "eleven",
       "acceptRule": "$foundation", "ejectRule": "locked", "angle": 2.6179938779914944 },
-    { "type": "Tableau", "col": 0, "row": 0, "name": "left", "repeat": 4, "acceptRule": "$tableau",
-      "ejectRule": "topOnly" },
-    { "type": "Tableau", "col": 10.673, "row": 0, "name": "right", "repeat": 4,
-      "acceptRule": "$tableau", "ejectRule": "topOnly" }
+    { "type": "Tableau", "col": 0, "row": 0, "portrait": { "col": 3.337, "row": 5 },
+      "name": "left", "repeat": 4, "acceptRule": "$tableau", "ejectRule": "topOnly" },
+    { "type": "Tableau", "col": 10.673, "row": 0, "portrait": { "col": 7.337, "row": 5 },
+      "name": "right", "repeat": 4, "acceptRule": "$tableau", "ejectRule": "topOnly" }
   ],
   "dealRules": [
     { "kind": "place", "rank": "Nine", "suit": "Clubs", "to": "twelve" },

@@ -1,19 +1,21 @@
 {
+  "requires": "2.8",
   "name": "Carpet",
   "description": "**Goal:** move every card to the four foundations, building **up by suit from Ace to King**.\n\n- Twenty face-up cards form the **carpet**. Any carpet card may move to a foundation.\n- A hole in the carpet may be filled only with the **top waste card**; choosing when and where to fill holes is the heart of the game.\n- Draw the stock one card at a time to the waste. There is **no recycle**.\n- The foundations begin with the four Aces.\n- Your **score** is the number of cards on the foundations, 52 for a win.",
   "rules": { "tableau": { "emptyOnly": true, "single": true, "acceptFrom": ["waste"] } },
   "depots": [
-    { "type": "Foundation", "col": 2, "row": 0, "name": "found", "repeat": 4,
-      "acceptRule": { "seed": "Ace", "build": { "direction": "Up" }, "suit": "Same" },
+    { "type": "Foundation", "col": 2, "row": 0, "portrait": { "col": 0.5 }, "name": "found",
+      "repeat": 4, "acceptRule": { "seed": "Ace", "build": { "direction": "Up" }, "suit": "Same" },
       "ejectRule": "locked" },
-    { "type": "Stock", "col": 7, "row": 0, "name": "stock", "acceptRule": "none",
-      "ejectRule": "locked", "landFace": "Down", "draw": { "to": "waste" } },
-    { "type": "Waste", "col": 8, "row": 0, "name": "waste", "acceptRule": "none",
-      "ejectRule": "topOnly" },
-    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 1, "name": "carpet-a",
-      "repeat": 10, "acceptRule": "$tableau", "ejectRule": "topOnly" },
-    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 2.15, "name": "carpet-b",
-      "repeat": 10, "acceptRule": "$tableau", "ejectRule": "topOnly" }
+    { "type": "Stock", "col": 7, "row": 0, "portrait": { "col": 1.5, "row": 5 }, "name": "stock",
+      "acceptRule": "none", "ejectRule": "locked", "landFace": "Down", "draw": { "to": "waste" } },
+    { "type": "Waste", "col": 8, "row": 0, "portrait": { "col": 2.5, "row": 5 }, "name": "waste",
+      "acceptRule": "none", "ejectRule": "topOnly" },
+    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 1, "portrait": { "perRow": 5 },
+      "name": "carpet-a", "repeat": 10, "acceptRule": "$tableau", "ejectRule": "topOnly" },
+    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 2.15,
+      "portrait": { "row": 3, "perRow": 5 }, "name": "carpet-b", "repeat": 10,
+      "acceptRule": "$tableau", "ejectRule": "topOnly" }
   ],
   "dealRules": [
     { "kind": "place", "rank": "Ace", "suit": "Spades", "to": "found-1" },

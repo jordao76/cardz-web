@@ -1,5 +1,5 @@
 {
-  "requires": "2.7",
+  "requires": "2.8",
   "name": "British Constitution",
   "aliases": ["Constitution"],
   "description": "**Goal:** build eight foundations up from Ace to **Jack**, each in a single suit. The game uses two decks without their Kings and Queens.\n\n- Below the Aces lie **four rows** of eight cards. Only the top row, the **Privy Council**, plays to the foundations.\n- The Privy Council builds **down in alternating colour** (e.g. a red 6 on a black 7), one card at a time, from its own row or from the row just below.\n- A **gap** in any of the top three rows is filled with **any card from the row just below**. You choose which one, so cards climb a row at a time.\n- A card may **jump** rows: it goes straight up to a farther row, or onto a foundation, when **every row it passes has a gap**, just as if it had climbed through them one at a time.\n- A gap in the bottom row is filled from the **stock** at once. Stock cards never play straight to the foundations.\n- You lose when nothing more can be played.\n- Your **score** is the number of cards on the foundations, 88 for a win.",
@@ -52,8 +52,8 @@
         "allowFaceDown": true
       },
       "ejectRule": "topOnly", "landFace": "Up", "autoRefill": ["stock"] },
-    { "type": "Stock", "col": 8.5, "row": 4.36, "name": "stock", "acceptRule": "none",
-      "ejectRule": "topOnly", "landFace": "Down" }
+    { "type": "Stock", "col": 8.5, "row": 4.36, "portrait": { "col": 7, "row": 5.36 },
+      "name": "stock", "acceptRule": "none", "ejectRule": "topOnly", "landFace": "Down" }
   ],
   "dealRules": [
     { "kind": "place", "rank": "Ace", "suit": "Spades", "to": "found-1" },

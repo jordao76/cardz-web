@@ -7,6 +7,12 @@
       "blurb": "The house deck, and the one Cardz deals until you choose another. Printed courts, aces and jokers in the French pattern, serif pips on the number cards, and a brass filigree back."
     },
     {
+      "slug": "whist",
+      "name": "Whist",
+      "blurb": "The English pattern of the old whist packs: the suicide king, the one-eyed jacks, plain pips in pure red and black, and a dancing jester for each joker, on green baize.",
+      "credit": "Card art by Dmitry Fomin, from his English-pattern and Atlas decks on Wikimedia Commons, with the Ace of Spades and the jokers' lettering by Loren Osborn. Released into the public domain (CC0 1.0)."
+    },
+    {
       "slug": "valhalla",
       "name": "Valhalla",
       "blurb": "A Norse woodcut deck with two-headed courts. The pair of Loki jokers are worth finding."
@@ -71,18 +77,6 @@
       "slug": "mono",
       "name": "Mono",
       "blurb": "Signal orange and black on bone-white stock. Every card wears its rank huge, with tally bars on the number cards and aces flooded in their colour, on a pale stone table."
-    },
-    {
-      "slug": "whist",
-      "name": "Whist",
-      "blurb": "The English pattern of the old whist packs: the suicide king, the one-eyed jacks, plain pips in pure red and black, and a dancing jester for each joker, on green baize.",
-      "credit": "Card art by Dmitry Fomin, from his English-pattern and Atlas decks on Wikimedia Commons, with the Ace of Spades and the jokers' lettering by Loren Osborn. Released into the public domain (CC0 1.0)."
-    },
-    {
-      "slug": "pocket",
-      "name": "Pocket",
-      "blurb": "Made to read at a glance on a small screen or a crowded table: every card wears a big rank and suit side by side across the top, the number cards one large suit, and the courts a portrait from the English pattern, on green baize.",
-      "credit": "Suits and court portraits from Dmitry Fomin's English-pattern and Atlas decks on Wikimedia Commons, released into the public domain (CC0 1.0). Ranks set in Inter, by The Inter Project Authors, under the SIL Open Font License."
     },
     {
       "slug": "ink-and-steel",

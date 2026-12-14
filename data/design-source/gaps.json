@@ -1,22 +1,23 @@
 {
+  "requires": "2.8",
   "name": "Gaps",
   "family": "Gaps",
   "aliases": ["Montana", "Rangoon", "Spaces", "Addiction"],
-  "description": "**Goal:** order each row from **Two to King** in one suit.\n\n- The Aces are taken away, leaving four gaps.\n- Fill a gap with the card **one higher, in the same suit**, as the card on its left. A gap in the **first column** takes any **Two**.\n- A gap to the right of a King, or of another gap, stays empty.\n- **Stuck?** Tap the stock to redeal, **twice** at most. Each row keeps its run from a Two in the first column; the other cards are shuffled and dealt again, leaving one gap after each run.",
+  "description": "**Goal:** order each row from **Two to King** in one suit.\n\n- The Aces are taken away, leaving four gaps.\n- Fill a gap with the card **one higher, in the same suit**, as the card on its left. A gap in the **first column** takes any **Two**.\n- A gap to the right of a King, or of another gap, stays empty.\n- **Stuck?** Tap the stock to redeal, **twice** at most. Each row keeps its run from a Two in the first column; the other cards are shuffled and dealt again, leaving one gap after each run.\n- On an upright screen the rows stand as columns, read from the top down.",
   "depots": [
-    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 0, "name": "cell", "repeat": 52,
-      "perRow": 13,
+    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 0,
+      "portrait": { "perColumn": 13 }, "name": "cell", "repeat": 52,
       "acceptRule": {
         "emptyOnly": true,
         "single": true,
         "when": "let left = top(depot.left); depot.column == 0 && card.rank == Two || depot.column > 0 && card.suit == left.suit && card.value == left.value + 1",
-        "reason": "Play the next card up in the suit on the left"
+        "reason": "Play the next card up in the suit before it"
       },
-      "ejectRule": "topOnly" },
-    { "type": "Stock", "col": 0, "row": 4, "name": "stock", "acceptRule": "none",
-      "ejectRule": "locked" },
-    { "type": "Foundation", "col": 1, "row": 4, "name": "aces", "acceptRule": "none",
-      "ejectRule": "locked" }
+      "ejectRule": "topOnly", "perRow": 13 },
+    { "type": "Stock", "col": 0, "row": 4, "portrait": { "col": 4.15, "row": 0 }, "name": "stock",
+      "acceptRule": "none", "ejectRule": "locked" },
+    { "type": "Foundation", "col": 1, "row": 4, "portrait": { "col": 4.15, "row": 1 },
+      "name": "aces", "acceptRule": "none", "ejectRule": "locked" }
   ],
   "dealRules": [
     { "kind": "dealGroup", "to": "cell", "faceUp": 1 },

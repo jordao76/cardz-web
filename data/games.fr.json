@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "culture": "fr",
-  "generated": "2026-11-25T20:09:21Z",
+  "generated": "2026-12-14T21:43:49Z",
   "layout": {
     "cardWidth": 84,
     "cardHeight": 114,
@@ -3495,7 +3495,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 0.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3503,7 +3503,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 1.55,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3511,7 +3511,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 2.35,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3519,7 +3519,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 3.15,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3527,7 +3527,7 @@
             "type": "stock",
             "col": 0.5,
             "row": 3.95,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3535,7 +3535,7 @@
             "type": "waste",
             "col": 0.5,
             "row": 4.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3575,7 +3575,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3590,7 +3590,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3642,7 +3642,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3657,7 +3657,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3695,7 +3695,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3710,7 +3710,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3762,7 +3762,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3777,7 +3777,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3815,7 +3815,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3830,7 +3830,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3882,7 +3882,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3897,7 +3897,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3935,7 +3935,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3950,7 +3950,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4002,7 +4002,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4017,7 +4017,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4105,28 +4105,28 @@
             "type": "tableau",
             "col": 3,
             "row": 0,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-2",
             "type": "tableau",
             "col": 3,
             "row": 1,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-3",
             "type": "tableau",
             "col": 3,
             "row": 2,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-4",
             "type": "tableau",
             "col": 3,
             "row": 3,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "right-1",
@@ -5200,8 +5200,22 @@
       "name": "Klondike with Jokers",
       "family": "Klondike",
       "sandbox": false,
-      "rules": "**But :** montez les quatre fondations de l'As au Roi, chacune dans une seule enseigne.\n\n- Jouez comme au Klondike : les colonnes du tableau descendent en **couleurs alternées**, une colonne vide accepte un **Roi**, et la pioche donne une carte à la fois au talon, autant de fois que vous voulez.\n- Les deux **Jokers** sont des cartes libres. Dans une colonne, un Joker tient lieu de la carte que la colonne attendait ; sur une colonne vide, d'un Roi.\n- Un Joker peut aller sur une **fondation**, où il tient lieu de la carte suivante ; sur une fondation vide, c'est un As de n'importe quelle enseigne.\n- Quand une carte qu'un Joker remplace apparaît, posez-la sur la colonne ou la fondation du Joker, même s'il est recouvert : la carte **prend sa place** et le Joker retourne d'où venait la carte, prêt à rejouer.\n- Vous gagnez quand les 52 cartes sont sur les fondations ; les Jokers peuvent finir n'importe où.\n- Votre **score**, gardé pour une victoire : 10 par carte sur les fondations (un Joker ne compte pas), 5 par carte du tableau retournée, et 100 de moins chaque fois que le talon retourne dans la pioche. Il ne descend jamais sous 0.",
+      "rules": "**But :** montez les quatre fondations de l'As au Roi, chacune dans une seule enseigne.\n\n- Jouez comme au Klondike : les colonnes du tableau descendent en **couleurs alternées**, une colonne vide accepte un **Roi**, et la pioche donne au talon **une carte à la fois**, ou **trois cartes à la fois** en Pioche 3, où seule la carte du dessus du talon est en jeu. Recyclez le talon autant de fois que vous voulez.\n- Les deux **Jokers** sont des cartes libres. Dans une colonne, un Joker tient lieu de la carte que la colonne attendait ; sur une colonne vide, d'un Roi.\n- Un Joker peut aller sur une **fondation**, où il tient lieu de la carte suivante ; sur une fondation vide, c'est un As de n'importe quelle enseigne. Vous pouvez reprendre la carte du dessus d'une fondation pour la remettre en jeu.\n- Quand une carte qu'un Joker remplace apparaît, posez-la sur la colonne ou la fondation du Joker, même s'il est recouvert : la carte **prend sa place** et le Joker retourne d'où venait la carte, prêt à rejouer.\n- Vous gagnez quand les 52 cartes sont sur les fondations ; les Jokers peuvent finir n'importe où.\n- Votre **score**, gardé pour une victoire : 10 par carte sur les fondations (un Joker ne compte pas), 5 par carte du tableau retournée, et 100 de moins chaque fois que le talon retourne dans la pioche (en Pioche 3, 20 de moins à chaque fois après le troisième passage). Il ne descend jamais sous 0.",
       "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Pioche",
+        "label": "1",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Pioche",
+            "value": "one",
+            "label": "1"
+          }
+        ]
+      },
       "decks": {
         "packs": 1,
         "cards": 54,
@@ -5223,6 +5237,129 @@
             "col": 1,
             "row": 0,
             "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6,
+            "row": 1,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "klondike-with-jokers-draw-3",
+      "name": "Klondike with Jokers (Draw 3)",
+      "family": "Klondike",
+      "sandbox": false,
+      "rules": "**But :** montez les quatre fondations de l'As au Roi, chacune dans une seule enseigne.\n\n- Jouez comme au Klondike : les colonnes du tableau descendent en **couleurs alternées**, une colonne vide accepte un **Roi**, et la pioche donne au talon **une carte à la fois**, ou **trois cartes à la fois** en Pioche 3, où seule la carte du dessus du talon est en jeu. Recyclez le talon autant de fois que vous voulez.\n- Les deux **Jokers** sont des cartes libres. Dans une colonne, un Joker tient lieu de la carte que la colonne attendait ; sur une colonne vide, d'un Roi.\n- Un Joker peut aller sur une **fondation**, où il tient lieu de la carte suivante ; sur une fondation vide, c'est un As de n'importe quelle enseigne. Vous pouvez reprendre la carte du dessus d'une fondation pour la remettre en jeu.\n- Quand une carte qu'un Joker remplace apparaît, posez-la sur la colonne ou la fondation du Joker, même s'il est recouvert : la carte **prend sa place** et le Joker retourne d'où venait la carte, prêt à rejouer.\n- Vous gagnez quand les 52 cartes sont sur les fondations ; les Jokers peuvent finir n'importe où.\n- Votre **score**, gardé pour une victoire : 10 par carte sur les fondations (un Joker ne compte pas), 5 par carte du tableau retournée, et 100 de moins chaque fois que le talon retourne dans la pioche (en Pioche 3, 20 de moins à chaque fois après le troisième passage). Il ne descend jamais sous 0.",
+      "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Pioche",
+        "label": "3",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Pioche",
+            "value": "three",
+            "label": "3"
+          }
+        ]
+      },
+      "decks": {
+        "packs": 1,
+        "cards": 54,
+        "jokers": 2
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "right"
           },
           {
             "name": "found-1",
@@ -6322,7 +6459,6 @@
     {
       "slug": "puss-in-the-corner",
       "name": "Puss in the Corner",
-      "family": "Calculation",
       "sandbox": false,
       "rules": "**But :** amenez toutes les cartes sur les quatre fondations.\n\n- Les fondations démarrent sur les quatre **As** et montent **par couleur** jusqu'au Roi : rouge sur rouge, noir sur noir, quelle que soit l'enseigne.\n- Jouez la carte visible de la pioche directement sur une fondation, ou garez-la sur l'une des quatre piles d'attente.\n- Les piles d'attente acceptent les cartes de la pioche dans n'importe quel ordre, mais seule leur carte du dessus peut repartir, et seulement vers une fondation.\n- Quand la pioche est épuisée, touchez-la **une fois** pour ramasser les piles d'attente dans l'ordre et en faire une nouvelle pioche.\n- Votre **score** est le nombre de cartes sur les fondations, 52 pour une victoire.",
       "inApp": true,
@@ -7092,7 +7228,7 @@
         "Addiction"
       ],
       "sandbox": false,
-      "rules": "**But :** rangez chaque rangée **du Deux au Roi** dans une seule enseigne.\n\n- Les As sont retirés, ce qui laisse quatre trous.\n- Comblez un trou avec la carte **d'une valeur au-dessus, de la même enseigne**, que la carte à sa gauche. Un trou dans la **première colonne** prend n'importe quel **Deux**.\n- Un trou à droite d'un Roi, ou d'un autre trou, reste vide.\n- **Bloqué ?** Touchez la pioche pour redistribuer, **deux fois** au plus. Chaque rangée garde sa suite partant d'un Deux en première colonne ; les autres cartes sont mélangées et redistribuées, avec un trou après chaque suite.",
+      "rules": "**But :** rangez chaque rangée **du Deux au Roi** dans une seule enseigne.\n\n- Les As sont retirés, ce qui laisse quatre trous.\n- Comblez un trou avec la carte **d'une valeur au-dessus, de la même enseigne**, que la carte à sa gauche. Un trou dans la **première colonne** prend n'importe quel **Deux**.\n- Un trou à droite d'un Roi, ou d'un autre trou, reste vide.\n- **Bloqué ?** Touchez la pioche pour redistribuer, **deux fois** au plus. Chaque rangée garde sa suite partant d'un Deux en première colonne ; les autres cartes sont mélangées et redistribuées, avec un trou après chaque suite.\n- Sur un écran en hauteur, les rangées deviennent des colonnes, lues de haut en bas.",
       "inApp": true,
       "decks": {
         "packs": 1,
@@ -8066,6 +8202,149 @@
             "col": 4,
             "row": 2.75,
             "fan": "none"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boomerang",
+      "name": "Boomerang",
+      "sandbox": false,
+      "rules": "**But :** montez les deux jeux sur quatre fondations, une par enseigne. Chacune **monte du 7 à l'As, puis redescend du Roi au 7**, et finit sur l'autre As : 7 8 9 10 V D R A R D V 10 9 8 7 A. La partie se joue avec deux jeux de piquet, 64 cartes sans les 2 à 6.\n\n- Un **7** commence une fondation vide, une seule fondation par enseigne.\n- **Douze piles** d'une carte chacune forment le tableau. Une pile se construit **en montant ou en descendant dans la même enseigne**, une carte à la fois, mais **garde le sens** fixé par ses deux premières cartes. L'As compte sous le 7 et ne va pas sur un Roi.\n- Une **place libre** est aussitôt remplie par la défausse, ou par la pioche quand la défausse est vide.\n- Retournez la pioche **une carte à la fois** vers la défausse ; la carte supérieure de la défausse est disponible. Il n'y a **pas de nouvelle donne**.\n- Votre **score** est le nombre de cartes sur les fondations, 64 pour une victoire.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 0,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 1,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-9",
+            "type": "tableau",
+            "col": 2,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-10",
+            "type": "tableau",
+            "col": 3,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-11",
+            "type": "tableau",
+            "col": 4,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-12",
+            "type": "tableau",
+            "col": 5,
+            "row": 2.36,
+            "fan": "down"
           }
         ]
       }
@@ -9452,6 +9731,145 @@
             "type": "tableau",
             "col": 9.192,
             "row": 4.008,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "persian",
+      "name": "Persian",
+      "aliases": [
+        "Persian Patience"
+      ],
+      "sandbox": false,
+      "rules": "**But :** montez les huit fondations dans une seule enseigne : **l'As, puis du 7 au Roi**. La partie se joue avec deux jeux de piquet, 64 cartes sans les 2 à 6.\n\n- Toutes les cartes sont données face visible en **huit colonnes**. Jouez chaque **As** sur une fondation dès qu'il se libère.\n- Les colonnes se construisent **en descendant, couleurs alternées** (p. ex. un 9 rouge sur un 10 noir). Une **colonne vide** accepte n'importe quelle carte.\n- Il n'y a pas de cellules libres : les déplacements se font **une carte à la fois**. Une suite ordonnée en couleurs alternées peut être déplacée en groupe, mais seulement dans la limite de ce que vous pourriez déplacer carte par carte : **une carte, doublée pour chaque colonne vide**.\n- **Bloqué ? Touchez la pioche** pour rassembler les colonnes, mélanger et les redonner en huit. Vous pouvez redonner **deux fois par partie**.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-5",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-6",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-7",
+            "type": "foundation",
+            "col": 7,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-8",
+            "type": "foundation",
+            "col": 8,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 7.5,
+            "row": 1,
             "fan": "down"
           }
         ]

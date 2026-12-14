@@ -1,4 +1,5 @@
 {
+  "requires": "2.8",
   "name": "Accordion",
   "family": "Accordion",
   "aliases": ["Idle Year", "Tower of Babel", "Methuselah"],
@@ -13,8 +14,8 @@
             { "kind": "move", "from": "stock", "to": "first(slot, empty(it))" }
           ] }
       ] },
-    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 1, "name": "slot", "repeat": 52,
-      "perRow": 13,
+    { "type": "Tableau", "fanDirection": "None", "col": 0, "row": 1, "portrait": { "perRow": 8 },
+      "name": "slot", "repeat": 52,
       "acceptRule": {
         "when": "(source == neighbour(depot, 1) || source == neighbour(depot, 3)) && !empty(depot) && (top(pile).rank == top.rank || top(pile).suit == top.suit)",
         "reason": "A pile moves onto the pile one or three places to its left, when the top cards match in rank or suit"
@@ -23,7 +24,8 @@
       "triggers": [
         { "when": "empty(depot) && !empty(neighbour(depot, 1))",
           "do": [{ "kind": "compact", "group": "slot" }] }
-      ] }
+      ],
+      "perRow": 13 }
   ],
   "dealRules": [
     { "kind": "move", "from": "stock", "to": "slot-1" },

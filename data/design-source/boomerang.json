@@ -1,0 +1,45 @@
+{
+  "requires": "2.8",
+  "name": "Boomerang",
+  "description": "**Goal:** build both packs onto four foundations, one per suit. Each goes **up from 7 to Ace, then back down from King to 7**, and ends on the other Ace: 7 8 9 10 J Q K A K Q J 10 9 8 7 A. The game uses two piquet packs, 64 cards with no 2s to 6s.\n\n- A **7** starts an empty foundation, one foundation per suit.\n- **Twelve piles** of one card each make the tableau. A pile builds **up or down in suit**, a card at a time, but **keeps the direction** its first two cards set. An Ace counts below the 7 and does not go on a King.\n- A **space** is filled at once from the waste, or from the stock when the waste is empty.\n- Turn the stock **one card at a time** to the waste; the top waste card is available. There is **no redeal**.\n- Your **score** is the number of cards on the foundations, 64 for a win.",
+  "decks": [
+    { "ranks": ["Ace", "Seven", "Eight", "Nine", "Ten", "Jack", "Queen", "King"], "count": 2 }
+  ],
+  "depots": [
+    { "type": "Waste", "col": 1, "row": 0, "name": "waste", "acceptRule": "none",
+      "ejectRule": "topOnly" },
+    { "type": "Stock", "col": 0, "row": 0, "name": "stock", "acceptRule": "none",
+      "ejectRule": "topOnly", "landFace": "Down", "draw": { "to": "waste" } },
+    { "type": "Foundation", "col": 2, "row": 0, "name": "found", "repeat": 4,
+      "acceptRule": {
+        "single": true,
+        "seed": "Seven",
+        "build": { "direction": "Either", "wrap": true },
+        "suit": "Same",
+        "when": "empty(depot) || card.rank == step(top.rank, if(count(depot) < 8, 1, -1))",
+        "reason": "Build up to the Ace, then back down",
+        "checks": [
+          { "when": "!empty(depot) || !any(f in found, !empty(f) && bottom(f).suit == card.suit)",
+            "reason": "Start each suit only once" }
+        ]
+      },
+      "ejectRule": "locked" },
+    { "type": "Tableau", "fanWindow": 3, "col": 0, "row": 1, "name": "tab", "repeat": 12,
+      "acceptRule": {
+        "single": true,
+        "build": { "direction": "Either" },
+        "suit": "Same",
+        "allowFaceDown": true,
+        "when": "if(source == stock, empty(depot), card.faceUp && (count(depot) < 2 || (let b = bottom(depot); card.rank == step(top.rank, if(bottom(above(depot, b)).rank == step(b.rank, 1), 1, -1)))))",
+        "reason": "Keep the pile's direction"
+      },
+      "ejectRule": "topOnly", "landFace": "Up", "fanOffsetFaceUp": 24,
+      "autoRefill": ["waste", "stock"], "perRow": 6, "rowStep": 1.3599999999999999 }
+  ],
+  "dealRules": [{ "kind": "dealGroup", "to": "tab", "faceUp": 1 }],
+  "depotOnly": true,
+  "winCondition": { "kind": "allCardsIn", "depots": "Foundation" },
+  "scoring": { "value": "sum(Foundation, count(it))", "keep": "Over" },
+  "planner": { "value": "10 * sum(Foundation, count(it)) - 2 * count(stock) - count(waste)" },
+  "tools": "None"
+}

@@ -1,0 +1,41 @@
+{
+  "requires": "2.8",
+  "name": "Persian",
+  "aliases": ["Persian Patience"],
+  "description": "**Goal:** build all eight foundations up in suit: **Ace, then 7 to King**. The game uses two piquet packs, 64 cards with no 2s to 6s.\n\n- Every card is dealt face up into **eight columns**. Play each **Ace** to a foundation as it comes free.\n- Columns build **down in alternating colour** (e.g. a red 9 on a black 10). An **empty column** takes any card.\n- There are no free cells, so you move **one card at a time**. A run in alternating-colour order can be dragged as a group, but only as many cards as you could move one by one: **one card, doubled for each empty column**.\n- **Stuck? Tap the stock** to gather the columns, shuffle, and deal them out again into eight. You may re-deal **twice per game**.",
+  "decks": [
+    { "ranks": ["Ace", "Seven", "Eight", "Nine", "Ten", "Jack", "Queen", "King"], "count": 2 }
+  ],
+  "depots": [
+    { "type": "Stock", "col": 0, "row": 0, "portrait": { "col": 4 }, "name": "stock",
+      "acceptRule": "none" },
+    { "type": "Foundation", "col": 1, "row": 0, "portrait": { "col": 0, "scale": 0.5 },
+      "name": "found", "repeat": 8,
+      "acceptRule": {
+        "single": true,
+        "seed": "Ace",
+        "build": { "direction": "Up" },
+        "suit": "Same"
+      },
+      "ejectRule": "locked" },
+    { "type": "Tableau", "col": 0.5, "row": 1,
+      "portrait": { "row": 1.15, "perRow": 4, "rowStep": 2.5, "vh": [0, 68] }, "name": "tab",
+      "repeat": 8, "acceptRule": { "build": { "direction": "Down" }, "suit": "AlternateColor" },
+      "ejectRule": {
+        "gate": "FaceUp",
+        "unit": { "kind": "Run", "build": { "direction": "Down" }, "suit": "AlternateColor" }
+      } }
+  ],
+  "dealRules": [{ "kind": "dealGroup", "to": "tab", "faceUp": 8, "roundRobin": true }],
+  "redealRules": [
+    { "kind": "gather", "from": ["tab"], "to": "stock" },
+    { "kind": "shuffle", "depot": "stock" },
+    { "kind": "dealGroup", "to": "tab", "faceUp": 8, "roundRobin": true }
+  ],
+  "maxRedeals": 2,
+  "depotOnly": true,
+  "compoundMoves": "Staged",
+  "winCondition": { "kind": "allCardsIn", "depots": "Foundation" },
+  "scoring": { "value": "sum(Foundation, count(it))", "keep": "Over" },
+  "tools": "None"
+}

@@ -1,10 +1,12 @@
 {
+  "requires": "2.8",
   "name": "Simple Simon",
   "family": "Spider",
   "description": "**Goal:** assemble four same-suit runs from King to Ace. Completed runs move to the foundations automatically.\n\n- All 52 cards start **face up** in ten columns. There is **no stock or redeal**.\n- Build columns **down in any suit**, without wrapping from Ace to King.\n- Move one card, or a **same-suit descending sequence** as a group. Mixed-suit groups cannot move together.\n- Any card or valid sequence may fill an empty column.",
   "depots": [
     { "type": "Stock", "col": -1, "row": -1, "name": "stock", "offTable": true },
-    { "type": "Foundation", "col": 3, "row": 0, "name": "found", "repeat": 4,
+    { "type": "Foundation", "col": 3, "row": 0, "portrait": { "col": 0.5 }, "name": "found",
+      "repeat": 4,
       "acceptRule": {
         "emptyOnly": true,
         "minCount": 13,
@@ -12,7 +14,8 @@
         "build": { "direction": "Down" }
       },
       "ejectRule": "locked" },
-    { "type": "Tableau", "col": 0, "row": 1, "name": "tab", "repeat": 10,
+    { "type": "Tableau", "col": 0, "row": 1,
+      "portrait": { "perRow": 5, "rowStep": 2.5, "vh": [0, 82] }, "name": "tab", "repeat": 10,
       "acceptRule": { "build": { "direction": "Down" } },
       "ejectRule": {
         "gate": "FaceUp",
@@ -21,16 +24,22 @@
       "autoSend": "Foundation" }
   ],
   "dealRules": [
-    { "kind": "dealGroup", "to": "tab-1", "faceUp": 8 },
-    { "kind": "dealGroup", "to": "tab-2", "faceUp": 8 },
-    { "kind": "dealGroup", "to": "tab-3", "faceUp": 8 },
-    { "kind": "dealGroup", "to": "tab-4", "faceUp": 7 },
-    { "kind": "dealGroup", "to": "tab-5", "faceUp": 6 },
-    { "kind": "dealGroup", "to": "tab-6", "faceUp": 5 },
-    { "kind": "dealGroup", "to": "tab-7", "faceUp": 4 },
-    { "kind": "dealGroup", "to": "tab-8", "faceUp": 3 },
-    { "kind": "dealGroup", "to": "tab-9", "faceUp": 2 },
-    { "kind": "dealGroup", "to": "tab-10", "faceUp": 1 }
+    { "kind": "dealGroup", "to": "tab", "faceUp": 1, "roundRobin": true },
+    { "kind": "dealGroup",
+      "to": ["tab-1", "tab-2", "tab-3", "tab-4", "tab-5", "tab-6", "tab-7", "tab-8", "tab-9"],
+      "faceUp": 1, "roundRobin": true },
+    { "kind": "dealGroup",
+      "to": ["tab-1", "tab-2", "tab-3", "tab-4", "tab-5", "tab-6", "tab-7", "tab-8"], "faceUp": 1,
+      "roundRobin": true },
+    { "kind": "dealGroup", "to": ["tab-1", "tab-2", "tab-3", "tab-4", "tab-5", "tab-6", "tab-7"],
+      "faceUp": 1, "roundRobin": true },
+    { "kind": "dealGroup", "to": ["tab-1", "tab-2", "tab-3", "tab-4", "tab-5", "tab-6"],
+      "faceUp": 1, "roundRobin": true },
+    { "kind": "dealGroup", "to": ["tab-1", "tab-2", "tab-3", "tab-4", "tab-5"], "faceUp": 1,
+      "roundRobin": true },
+    { "kind": "dealGroup", "to": ["tab-1", "tab-2", "tab-3", "tab-4"], "faceUp": 1,
+      "roundRobin": true },
+    { "kind": "dealGroup", "to": ["tab-1", "tab-2", "tab-3"], "faceUp": 1, "roundRobin": true }
   ],
   "depotOnly": true,
   "winCondition": { "kind": "allCardsIn", "depots": "Foundation" },

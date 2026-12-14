@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "culture": "en",
-  "generated": "2026-11-25T20:09:19Z",
+  "generated": "2026-12-14T21:43:48Z",
   "layout": {
     "cardWidth": 84,
     "cardHeight": 114,
@@ -3495,7 +3495,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 0.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3503,7 +3503,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 1.55,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3511,7 +3511,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 2.35,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3519,7 +3519,7 @@
             "type": "foundation",
             "col": 0.5,
             "row": 3.15,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3527,7 +3527,7 @@
             "type": "stock",
             "col": 0.5,
             "row": 3.95,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3535,7 +3535,7 @@
             "type": "waste",
             "col": 0.5,
             "row": 4.75,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3575,7 +3575,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3590,7 +3590,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 0.5,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3642,7 +3642,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3657,7 +3657,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 1.1418,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3695,7 +3695,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3710,7 +3710,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 1.7836,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3762,7 +3762,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3777,7 +3777,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 2.4254,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3815,7 +3815,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3830,7 +3830,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 3.0672,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3882,7 +3882,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3897,7 +3897,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 3.709,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3935,7 +3935,7 @@
             "type": "tableau",
             "col": 2.1,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -3950,7 +3950,7 @@
             "type": "tableau",
             "col": 3.7538,
             "row": 4.3507,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4002,7 +4002,7 @@
             "type": "tableau",
             "col": 2.9269,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4017,7 +4017,7 @@
             "type": "tableau",
             "col": 4.5808,
             "row": 4.9925,
-            "angleDegrees": 90,
+            "angleDegrees": -90,
             "fan": "none"
           },
           {
@@ -4105,28 +4105,28 @@
             "type": "tableau",
             "col": 3,
             "row": 0,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-2",
             "type": "tableau",
             "col": 3,
             "row": 1,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-3",
             "type": "tableau",
             "col": 3,
             "row": 2,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "left-4",
             "type": "tableau",
             "col": 3,
             "row": 3,
-            "fan": "left"
+            "fan": "right"
           },
           {
             "name": "right-1",
@@ -5200,8 +5200,22 @@
       "name": "Klondike with Jokers",
       "family": "Klondike",
       "sandbox": false,
-      "rules": "**Goal:** build all four foundations up from Ace to King, each in a single suit.\n\n- Play as in Klondike: tableau columns build **down in alternating colour**, an empty column takes a **King**, and the stock deals one card at a time to the waste, as often as you like.\n- The two **Jokers** are wild. In a column a Joker stands for the card the column wanted; on an empty column, a King.\n- A Joker can go on a **foundation**, where it stands for the next card up; on an empty foundation it is an Ace of any suit.\n- When a card a Joker stands for turns up, drop it on the Joker's column or foundation, even with the Joker buried: the card **takes its place** and the Joker goes back where the card came from, ready to play again.\n- You win once all 52 cards are on the foundations; the Jokers can end anywhere.\n- Your **score**, kept for a win: 10 for each card on the foundations (a Joker counts nothing), 5 for each tableau card turned up, and 100 off each time the waste goes back into the stock. It never drops below 0.",
+      "rules": "**Goal:** build all four foundations up from Ace to King, each in a single suit.\n\n- Play as in Klondike: tableau columns build **down in alternating colour**, an empty column takes a **King**, and the stock deals to the waste **one card at a time**, or **three at a time** in Draw 3, where only the top card of the waste is in play. Recycle the waste as often as you like.\n- The two **Jokers** are wild. In a column a Joker stands for the card the column wanted; on an empty column, a King.\n- A Joker can go on a **foundation**, where it stands for the next card up; on an empty foundation it is an Ace of any suit. You can take the top card of a foundation back into play.\n- When a card a Joker stands for turns up, drop it on the Joker's column or foundation, even with the Joker buried: the card **takes its place** and the Joker goes back where the card came from, ready to play again.\n- You win once all 52 cards are on the foundations; the Jokers can end anywhere.\n- Your **score**, kept for a win: 10 for each card on the foundations (a Joker counts nothing), 5 for each tableau card turned up, and 100 off each time the waste goes back into the stock (in Draw 3, 20 off each time after the third pass). It never drops below 0.",
       "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Draw",
+        "label": "1",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Draw",
+            "value": "one",
+            "label": "1"
+          }
+        ]
+      },
       "decks": {
         "packs": 1,
         "cards": 54,
@@ -5223,6 +5237,129 @@
             "col": 1,
             "row": 0,
             "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6,
+            "row": 1,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "klondike-with-jokers-draw-3",
+      "name": "Klondike with Jokers (Draw 3)",
+      "family": "Klondike",
+      "sandbox": false,
+      "rules": "**Goal:** build all four foundations up from Ace to King, each in a single suit.\n\n- Play as in Klondike: tableau columns build **down in alternating colour**, an empty column takes a **King**, and the stock deals to the waste **one card at a time**, or **three at a time** in Draw 3, where only the top card of the waste is in play. Recycle the waste as often as you like.\n- The two **Jokers** are wild. In a column a Joker stands for the card the column wanted; on an empty column, a King.\n- A Joker can go on a **foundation**, where it stands for the next card up; on an empty foundation it is an Ace of any suit. You can take the top card of a foundation back into play.\n- When a card a Joker stands for turns up, drop it on the Joker's column or foundation, even with the Joker buried: the card **takes its place** and the Joker goes back where the card came from, ready to play again.\n- You win once all 52 cards are on the foundations; the Jokers can end anywhere.\n- Your **score**, kept for a win: 10 for each card on the foundations (a Joker counts nothing), 5 for each tableau card turned up, and 100 off each time the waste goes back into the stock (in Draw 3, 20 off each time after the third pass). It never drops below 0.",
+      "inApp": true,
+      "variant": {
+        "of": "klondike-with-jokers",
+        "name": "Klondike with Jokers",
+        "axis": "Draw",
+        "label": "3",
+        "selections": [
+          {
+            "id": "draw",
+            "axis": "Draw",
+            "value": "three",
+            "label": "3"
+          }
+        ]
+      },
+      "decks": {
+        "packs": 1,
+        "cards": 54,
+        "jokers": 2
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "right"
           },
           {
             "name": "found-1",
@@ -6322,7 +6459,6 @@
     {
       "slug": "puss-in-the-corner",
       "name": "Puss in the Corner",
-      "family": "Calculation",
       "sandbox": false,
       "rules": "**Goal:** move every card to the four foundations.\n\n- The foundations start with the four **Aces** and build **up by colour** to King: red on red, black on black, whatever the suit.\n- Play the face-up stock card straight to a foundation or park it on one of four holding piles.\n- Holding piles accept stock cards in any order, but only their top card can leave, and only for a foundation.\n- When the stock runs out, tap it **once** to pick the holding piles up in order as a new stock.\n- Your **score** is the number of cards on the foundations, 52 for a win.",
       "inApp": true,
@@ -7092,7 +7228,7 @@
         "Addiction"
       ],
       "sandbox": false,
-      "rules": "**Goal:** order each row from **Two to King** in one suit.\n\n- The Aces are taken away, leaving four gaps.\n- Fill a gap with the card **one higher, in the same suit**, as the card on its left. A gap in the **first column** takes any **Two**.\n- A gap to the right of a King, or of another gap, stays empty.\n- **Stuck?** Tap the stock to redeal, **twice** at most. Each row keeps its run from a Two in the first column; the other cards are shuffled and dealt again, leaving one gap after each run.",
+      "rules": "**Goal:** order each row from **Two to King** in one suit.\n\n- The Aces are taken away, leaving four gaps.\n- Fill a gap with the card **one higher, in the same suit**, as the card on its left. A gap in the **first column** takes any **Two**.\n- A gap to the right of a King, or of another gap, stays empty.\n- **Stuck?** Tap the stock to redeal, **twice** at most. Each row keeps its run from a Two in the first column; the other cards are shuffled and dealt again, leaving one gap after each run.\n- On an upright screen the rows stand as columns, read from the top down.",
       "inApp": true,
       "decks": {
         "packs": 1,
@@ -8066,6 +8202,149 @@
             "col": 4,
             "row": 2.75,
             "fan": "none"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boomerang",
+      "name": "Boomerang",
+      "sandbox": false,
+      "rules": "**Goal:** build both packs onto four foundations, one per suit. Each goes **up from 7 to Ace, then back down from King to 7**, and ends on the other Ace: 7 8 9 10 J Q K A K Q J 10 9 8 7 A. The game uses two piquet packs, 64 cards with no 2s to 6s.\n\n- A **7** starts an empty foundation, one foundation per suit.\n- **Twelve piles** of one card each make the tableau. A pile builds **up or down in suit**, a card at a time, but **keeps the direction** its first two cards set. An Ace counts below the 7 and does not go on a King.\n- A **space** is filled at once from the waste, or from the stock when the waste is empty.\n- Turn the stock **one card at a time** to the waste; the top waste card is available. There is **no redeal**.\n- Your **score** is the number of cards on the foundations, 64 for a win.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "waste",
+            "type": "waste",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 0,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 1,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-9",
+            "type": "tableau",
+            "col": 2,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-10",
+            "type": "tableau",
+            "col": 3,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-11",
+            "type": "tableau",
+            "col": 4,
+            "row": 2.36,
+            "fan": "down"
+          },
+          {
+            "name": "tab-12",
+            "type": "tableau",
+            "col": 5,
+            "row": 2.36,
+            "fan": "down"
           }
         ]
       }
@@ -9452,6 +9731,145 @@
             "type": "tableau",
             "col": 9.192,
             "row": 4.008,
+            "fan": "down"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "persian",
+      "name": "Persian",
+      "aliases": [
+        "Persian Patience"
+      ],
+      "sandbox": false,
+      "rules": "**Goal:** build all eight foundations up in suit: **Ace, then 7 to King**. The game uses two piquet packs, 64 cards with no 2s to 6s.\n\n- Every card is dealt face up into **eight columns**. Play each **Ace** to a foundation as it comes free.\n- Columns build **down in alternating colour** (e.g. a red 9 on a black 10). An **empty column** takes any card.\n- There are no free cells, so you move **one card at a time**. A run in alternating-colour order can be dragged as a group, but only as many cards as you could move one by one: **one card, doubled for each empty column**.\n- **Stuck? Tap the stock** to gather the columns, shuffle, and deal them out again into eight. You may re-deal **twice per game**.",
+      "inApp": true,
+      "decks": {
+        "packs": 2,
+        "cards": 64,
+        "jokers": 0
+      },
+      "board": {
+        "anchor": "topCenter",
+        "depots": [
+          {
+            "name": "stock",
+            "type": "stock",
+            "col": 0,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-1",
+            "type": "foundation",
+            "col": 1,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-2",
+            "type": "foundation",
+            "col": 2,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-3",
+            "type": "foundation",
+            "col": 3,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-4",
+            "type": "foundation",
+            "col": 4,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-5",
+            "type": "foundation",
+            "col": 5,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-6",
+            "type": "foundation",
+            "col": 6,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-7",
+            "type": "foundation",
+            "col": 7,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "found-8",
+            "type": "foundation",
+            "col": 8,
+            "row": 0,
+            "fan": "none"
+          },
+          {
+            "name": "tab-1",
+            "type": "tableau",
+            "col": 0.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-2",
+            "type": "tableau",
+            "col": 1.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-3",
+            "type": "tableau",
+            "col": 2.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-4",
+            "type": "tableau",
+            "col": 3.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-5",
+            "type": "tableau",
+            "col": 4.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-6",
+            "type": "tableau",
+            "col": 5.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-7",
+            "type": "tableau",
+            "col": 6.5,
+            "row": 1,
+            "fan": "down"
+          },
+          {
+            "name": "tab-8",
+            "type": "tableau",
+            "col": 7.5,
+            "row": 1,
             "fan": "down"
           }
         ]

@@ -15,7 +15,8 @@
     {
       "name": "Double Klondike",
       "page": "double-klondike",
-      "source": "data/design-source/double-klondike.json"
+      "source": "data/design-source/double-klondike.json",
+      "requires": "2.8"
     },
     {
       "name": "Saratoga",
@@ -25,12 +26,14 @@
     {
       "name": "FreeCell",
       "page": "freecell",
-      "source": "data/design-source/freecell.json"
+      "source": "data/design-source/freecell.json",
+      "requires": "2.8"
     },
     {
       "name": "Spider (1 Suit)",
       "page": "spider",
-      "source": "data/design-source/spider.json"
+      "source": "data/design-source/spider.json",
+      "requires": "2.8"
     },
     {
       "name": "Yukon",
@@ -50,7 +53,8 @@
     {
       "name": "Forty Thieves",
       "page": "forty-thieves",
-      "source": "data/design-source/forty-thieves.json"
+      "source": "data/design-source/forty-thieves.json",
+      "requires": "2.8"
     },
     {
       "name": "Golf",
@@ -75,7 +79,8 @@
     {
       "name": "La Belle Lucie",
       "page": "la-belle-lucie",
-      "source": "data/design-source/la-belle-lucie.json"
+      "source": "data/design-source/la-belle-lucie.json",
+      "requires": "2.8"
     },
     {
       "name": "Canfield",
@@ -86,7 +91,8 @@
     {
       "name": "Crazy Quilt",
       "page": "crazy-quilt",
-      "source": "data/design-source/crazy-quilt.json"
+      "source": "data/design-source/crazy-quilt.json",
+      "requires": "2.8"
     },
     {
       "name": "Beleaguered Castle",
@@ -96,7 +102,8 @@
     {
       "name": "Bisley",
       "page": "bisley",
-      "source": "data/design-source/bisley.json"
+      "source": "data/design-source/bisley.json",
+      "requires": "2.8"
     },
     {
       "name": "Calculation",
@@ -107,17 +114,20 @@
     {
       "name": "Eight Off",
       "page": "eight-off",
-      "source": "data/design-source/eight-off.json"
+      "source": "data/design-source/eight-off.json",
+      "requires": "2.8"
     },
     {
       "name": "Seahaven Towers",
       "page": "seahaven-towers",
-      "source": "data/design-source/seahaven-towers.json"
+      "source": "data/design-source/seahaven-towers.json",
+      "requires": "2.8"
     },
     {
       "name": "Black Hole",
       "page": "black-hole",
-      "source": "data/design-source/black-hole.json"
+      "source": "data/design-source/black-hole.json",
+      "requires": "2.8"
     },
     {
       "name": "Scorpion",
@@ -127,12 +137,14 @@
     {
       "name": "Flower Garden",
       "page": "flower-garden",
-      "source": "data/design-source/flower-garden.json"
+      "source": "data/design-source/flower-garden.json",
+      "requires": "2.8"
     },
     {
       "name": "Baker's Dozen",
       "page": "bakers-dozen",
-      "source": "data/design-source/bakers-dozen.json"
+      "source": "data/design-source/bakers-dozen.json",
+      "requires": "2.8"
     },
     {
       "name": "Klondike with Jokers",
@@ -148,7 +160,7 @@
       "name": "Penguin",
       "page": "penguin",
       "source": "data/design-source/penguin.json",
-      "requires": "2.7"
+      "requires": "2.8"
     },
     {
       "name": "Spiderette",
@@ -158,7 +170,8 @@
     {
       "name": "Simple Simon",
       "page": "simple-simon",
-      "source": "data/design-source/simple-simon.json"
+      "source": "data/design-source/simple-simon.json",
+      "requires": "2.8"
     },
     {
       "name": "Russian Solitaire",
@@ -173,42 +186,50 @@
     {
       "name": "Fourteen Out",
       "page": "fourteen-out",
-      "source": "data/design-source/fourteen-out.json"
+      "source": "data/design-source/fourteen-out.json",
+      "requires": "2.8"
     },
     {
       "name": "Monte Carlo",
       "page": "monte-carlo",
-      "source": "data/design-source/monte-carlo.json"
+      "source": "data/design-source/monte-carlo.json",
+      "requires": "2.8"
     },
     {
       "name": "Puss in the Corner",
       "page": "puss-in-the-corner",
-      "source": "data/design-source/puss-in-the-corner.json"
+      "source": "data/design-source/puss-in-the-corner.json",
+      "requires": "2.8"
     },
     {
       "name": "Accordion",
       "page": "accordion",
-      "source": "data/design-source/accordion.json"
+      "source": "data/design-source/accordion.json",
+      "requires": "2.8"
     },
     {
       "name": "Baroness",
       "page": "baroness",
-      "source": "data/design-source/baroness.json"
+      "source": "data/design-source/baroness.json",
+      "requires": "2.8"
     },
     {
       "name": "Carpet",
       "page": "carpet",
-      "source": "data/design-source/carpet.json"
+      "source": "data/design-source/carpet.json",
+      "requires": "2.8"
     },
     {
       "name": "Gaps",
       "page": "gaps",
-      "source": "data/design-source/gaps.json"
+      "source": "data/design-source/gaps.json",
+      "requires": "2.8"
     },
     {
       "name": "Grandfather's Clock",
       "page": "grandfathers-clock",
-      "source": "data/design-source/grandfathers-clock.json"
+      "source": "data/design-source/grandfathers-clock.json",
+      "requires": "2.8"
     },
     {
       "name": "Stalactites",
@@ -226,16 +247,22 @@
       "source": "data/design-source/alhambra.json"
     },
     {
+      "name": "Boomerang",
+      "page": "boomerang",
+      "source": "data/design-source/boomerang.json",
+      "requires": "2.8"
+    },
+    {
       "name": "Braid",
       "page": "braid",
       "source": "data/design-source/braid.json",
-      "requires": "2.7"
+      "requires": "2.8"
     },
     {
       "name": "British Constitution",
       "page": "british-constitution",
       "source": "data/design-source/british-constitution.json",
-      "requires": "2.7"
+      "requires": "2.8"
     },
     {
       "name": "Die Schwierige",
@@ -245,22 +272,32 @@
     {
       "name": "Faerie Queen",
       "page": "faerie-queen",
-      "source": "data/design-source/faerie-queen.json"
+      "source": "data/design-source/faerie-queen.json",
+      "requires": "2.8"
     },
     {
       "name": "Hemispheres",
       "page": "hemispheres",
-      "source": "data/design-source/hemispheres.json"
+      "source": "data/design-source/hemispheres.json",
+      "requires": "2.8"
     },
     {
       "name": "Mount Olympus",
       "page": "mount-olympus",
-      "source": "data/design-source/mount-olympus.json"
+      "source": "data/design-source/mount-olympus.json",
+      "requires": "2.8"
+    },
+    {
+      "name": "Persian",
+      "page": "persian",
+      "source": "data/design-source/persian.json",
+      "requires": "2.8"
     },
     {
       "name": "Royal Cotillion",
       "page": "royal-cotillion",
-      "source": "data/design-source/royal-cotillion.json"
+      "source": "data/design-source/royal-cotillion.json",
+      "requires": "2.8"
     },
     {
       "name": "Sultan",
@@ -271,7 +308,7 @@
       "name": "Terrace",
       "page": "terrace",
       "source": "data/design-source/terrace.json",
-      "requires": "2.7"
+      "requires": "2.8"
     }
   ]
 }

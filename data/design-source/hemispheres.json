@@ -1,4 +1,5 @@
 {
+  "requires": "2.8",
   "name": "Hemispheres",
   "aliases": ["The Hemispheres"],
   "description": "**Goal:** move all 104 cards to the eight foundations.\n\n- The four **red Aces** build **up in suit** to King, the four **black Kings** **down in suit** to Ace.\n- **Red cards belong to the north** (the six piles in the top half of the circle), **black cards to the south** (the six in the bottom half). Only a pile's top card can move, one card at a time.\n- In the north, a red card builds **down in suit** on a red card; in the south, a black card builds **up in suit** on a black card. The waste's top card may build **regardless of suit**, onto a pile of its own colour.\n- A card in the **wrong hemisphere is stranded**: it can't move, and nothing builds on it. **Exchange** it by dropping it on a stranded card of the other colour across the equator: the two swap places.\n- Tap the stock to turn one card onto the waste. There is no redeal.\n- An **empty pile is refilled at once** from the stock, or from the waste once the stock is spent.\n- Once the stock is spent, stranded cards are free, and the four **barriers** lying crossways may finish their foundations.\n- Your **score** is the number of cards on the foundations, 104 for a win.",
@@ -62,8 +63,9 @@
       "acceptRule": "$northking", "ejectRule": "locked" },
     { "type": "Foundation", "col": 5.673, "row": 2.612, "name": "eastking",
       "acceptRule": "$northking", "ejectRule": "locked", "angle": 1.5707963267948966 },
-    { "type": "Stock", "col": 0, "row": 2.015, "name": "stock", "acceptRule": "none",
-      "ejectRule": "locked", "landFace": "Down", "draw": { "to": "waste" },
+    { "type": "Stock", "col": 0, "row": 2.015, "portrait": { "col": 4.115, "row": 6.2 },
+      "name": "stock", "acceptRule": "none", "ejectRule": "locked", "landFace": "Down",
+      "draw": { "to": "waste" },
       "triggers": [
         { "when": "any(d in Tableau, d.swapping)",
           "do": [
@@ -77,8 +79,8 @@
               "to": "first(Tableau, empty(it))" }
           ] }
       ] },
-    { "type": "Waste", "col": 0, "row": 3.209, "name": "waste", "acceptRule": "none",
-      "ejectRule": "topOnly" },
+    { "type": "Waste", "col": 0, "row": 3.209, "portrait": { "col": 5.115, "row": 6.2 },
+      "name": "waste", "acceptRule": "none", "ejectRule": "topOnly" },
     { "type": "Reserve", "col": 7.981, "row": 2.612, "name": "eastequator", "acceptRule": "none",
       "ejectRule": "topOnly" },
     { "type": "Tableau", "fanDirection": "None", "col": 3.328, "row": 5.025, "name": "africa-1",

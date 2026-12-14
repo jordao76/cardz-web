@@ -210,5 +210,13 @@
   "british-constitution": {
     "en": "Climb row by row to the Privy Council",
     "text": "Montez rang par rang jusqu'au Conseil privé"
+  },
+  "persian": {
+    "en": "Two piquet packs, eight columns, two redeals",
+    "text": "Deux jeux de piquet, huit colonnes, deux redistributions"
+  },
+  "boomerang": {
+    "en": "Up from the Seven to the Ace, and back down",
+    "text": "Du Sept jusqu'à l'As, puis retour"
   }
 }

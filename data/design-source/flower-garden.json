@@ -1,21 +1,24 @@
 {
+  "requires": "2.8",
   "name": "Flower Garden",
   "family": "La Belle Lucie",
   "aliases": ["The Garden", "Bouquet"],
   "description": "**Goal:** build all four foundations up from Ace to King, each in a single suit.\n\n- The **bouquet** across the top is a spread of sixteen cards, and **any** of them may be played — reach into the middle, not just the end.\n- The six **flower beds** build **down in any suit**, **one card at a time**.\n- An emptied bed may be filled by any single card.\n- Nothing is hidden and there is no stock: every card is face-up from the start, so the whole game is a puzzle you can see.",
   "depots": [
-    { "type": "Reserve", "fanDirection": "Right", "col": 0, "row": 0, "name": "bouquet",
-      "acceptRule": "none", "ejectRule": { "unit": "single" }, "looseOrder": true },
-    { "type": "Foundation", "col": 6.5, "row": 0, "name": "found", "repeat": 4, "perRow": 1,
+    { "type": "Reserve", "fanDirection": "Right", "col": 0, "row": 0, "portrait": { "row": 1 },
+      "name": "bouquet", "acceptRule": "none", "ejectRule": { "unit": "single" },
+      "looseOrder": true },
+    { "type": "Foundation", "col": 6.5, "row": 0, "portrait": { "col": 1, "perRow": 4 },
+      "name": "found", "repeat": 4,
       "acceptRule": {
         "single": true,
         "seed": "Ace",
         "build": { "direction": "Up" },
         "suit": "Same"
       },
-      "ejectRule": "locked" },
+      "ejectRule": "locked", "perRow": 1 },
     { "type": "Stock", "col": -1, "row": -1, "name": "stock", "offTable": true },
-    { "type": "Tableau", "col": 0, "row": 1, "name": "bed", "repeat": 6,
+    { "type": "Tableau", "col": 0, "row": 1, "portrait": { "row": 2 }, "name": "bed", "repeat": 6,
       "acceptRule": { "single": true, "build": { "direction": "Down" } }, "ejectRule": "topOnly" }
   ],
   "dealRules": [
