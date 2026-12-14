@@ -44,8 +44,8 @@
     "text": "Ou gardez-le actif"
   },
   "basics.lock-text": {
-    "en": "Double-tap a chip to keep it on. Tap once to switch it off. With Grab, double-tapping changes the count. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.",
-    "text": "Touchez deux fois une puce pour garder le mode actif, puis une fois pour le désactiver. Sur Grab, le double appui change le nombre de cartes. Au clavier, maintenez Ctrl (⌘ sur Mac) et appuyez sur la touche du mode."
+    "en": "For most modes, double-tap the chip to keep it on. Tap once to switch it off. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.",
+    "text": "Pour la plupart des modes, touchez deux fois la puce pour garder le mode actif. Touchez-la une fois pour le désactiver. Au clavier, maintenez Ctrl (⌘ sur Mac) et appuyez sur la touche du mode."
   },
   "basics.combine": {
     "en": "Combine them",
@@ -212,8 +212,8 @@
     "text": "Enregistré dans Cardz · Corral"
   },
   "grab.text": {
-    "en": "Take the top cards of a pile as one packet. Click the chip to cycle through 2, 3 and 5, or press a number from 2 to 9. With Fish, the packet can come from anywhere in the pile.",
-    "text": "Prenez les cartes du dessus d'une pile en un seul paquet. Cliquez sur la puce pour passer de 2 à 3 puis 5, ou appuyez sur un chiffre de 2 à 9. Avec Fish, le paquet peut venir de n'importe où dans la pile."
+    "en": "Take several cards from the top of a pile together. Press a number from 2 to 9 to choose how many. Combine Grab with Fish to take cards from the middle.",
+    "text": "Prenez plusieurs cartes du dessus d’une pile en un seul paquet. Appuyez sur une touche de 2 à 9 pour choisir le nombre de cartes. Associez Grab à Fish pour les prendre au milieu de la pile."
   },
   "grab.description": {
     "en": "Watch Grab and Fish pull three red cards out of the middle of the fan together, leaving the cards on either side in place.",

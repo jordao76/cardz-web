@@ -44,8 +44,8 @@
     "text": "O déjalo activado"
   },
   "basics.lock-text": {
-    "en": "Double-tap a chip to keep it on. Tap once to switch it off. With Grab, double-tapping changes the count. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.",
-    "text": "Toca dos veces un chip para mantener el modo activo y una vez para desactivarlo. En Grab, el doble toque cambia la cantidad. Con el teclado, mantén pulsada Ctrl (⌘ en Mac) y pulsa la tecla del modo."
+    "en": "For most modes, double-tap the chip to keep it on. Tap once to switch it off. On a keyboard, hold Ctrl (⌘ on Mac) and press the mode’s key.",
+    "text": "En la mayoría de los modos, toca dos veces el chip para mantener el modo activo. Tócalo una vez para desactivarlo. Con el teclado, mantén pulsada Ctrl (⌘ en Mac) y pulsa la tecla del modo."
   },
   "basics.combine": {
     "en": "Combine them",
@@ -212,8 +212,8 @@
     "text": "Grabado en Cardz · Corral"
   },
   "grab.text": {
-    "en": "Take the top cards of a pile as one packet. Click the chip to cycle through 2, 3 and 5, or press a number from 2 to 9. With Fish, the packet can come from anywhere in the pile.",
-    "text": "Toma las cartas de arriba de un montón como un solo paquete. Haz clic en el chip para pasar por 2, 3 y 5, o pulsa un número del 2 al 9. Con Fish, el paquete puede salir de cualquier punto del montón."
+    "en": "Take several cards from the top of a pile together. Press a number from 2 to 9 to choose how many. Combine Grab with Fish to take cards from the middle.",
+    "text": "Toma varias cartas de arriba del montón a la vez. Pulsa un número del 2 al 9 para elegir cuántas. Combina Grab con Fish para sacarlas del centro del montón."
   },
   "grab.description": {
     "en": "Watch Grab and Fish pull three red cards out of the middle of the fan together, leaving the cards on either side in place.",
