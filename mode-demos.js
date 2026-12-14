@@ -82,6 +82,16 @@ function sync(demo) {
   }
 }
 
+// Fetch the still a little before the demo enters view, even with reduced motion.
+// Keep this separate from the playback threshold so offscreen videos stay idle.
+const posters = new IntersectionObserver((entries, observer) => {
+  for (const { target, isIntersecting } of entries) {
+    if (!isIntersecting) continue;
+    target.poster = target.dataset.poster;
+    observer.unobserve(target);
+  }
+}, { rootMargin: '320px 0px' });
+
 const visibility = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     const demo = demos.find((item) => item.video === entry.target);
@@ -89,7 +99,10 @@ const visibility = new IntersectionObserver((entries) => {
     sync(demo);
   }
 }, { threshold: [0, .35] });
-demos.forEach((demo) => visibility.observe(demo.video));
+for (const { video } of demos) {
+  if (video.dataset.poster) posters.observe(video);
+  visibility.observe(video);
+}
 document.addEventListener('visibilitychange', () => demos.forEach(sync));
 reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches) {
