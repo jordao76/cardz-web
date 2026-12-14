@@ -5,6 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Monta tu propia mesa de cartas en el Sandbox de Cardz. Mueve las cartas libremente, guarda tu disposición y su reparto, y vuelve a jugarla desde Tus juegos.">
   <meta name="theme-color" content="#100f14">
+  <style>
+    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
+    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
+    @media (max-width: 640px) {
+      .demo-seek input { order: -1; flex-basis: 100%; }
+      .demo-seek:not([hidden]) { justify-content: space-between; }
+    }
+    .mode-links {
+      --rim: color-mix(in srgb, var(--focus) 52%, transparent);
+      display: grid;
+      grid-template-columns: 6fr 6fr 2.4fr;
+      gap: .55rem;
+      margin-top: 1.5rem;
+      padding: .65rem;
+      background: var(--felt-deep);
+      border: 1px solid var(--slot);
+      border-radius: 1.25rem;
+      box-shadow: var(--lift);
+    }
+    .mode-links div {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      padding: .2rem;
+      border: 1px solid var(--slot);
+      border-color: var(--rim);
+      border-radius: .85rem;
+    }
+    .mode-links div:last-child { grid-template-columns: 1fr 1fr; }
+    .mode-links a {
+      position: relative;
+      display: grid;
+      justify-items: center;
+      gap: .35rem;
+      padding: .55rem .15rem;
+      border-radius: .55rem;
+      color: var(--ivory);
+      font: 650 .72rem/1.15 var(--sans);
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .mode-links a + a::before {
+      content: "";
+      position: absolute;
+      inset: .45rem auto .45rem 0;
+      border-left: 1px solid var(--slot);
+    }
+    .mode-links svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .mode-links a:hover, .mode-links a:focus-visible, .mode-links a:active {
+      background: var(--focus);
+      color: var(--felt-deep);
+      outline-offset: 1px;
+    }
+    .mode-demo, .keep-steps { scroll-margin-top: 1.5rem; }
+    @media (min-width: 62rem) and (max-width: 70rem) {
+      .mode-links a { font-size: .68rem; letter-spacing: .04em; }
+    }
+    @media (max-width: 62rem) {
+      .mode-links { grid-template-columns: 1fr 1fr; }
+      .mode-links div { grid-template-columns: repeat(3, 1fr); row-gap: .35rem; }
+      .mode-links div:last-child { grid-column: 1 / -1; }
+      .mode-links a:nth-child(4)::before { display: none; }
+    }
+    @media (max-width: 40rem) {
+      .mode-links { grid-template-columns: 1fr; }
+    }
+  </style>
   <title>Sandbox — Cardz</title>
   <link rel="icon" href="../assets/cardz-logo.png">
   <link rel="stylesheet" href="../styles.css?v=abf1d9e9">
@@ -39,21 +114,123 @@
       <div><p class="eyebrow light"><span></span> <span>Sandbox</span></p><h1>Solo una baraja.<br><em>Ninguna regla.</em></h1><p class="lede">Pon cualquier carta en cualquier sitio. Inventa un juego, recupera un clásico de la familia, prueba una idea… o simplemente monta un desorden de lo más satisfactorio.</p></div>
       <div class="sandbox-deck" aria-hidden="true"><img class="demo-card" src="../assets/cards/filigree-queen-spades.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="../assets/cards/scarab-back.webp" alt="" width="252" height="342" loading="lazy"><img class="demo-card" src="../assets/cards/ornamental-seven-diamonds.webp" alt="" width="252" height="342" loading="lazy"></div>
     </section>
-    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span>Cómo funciona</span></p><h2>Tres gestos.<br>Doce modos.</h2></div><div><p>Arrastra para mover, toca dos veces para voltear y suelta cerca de un depósito para encajar. No necesitas más. Cuando quieras más control, los modos de la barra de herramientas cambian lo que hace tu siguiente gesto.</p></div></section>
+    <section class="sandbox-intro"><div><p class="eyebrow"><span></span> <span>Cómo funciona</span></p><h2>Tres gestos.<br>Trece modos.</h2></div><div><p>Arrastra para mover, toca dos veces para voltear y suelta cerca de un depósito para encajar. No necesitas más. Cuando quieras más control, los modos de la barra de herramientas cambian lo que hace tu siguiente gesto.</p></div></section>
     <section aria-label="Cómo funcionan los modos">
       <ul class="mode-basics">
-        <li><h3>Para un solo gesto</h3><p>Haz clic en un chip o pulsa su tecla. El modo se aplica a tu siguiente arrastre o doble toque, y luego se desactiva solo.</p></li>
-        <li><h3>O déjalo activado</h3><p>Mantén pulsado Ctrl (⌘ en Mac) al pulsar la tecla, o mantén pulsado el chip, y el modo sigue activo hasta que lo desactives.</p></li>
-        <li><h3>Combínalos</h3><p>Grab fija una cantidad que luego usan Fish, Spread y Order. Rotate gira todo lo que levanten All, Spread, Fish o Grab.</p></li>
+        <li><h3>Para un solo gesto</h3><p>Toca un chip o pulsa su tecla. La mayoría de los modos se desactivan tras el siguiente arrastre o doble toque.</p></li>
+        <li><h3>O déjalo activado</h3><p>En la mayoría de los modos, toca dos veces el chip para mantener el modo activo. Tócalo una vez para desactivarlo. Con el teclado, mantén pulsada Ctrl (⌘ en Mac) y pulsa la tecla del modo.</p></li>
+        <li><h3>Combínalos</h3><p>Usa Grab para elegir cuántas cartas mover con Fish, Spread, Order o Hand. Combina Trawl con Corral para reunir las cartas sueltas en una pila.</p></li>
       </ul>
     </section>
 
-    <section class="mode-group" id="modes" aria-labelledby="carry-title">
-      <div class="mode-group-head">
-        <p class="eyebrow"><span></span> <span>Modos de mesa</span></p>
-        <h2 id="carry-title">Lo que viaja con la carta</h2>
-        <p>Un arrastre levanta la carta que tocas y todo lo que está en abanico encima de ella. Estos modos cambian lo que viaja.</p>
-      </div>
+    <section class="mode-group" id="modes" aria-labelledby="modes-title">
+      <h2 id="modes-title">Modos de mesa</h2>
+      <nav class="mode-links" aria-labelledby="modes-title">
+        <div>
+          <a href="#all-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#all"></use></svg>
+            <span>All</span>
+          </a>
+          <a href="#spread-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#spread"></use></svg>
+            <span>Spread</span>
+          </a>
+          <a href="#order-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#order"></use></svg>
+            <span>Order</span>
+          </a>
+          <a href="#fish-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#fish"></use></svg>
+            <span>Fish</span>
+          </a>
+          <a href="#hand-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#hand"></use></svg>
+            <span>Hand</span>
+          </a>
+          <a href="#corral-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#corral"></use></svg>
+            <span>Corral</span>
+          </a>
+        </div>
+        <div>
+          <a href="#grab-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#grab"></use></svg>
+            <span>Grab</span>
+          </a>
+          <a href="#trawl-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#trawl"></use></svg>
+            <span>Trawl</span>
+          </a>
+          <a href="#rotate-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#rotate"></use></svg>
+            <span>Rotate</span>
+          </a>
+          <a href="#dive-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#dive"></use></svg>
+            <span>Dive</span>
+          </a>
+          <a href="#shuffle-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#shuffle"></use></svg>
+            <span>Shuffle</span>
+          </a>
+          <a href="#orient-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#orient"></use></svg>
+            <span>Orient</span>
+          </a>
+        </div>
+        <div>
+          <a href="#depot-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#depot"></use></svg>
+            <span>Depósito</span>
+          </a>
+          <a href="#keep-steps">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#keep"></use></svg>
+            <span>Keep</span>
+          </a>
+        </div>
+      </nav>
+      <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3 id="all-title">All</h3></div>
+          <p>Recoge todas las cartas del montón que se tocan, por desordenado que esté. Con un doble toque, voltea todo el grupo a la vez.</p>
+          <p id="all-description">Mira cómo la reina de corazones se lleva las cuatro cartas superpuestas que tiene debajo.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/all-poster.webp" width="1210" height="500" aria-label="Demostración del modo All" aria-describedby="all-description">
+            <source src="../assets/demos/all.mp4" type="video/mp4">
+            <a href="../assets/demos/all.mp4">Ver la demostración de All</a>
+          </video>
+          <figcaption>Grabado en Cardz · All</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title">Spread</h3></div>
+          <p>Arrastra la carta de arriba de un montón y el montón se abre en abanico tras ella, en la dirección en que arrastres. La carta de abajo se queda donde está.</p>
+          <p id="spread-description">Mira cómo el montón se abre tras la reina de corazones mientras se arrastra hacia la derecha.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/spread-poster.webp" width="1210" height="500" aria-label="Demostración del modo Spread" aria-describedby="spread-description">
+            <source src="../assets/demos/spread.mp4" type="video/mp4">
+            <a href="../assets/demos/spread.mp4">Ver la demostración de Spread</a>
+          </video>
+          <figcaption>Grabado en Cardz · Spread</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title">Order</h3></div>
+          <p>Arrastra una carta a lo largo de su propio abanico hasta una nueva posición. Las cartas vecinas se apartan para hacerle sitio.</p>
+          <p id="order-description">Mira cómo la reina de corazones pasa del centro del abanico a su extremo izquierdo mientras las demás cartas se apartan.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/order-poster.webp" width="1210" height="500" aria-label="Demostración del modo Order" aria-describedby="order-description">
+            <source src="../assets/demos/order.mp4" type="video/mp4">
+            <a href="../assets/demos/order.mp4">Ver la demostración de Order</a>
+          </video>
+          <figcaption>Grabado en Cardz · Order</figcaption>
+        </figure>
+      </article>
       <article class="mode-demo" id="fish-demo" aria-labelledby="fish-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">F</span><h3 id="fish-title">Fish</h3></div>
@@ -61,21 +238,49 @@
           <p id="fish-description">Mira cómo la reina de corazones se desliza de debajo del seis de tréboles y cae en el montón vacío, mientras el abanico se cierra tras ella.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/fish-poster.webp" width="1210" height="500" aria-label="Demostración del modo Fish" aria-describedby="fish-description">
+          <video controls playsinline preload="none" data-poster="../assets/demos/fish-poster.webp" width="1210" height="500" aria-label="Demostración del modo Fish" aria-describedby="fish-description">
             <source src="../assets/demos/fish.mp4" type="video/mp4">
             <a href="../assets/demos/fish.mp4">Ver la demostración de Fish</a>
           </video>
           <figcaption>Grabado en Cardz · Fish</figcaption>
         </figure>
       </article>
+      <article class="mode-demo" id="hand-demo" aria-labelledby="hand-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">N</span><h3 id="hand-title">Hand</h3></div>
+          <p>Arrastra una carta por el abanico para cambiarla de sitio. Sin soltarla, aléjala del abanico para sacarla.</p>
+          <p id="hand-description">Mira cómo la reina de corazones pasa por delante de tres cartas y sale del abanico.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/hand-poster.webp" width="1210" height="500" aria-label="Demostración del modo Hand" aria-describedby="hand-description">
+            <source src="../assets/demos/hand.mp4" type="video/mp4">
+            <a href="../assets/demos/hand.mp4">Ver la demostración de Hand</a>
+          </video>
+          <figcaption>Grabado en Cardz · Hand</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title">Corral</h3></div>
+          <p>Arrastra una carta de un grupo superpuesto y las demás se reúnen con ella, formando una pila, columna, fila o abanico. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma.</p>
+          <p id="corral-description">Mira cómo cuatro cartas superpuestas se reúnen bajo la reina de corazones en una pila bien cuadrada. El siete de tréboles no toca ninguna, así que se queda donde está.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/corral-poster.webp" width="1210" height="500" aria-label="Demostración del modo Corral" aria-describedby="corral-description">
+            <source src="../assets/demos/corral.mp4" type="video/mp4">
+            <a href="../assets/demos/corral.mp4">Ver la demostración de Corral</a>
+          </video>
+          <figcaption>Grabado en Cardz · Corral</figcaption>
+        </figure>
+      </article>
       <article class="mode-demo" id="grab-demo" aria-labelledby="grab-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">G</span><h3 id="grab-title">Grab</h3></div>
-          <p>Toma las cartas de arriba de un montón como un solo paquete. Haz clic en el chip para pasar por 2, 3 y 5, o pulsa un número del 2 al 9. Con Fish, el paquete puede salir de cualquier punto del montón.</p>
-          <p id="grab-description">Mira cómo tres cartas rojas salen juntas del centro del abanico, y las cartas de cada lado se quedan donde estaban.</p>
+          <p>Toma varias cartas de arriba del montón a la vez. Pulsa un número del 2 al 9 para elegir cuántas. Combina Grab con Fish para sacarlas del centro del montón.</p>
+          <p id="grab-description">Mira cómo Grab y Fish sacan juntas tres cartas rojas del centro del abanico sin mover las cartas de los lados.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/grab-poster.webp" width="1214" height="500" aria-label="Demostración del modo Grab" aria-describedby="grab-description">
+          <video controls playsinline preload="none" data-poster="../assets/demos/grab-poster.webp" width="1210" height="500" aria-label="Demostración del modo Grab" aria-describedby="grab-description">
             <source src="../assets/demos/grab.mp4" type="video/mp4">
             <a href="../assets/demos/grab.mp4">Ver la demostración de Grab</a>
           </video>
@@ -89,93 +294,70 @@
           <p id="trawl-description">Mira cómo la reina de corazones barre la mesa hacia la izquierda y recoge tres cartas sueltas por el camino.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/trawl-poster.webp" width="1218" height="486" aria-label="Demostración del modo Trawl" aria-describedby="trawl-description">
+          <video controls playsinline preload="none" data-poster="../assets/demos/trawl-poster.webp" width="1210" height="500" aria-label="Demostración del modo Trawl" aria-describedby="trawl-description">
             <source src="../assets/demos/trawl.mp4" type="video/mp4">
             <a href="../assets/demos/trawl.mp4">Ver la demostración de Trawl</a>
           </video>
           <figcaption>Grabado en Cardz · Trawl</figcaption>
         </figure>
       </article>
-      <div class="modes-grid">
-        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">A</span><h3>All</h3></div><p>Recoge todas las cartas del montón que se tocan, por desordenado que esté. Con un doble toque, voltea todo el grupo a la vez.</p></article>
-      </div>
-    </section>
-
-    <section class="mode-group" aria-labelledby="land-title">
-      <div class="mode-group-head">
-        <h2 id="land-title">Cómo caen las cartas</h2>
-        <p>Da forma a las cartas mientras se mueven: ábrelas, júntalas o pon una en su sitio.</p>
-      </div>
-      <article class="mode-demo" id="spread-demo" aria-labelledby="spread-title">
+      <article class="mode-demo" id="rotate-demo" aria-labelledby="rotate-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">S</span><h3 id="spread-title">Spread</h3></div>
-          <p>Arrastra la carta de arriba de un montón y el montón se abre en abanico tras ella, en la dirección en que arrastres. La carta de abajo se queda donde está.</p>
-          <p id="spread-description">Mira cómo el montón se abre tras la reina de corazones mientras se arrastra hacia la derecha.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3 id="rotate-title">Rotate</h3></div>
+          <p>Gira una carta mientras la arrastras. Combínalo con All, Spread, Fish o Grab para girar un grupo entero.</p>
+          <p id="rotate-description">Mira cómo la reina de corazones gira un cuarto de vuelta en el sentido de las agujas del reloj.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/spread-poster.webp" width="1214" height="494" aria-label="Demostración del modo Spread" aria-describedby="spread-description">
-            <source src="../assets/demos/spread.mp4" type="video/mp4">
-            <a href="../assets/demos/spread.mp4">Ver la demostración de Spread</a>
+          <video controls playsinline preload="none" data-poster="../assets/demos/rotate-poster.webp" width="1210" height="500" aria-label="Demostración del modo Rotate" aria-describedby="rotate-description">
+            <source src="../assets/demos/rotate.mp4" type="video/mp4">
+            <a href="../assets/demos/rotate.mp4">Ver la demostración de Rotate</a>
           </video>
-          <figcaption>Grabado en Cardz · Spread</figcaption>
+          <figcaption>Grabado en Cardz · Rotate</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="corral-demo" aria-labelledby="corral-title">
+      <article class="mode-demo" id="dive-demo" aria-labelledby="dive-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">C</span><h3 id="corral-title">Corral</h3></div>
-          <p>Arrastra una carta de un grupo superpuesto y las demás se reúnen con ella, formando una pila, columna, fila o abanico. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma.</p>
-          <p id="corral-description">Mira cómo cuatro cartas superpuestas se reúnen bajo la reina de corazones en una pila bien cuadrada. El siete de tréboles no toca ninguna, así que se queda donde está.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3 id="dive-title">Dive</h3></div>
+          <p>Manda las cartas que arrastras al fondo en lugar de al frente, para que queden debajo de lo que haya donde las sueltes.</p>
+          <p id="dive-description">Mira cómo la reina de corazones se mete debajo de la reina de tréboles en el extremo izquierdo de la fila.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/corral-poster.webp" width="1212" height="500" aria-label="Demostración del modo Corral" aria-describedby="corral-description">
-            <source src="../assets/demos/corral.mp4" type="video/mp4">
-            <a href="../assets/demos/corral.mp4">Ver la demostración de Corral</a>
+          <video controls playsinline preload="none" data-poster="../assets/demos/dive-poster.webp" width="1210" height="500" aria-label="Demostración del modo Dive" aria-describedby="dive-description">
+            <source src="../assets/demos/dive.mp4" type="video/mp4">
+            <a href="../assets/demos/dive.mp4">Ver la demostración de Dive</a>
           </video>
-          <figcaption>Grabado en Cardz · Corral</figcaption>
+          <figcaption>Grabado en Cardz · Dive</figcaption>
         </figure>
       </article>
-      <article class="mode-demo" id="order-demo" aria-labelledby="order-title">
+      <article class="mode-demo" id="shuffle-demo" aria-labelledby="shuffle-title">
         <div class="mode-demo-copy">
-          <div class="mode-top"><span class="mode-key" aria-hidden="true">D</span><h3 id="order-title">Order</h3></div>
-          <p>Arrastra una carta a lo largo de su propio abanico hasta una nueva posición. Las cartas vecinas se apartan para hacerle sitio.</p>
-          <p id="order-description">Mira cómo la reina de corazones pasa del centro del abanico a su extremo izquierdo mientras las demás cartas se apartan.</p>
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3 id="shuffle-title">Shuffle</h3></div>
+          <p>El siguiente doble toque baraja el montón en su sitio en lugar de voltearlo. Su segunda opción ordena el montón.</p>
+          <p id="shuffle-description">Mira cómo la reina de corazones pasa del extremo derecho al tercer lugar por la izquierda al barajar las siete cartas.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/order-poster.webp" width="1210" height="500" aria-label="Demostración del modo Order" aria-describedby="order-description">
-            <source src="../assets/demos/order.mp4" type="video/mp4">
-            <a href="../assets/demos/order.mp4">Ver la demostración de Order</a>
+          <video controls playsinline preload="none" data-poster="../assets/demos/shuffle-poster.webp" width="1210" height="500" aria-label="Demostración del modo Shuffle" aria-describedby="shuffle-description">
+            <source src="../assets/demos/shuffle.mp4" type="video/mp4">
+            <a href="../assets/demos/shuffle.mp4">Ver la demostración de Shuffle</a>
           </video>
-          <figcaption>Grabado en Cardz · Order</figcaption>
+          <figcaption>Grabado en Cardz · Shuffle</figcaption>
         </figure>
       </article>
-      <div class="modes-grid">
-        <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">R</span><h3>Rotate</h3></div><p>Gira una carta mientras la arrastras. Combínalo con All, Spread, Fish o Grab para girar un grupo entero.</p></article>
-      </div>
-    </section>
-
-    <section class="mode-group" aria-label="Profundidad y dobles toques">
-      <div class="mode-group-pair">
-        <div>
-          <div class="mode-group-head">
-            <h2 id="depth-title">Encima o debajo</h2>
-            <p>Todo arrastre cae encima, a menos que digas lo contrario.</p>
-          </div>
-          <div class="modes-grid">
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">V</span><h3>Dive</h3></div><p>Manda las cartas que arrastras al fondo en lugar de al frente, para que queden debajo de lo que haya donde las sueltes.</p></article>
-          </div>
+      <article class="mode-demo" id="orient-demo" aria-labelledby="orient-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3 id="orient-title">Orient</h3></div>
+          <p>El siguiente doble toque pone todas las cartas boca arriba, o boca abajo con su segunda opción. Ordena un montón mezclado de un toque.</p>
+          <p id="orient-description">Mira cómo cuatro cartas se ponen boca arriba mientras las otras tres se quedan como están.</p>
         </div>
-        <div>
-          <div class="mode-group-head">
-            <h2 id="tap-title">Qué hace un doble toque</h2>
-            <p>Un doble toque voltea una carta. Estos modos hacen que haga otra cosa.</p>
-          </div>
-          <div class="modes-grid">
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">L</span><h3>Shuffle</h3></div><p>El siguiente doble toque baraja el montón en su sitio en lugar de voltearlo. Su segunda opción ordena el montón.</p></article>
-            <article class="mode-card"><div class="mode-top"><span class="mode-key" aria-hidden="true">O</span><h3>Orient</h3></div><p>El siguiente doble toque pone todas las cartas boca arriba, o boca abajo con su segunda opción. Ordena un montón mezclado de un toque.</p></article>
-          </div>
-          <p class="mode-group-note">All y Grab también funcionan aquí: actúa sobre todo el montón que se toca, o solo sobre las cartas de arriba.</p>
-        </div>
-      </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/orient-poster.webp" width="1210" height="500" aria-label="Demostración del modo Orient" aria-describedby="orient-description">
+            <source src="../assets/demos/orient.mp4" type="video/mp4">
+            <a href="../assets/demos/orient.mp4">Ver la demostración de Orient</a>
+          </video>
+          <figcaption>Grabado en Cardz · Orient</figcaption>
+        </figure>
+      </article>
+      <p class="mode-group-note">Combina Shuffle u Orient con All para actuar sobre todo el montón de cartas superpuestas, o con Grab para actuar solo sobre las de arriba.</p>
     </section>
 
     <section class="keep-layout section" id="keep-layout" aria-labelledby="keep-title">
@@ -187,26 +369,65 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Depósito</h3></div>
-          <p>Elige Depósito y haz clic o toca el tapete para crear un lugar de destino sin reglas: una pila, columna, fila o abanico. Ponlo sobre un montón desordenado y las cartas toman su forma. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma.</p>
-          <p id="depot-description">Mira cómo un lugar de destino en abanico cae sobre un montón desordenado, y cada carta toma su forma.</p>
+          <p>Elige Depósito y selecciona una forma en la barra de herramientas. Haz clic en el tapete para colocar cada depósito. Las guías te ayudan a alinearlos. Pulsa Esc para terminar.</p>
+          <p id="depot-description">Mira cómo se crea Mini Klondike. Guarda el reparto con Keep y Cardz abre el juego nuevo con otras cartas.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Demostración del modo Depósito" aria-describedby="depot-description">
+          <video controls playsinline preload="none" data-poster="../assets/demos/depot-poster.webp" width="1376" height="920" aria-label="Demostración del modo Depósito" aria-describedby="depot-description">
             <source src="../assets/demos/depot.mp4" type="video/mp4">
             <a href="../assets/demos/depot.mp4">Ver la demostración de Depósito</a>
           </video>
-          <figcaption>Grabado en Cardz · Depósito</figcaption>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Avanzar o retroceder en la demo de Mini Klondike">
+            <button type="button" class="demo-toggle">Pantalla completa</button>
+          </div>
+          <figcaption>Mini Klondike · Depósito, Grab y Keep</figcaption>
         </figure>
       </article>
-      <ol class="keep-steps">
-        <li><h3>Haz sitio para tu juego</h3><p>Crea un depósito para cada montón que necesite tu juego.</p></li>
-        <li><h3>Reparte</h3><p>Reparte cartas del mazo sobre ellos, boca arriba o boca abajo.</p></li>
+      <ol class="keep-steps" id="keep-steps">
+        <li><h3>Haz sitio para tu juego</h3><p>Usa Pila para el descarte y las cuatro bases, y Columna para las cuatro pilas del tablero.</p></li>
+        <li><h3>Reparte</h3><p>Arrastra una carta del mazo. Para las tres columnas siguientes, pulsa 2, 3 y 4 respectivamente antes de arrastrar. Grab acepta cualquier número del 2 al 9. Haz doble clic en la carta superior de cada columna para darle la vuelta.</p></li>
         <li><h3>Guárdalo</h3><p>Elige Keep y ponle nombre a tu mesa. Deja marcada <em>Repartir las cartas como están</em> para guardar también el reparto.</p></li>
         <li><h3>Vuelve y juega</h3><p>Encuéntrala en Tus juegos. Cada partida nueva baraja y reparte tu mesa otra vez.</p></li>
       </ol>
-      <p class="keep-note">Un reparto guardado es su forma, no sus cartas: tres boca abajo y una boca arriba en este montón, nunca el as de picas. Las cartas sueltas en el tapete quedan fuera.</p>
+      <p class="keep-note">Keep guarda cuántas cartas hay en cada depósito y cuáles están boca arriba o boca abajo. Las cartas sueltas quedan fuera del reparto. Tú decides las reglas.</p>
       <a class="feature-link" href="make-a-game.html">¿También quieres reglas? Crea tu propio juego <span aria-hidden="true">→</span></a>
     </section>
+
+    <section class="mode-group" id="combinations" aria-labelledby="combos-title">
+      <div class="mode-group-head">
+        <h2 id="combos-title">Combina dos modos</h2>
+      </div>
+      <article class="mode-demo" id="grab-hand-demo" aria-labelledby="grab-hand-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><h3 id="grab-hand-title">Grab + Hand</h3></div>
+          <p>Haz clic dos veces en Grab para seleccionar tres cartas y elige Hand. Arrastra la reina de corazones del abanico izquierdo sobre los dos sietes del abanico derecho.</p>
+          <p id="grab-hand-description">Mira cómo las tres cartas rojas pasan por delante del ocho y del seis y se acomodan juntas en el segundo abanico.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/grab-hand-poster.webp" width="1210" height="500" aria-label="Demostración de Grab + Hand" aria-describedby="grab-hand-description">
+            <source src="../assets/demos/grab-hand.mp4" type="video/mp4">
+            <a href="../assets/demos/grab-hand.mp4">Ver la demostración de Grab + Hand</a>
+          </video>
+          <figcaption>Grabado en Cardz · Grab + Hand</figcaption>
+        </figure>
+      </article>
+      <article class="mode-demo" id="trawl-corral-demo" aria-labelledby="trawl-corral-title">
+        <div class="mode-demo-copy">
+          <div class="mode-top"><h3 id="trawl-corral-title">Trawl + Corral</h3></div>
+          <p>Elige Trawl y selecciona Montón en Corral. Empieza con dos cartas superpuestas y arrastra la de arriba sobre las cartas sueltas.</p>
+          <p id="trawl-corral-description">Mira cómo la reina de corazones recoge tres cartas más y lleva las cinco al centro en un solo montón.</p>
+        </div>
+        <figure class="mode-demo-film">
+          <video controls playsinline preload="none" data-poster="../assets/demos/trawl-corral-poster.webp" width="1210" height="500" aria-label="Demostración de Trawl + Corral" aria-describedby="trawl-corral-description">
+            <source src="../assets/demos/trawl-corral.mp4" type="video/mp4">
+            <a href="../assets/demos/trawl-corral.mp4">Ver la demostración de Trawl + Corral</a>
+          </video>
+          <figcaption>Grabado en Cardz · Trawl + Corral</figcaption>
+        </figure>
+      </article>
+    </section>
+
     <section class="sandbox-cta"><h2>¿Qué harás<br>con la baraja?</h2>
 <!-- build:badges -->
 <div class="store-badges"><a href="https://apps.microsoft.com/detail/9N96G6H34XCT?hl=es-es"><img src="../assets/badges/microsoft-store-es.svg" alt="Consíguelo en Microsoft" width="161" height="44"></a><a href="https://apps.apple.com/app/id6837759947?platform=mac"><img src="../assets/badges/mac-app-store-es.svg" alt="Descargar en el Mac App Store" width="156" height="40"></a><a href="https://apps.apple.com/app/id6837759947?platform=ipad"><img src="../assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="120" height="40"></a></div>
@@ -216,6 +437,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>El solitario, a tu manera.</p><div><a href="games/">Juegos</a><a href="decks.html">Barajas</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Crea un juego</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Privacidad</a><a href="mailto:cardz@roderic.dev">Contacto</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="../mode-demos.js?v=863bb74b"></script>
+  <script src="../mode-demos.js?v=bdb5f717"></script>
 </body>
 </html>
