@@ -396,36 +396,40 @@
     "text": "Depósito"
   },
   "depot.text": {
-    "en": "Choose Depot, then click or tap the felt to stamp a landing spot with no rules: a pile, column, row or fan. Stamp it onto a messy pile and the cards take its shape. Right-click the chip, or press and hold it, to choose the shape.",
-    "text": "Elige Depósito y haz clic o toca el tapete para crear un lugar de destino sin reglas: una pila, columna, fila o abanico. Ponlo sobre un montón desordenado y las cartas toman su forma. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma."
+    "en": "Choose Depot and pick a shape from the toolbar. Click the felt to place each depot. The guides help you line them up. Press Esc to finish.",
+    "text": "Elige Depósito y selecciona una forma en la barra de herramientas. Haz clic en el tapete para colocar cada depósito. Las guías te ayudan a alinearlos. Pulsa Esc para terminar."
   },
   "depot.description": {
-    "en": "Watch a fan-shaped landing spot drop onto a messy pile, and every card take its shape.",
-    "text": "Mira cómo un lugar de destino en abanico cae sobre un montón desordenado, y cada carta toma su forma."
+    "en": "Watch Mini Klondike take shape. Save the deal with Keep and Cardz opens the new game with fresh cards.",
+    "text": "Mira cómo se crea Mini Klondike. Guarda el reparto con Keep y Cardz abre el juego nuevo con otras cartas."
   },
   "depot.fallback": {
     "en": "Watch the Depot demonstration",
     "text": "Ver la demostración de Depósito"
   },
+  "depot.fullscreen": {
+    "en": "Full screen",
+    "text": "Pantalla completa"
+  },
   "depot.caption": {
-    "en": "Recorded in Cardz · Depot",
-    "text": "Grabado en Cardz · Depósito"
+    "en": "Mini Klondike · Depot, Grab and Keep",
+    "text": "Mini Klondike · Depósito, Grab y Keep"
   },
   "keep.step1": {
     "en": "Make room for your game",
     "text": "Haz sitio para tu juego"
   },
   "keep.step1-text": {
-    "en": "Stamp a depot for each pile your game needs.",
-    "text": "Crea un depósito para cada montón que necesite tu juego."
+    "en": "Use Pile for the waste and four foundations, then Column for the four tableau piles.",
+    "text": "Usa Pila para el descarte y las cuatro bases, y Columna para las cuatro pilas del tablero."
   },
   "keep.step2": {
     "en": "Deal it out",
     "text": "Reparte"
   },
   "keep.step2-text": {
-    "en": "Deal cards from the stock onto them, face up or face down.",
-    "text": "Reparte cartas del mazo sobre ellos, boca arriba o boca abajo."
+    "en": "Drag one card from the stock. For the next three columns, press 2, 3, then 4 before dragging. Grab accepts any number from 2 to 9. Double-click each top card to flip it.",
+    "text": "Arrastra una carta del mazo. Para las tres columnas siguientes, pulsa 2, 3 y 4 respectivamente antes de arrastrar. Grab acepta cualquier número del 2 al 9. Haz doble clic en la carta superior de cada columna para darle la vuelta."
   },
   "keep.step3": {
     "en": "Keep it",
@@ -444,8 +448,8 @@
     "text": "Encuéntrala en Tus juegos. Cada partida nueva baraja y reparte tu mesa otra vez."
   },
   "keep.note": {
-    "en": "A kept deal is its shape, not its cards: three face down and one face up on this pile, never the ace of spades. Cards loose on the felt are left out.",
-    "text": "Un reparto guardado es su forma, no sus cartas: tres boca abajo y una boca arriba en este montón, nunca el as de picas. Las cartas sueltas en el tapete quedan fuera."
+    "en": "Keep saves the number of cards in each depot and which way they face. Loose cards stay out of the deal. You play by your own rules.",
+    "text": "Keep guarda cuántas cartas hay en cada depósito y cuáles están boca arriba o boca abajo. Las cartas sueltas quedan fuera del reparto. Tú decides las reglas."
   },
   "keep.make": {
     "en": "Want rules too? Make your own game <span aria-hidden=\"true\">→</span>",
@@ -518,6 +522,10 @@
   "trawl-corral.video": {
     "en": "Trawl + Corral demonstration",
     "text": "Demostración de Trawl + Corral"
+  },
+  "depot.seek": {
+    "en": "Seek through the Mini Klondike demo",
+    "text": "Avanzar o retroceder en la demo de Mini Klondike"
   },
   "depot.video": {
     "en": "Depot mode demonstration",

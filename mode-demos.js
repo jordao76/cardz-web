@@ -18,6 +18,7 @@ const demos = [...document.querySelectorAll('.mode-demo video')].map((video) => 
   video.id = `${video.closest('.mode-demo').id}-video`;
   button.setAttribute('aria-controls', video.id);
   video.after(button);
+  setupTimeline(video, button);
   video.controls = false;
   video.muted = true;
   video.loop = true;
@@ -40,6 +41,36 @@ const demos = [...document.querySelectorAll('.mode-demo video')].map((video) => 
   label();
   return demo;
 });
+
+// The longer walkthrough needs seeking without covering the tool island.
+function setupTimeline(video, play) {
+  const bar = video.parentElement.querySelector('.demo-seek');
+  if (!bar) return;
+  const slider = bar.querySelector('input');
+  const expand = bar.querySelector('button');
+  slider.disabled = true;
+  video.addEventListener('loadedmetadata', () => {
+    slider.max = video.duration;
+    slider.disabled = false;
+  });
+  video.addEventListener('timeupdate', () => { slider.value = video.currentTime; });
+  slider.addEventListener('input', () => { video.currentTime = Number(slider.value); });
+
+  if (document.fullscreenEnabled && video.requestFullscreen) {
+    expand.addEventListener('click', () => {
+      video.requestFullscreen().catch(() => { video.controls = true; });
+    });
+    video.addEventListener('fullscreenchange', () => {
+      video.controls = document.fullscreenElement === video;
+    });
+  } else if (video.webkitEnterFullscreen) {
+    expand.addEventListener('click', () => video.webkitEnterFullscreen());
+  } else {
+    expand.hidden = true;
+  }
+  bar.prepend(play);
+  bar.hidden = false;
+}
 
 function sync(demo) {
   if (demo.enabled && demo.visible && !document.hidden) {

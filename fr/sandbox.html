@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Disposez votre propre table de cartes dans le Sandbox de Cardz. Déplacez les cartes librement, gardez votre disposition et sa donne, et rejouez-la depuis Vos jeux.">
   <meta name="theme-color" content="#100f14">
+  <style>
+    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
+    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
+    @media (max-width: 640px) {
+      .demo-seek input { order: -1; flex-basis: 100%; }
+      .demo-seek:not([hidden]) { justify-content: space-between; }
+    }
+  </style>
   <title>Sandbox — Cardz</title>
   <link rel="icon" href="../assets/cardz-logo.png">
   <link rel="stylesheet" href="../styles.css?v=abf1d9e9">
@@ -289,24 +297,28 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Dépôt</h3></div>
-          <p>Choisissez Dépôt, puis cliquez ou touchez le tapis pour y poser un emplacement sans règles : une pile, une colonne, une rangée ou un éventail. Posez-le sur une pile en désordre et les cartes prennent sa forme. Clic droit sur la puce, ou appui long, pour choisir la forme.</p>
-          <p id="depot-description">Regardez un emplacement en éventail tomber sur une pile en désordre, et chaque carte prendre sa forme.</p>
+          <p>Choisissez Dépôt, puis une forme dans la barre d’outils. Cliquez sur le tapis pour placer chaque dépôt. Les repères vous aident à les aligner. Appuyez sur Échap pour terminer.</p>
+          <p id="depot-description">Suivez la création de Mini Klondike. Enregistrez la donne avec Keep et Cardz ouvre le nouveau jeu avec de nouvelles cartes.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Démonstration du mode Dépôt" aria-describedby="depot-description">
+          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Démonstration du mode Dépôt" aria-describedby="depot-description">
             <source src="../assets/demos/depot.mp4" type="video/mp4">
             <a href="../assets/demos/depot.mp4">Voir la démonstration de Dépôt</a>
           </video>
-          <figcaption>Enregistré dans Cardz · Dépôt</figcaption>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Parcourir la démo de Mini Klondike">
+            <button type="button" class="demo-toggle">Plein écran</button>
+          </div>
+          <figcaption>Mini Klondike · Dépôt, Grab et Keep</figcaption>
         </figure>
       </article>
       <ol class="keep-steps">
-        <li><h3>Faites de la place pour votre jeu</h3><p>Posez un dépôt pour chaque pile dont votre jeu a besoin.</p></li>
-        <li><h3>Distribuez</h3><p>Distribuez-y des cartes depuis la pioche, face visible ou face cachée.</p></li>
+        <li><h3>Faites de la place pour votre jeu</h3><p>Choisissez Pile pour la défausse et les quatre fondations, puis Colonne pour les quatre piles du tableau.</p></li>
+        <li><h3>Distribuez</h3><p>Faites glisser une carte de la pioche. Pour les trois colonnes suivantes, appuyez sur 2, puis 3, puis 4 avant chaque déplacement. Grab accepte les chiffres de 2 à 9. Double-cliquez sur la carte du dessus de chaque colonne pour la retourner.</p></li>
         <li><h3>Gardez-le</h3><p>Choisissez Keep et nommez votre table. Laissez <em>Distribuer les cartes comme elles sont posées</em> coché pour enregistrer aussi la donne.</p></li>
         <li><h3>Revenez jouer</h3><p>Retrouvez-la dans Vos jeux. Chaque nouvelle partie mélange et redistribue votre table.</p></li>
       </ol>
-      <p class="keep-note">Une donne gardée, c'est sa forme, pas ses cartes : trois faces cachées et une face visible sur cette pile, jamais l'as de pique. Les cartes laissées libres sur le tapis n'en font pas partie.</p>
+      <p class="keep-note">Keep enregistre le nombre de cartes de chaque dépôt et leur orientation, face visible ou cachée. Les cartes libres restent hors de la donne. Vous jouez selon vos propres règles.</p>
       <a class="feature-link" href="make-a-game.html">Vous voulez aussi des règles ? Créez votre propre jeu <span aria-hidden="true">→</span></a>
     </section>
     <section class="sandbox-cta"><h2>Que ferez-vous<br>de ce jeu de cartes ?</h2>
@@ -318,6 +330,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>Le solitaire, à votre façon.</p><div><a href="games/">Jeux</a><a href="decks.html">Cartes</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Créer un jeu</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Confidentialité</a><a href="mailto:cardz@roderic.dev">Contact</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="../mode-demos.js?v=863bb74b"></script>
+  <script src="../mode-demos.js?v=22081625"></script>
 </body>
 </html>

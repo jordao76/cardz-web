@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" data-l10n-content="meta.description" content="Arrange your own card table in Cardz Sandbox. Move cards freely, keep your layout and its deal, and play it again from Your games.">
   <meta name="theme-color" content="#100f14">
+  <style>
+    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
+    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
+    @media (max-width: 640px) {
+      .demo-seek input { order: -1; flex-basis: 100%; }
+      .demo-seek:not([hidden]) { justify-content: space-between; }
+    }
+  </style>
   <title data-l10n="meta.title">Sandbox — Cardz</title>
   <link rel="icon" href="assets/cardz-logo.png">
   <link rel="stylesheet" href="styles.css?v=abf1d9e9">
@@ -289,24 +297,28 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title" data-l10n="depot.name">Depot</h3></div>
-          <p data-l10n="depot.text">Choose Depot, then click or tap the felt to stamp a landing spot with no rules: a pile, column, row or fan. Stamp it onto a messy pile and the cards take its shape. Right-click the chip, or press and hold it, to choose the shape.</p>
-          <p id="depot-description" data-l10n="depot.description">Watch a fan-shaped landing spot drop onto a messy pile, and every card take its shape.</p>
+          <p data-l10n="depot.text">Choose Depot and pick a shape from the toolbar. Click the felt to place each depot. The guides help you line them up. Press Esc to finish.</p>
+          <p id="depot-description" data-l10n="depot.description">Watch Mini Klondike take shape. Save the deal with Keep and Cardz opens the new game with fresh cards.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Depot mode demonstration" data-l10n-aria-label="depot.video" aria-describedby="depot-description">
+          <video controls playsinline preload="none" poster="assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Depot mode demonstration" data-l10n-aria-label="depot.video" aria-describedby="depot-description">
             <source src="assets/demos/depot.mp4" type="video/mp4">
             <a href="assets/demos/depot.mp4" data-l10n="depot.fallback">Watch the Depot demonstration</a>
           </video>
-          <figcaption data-l10n="depot.caption">Recorded in Cardz · Depot</figcaption>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Seek through the Mini Klondike demo" data-l10n-aria-label="depot.seek">
+            <button type="button" class="demo-toggle" data-l10n="depot.fullscreen">Full screen</button>
+          </div>
+          <figcaption data-l10n="depot.caption">Mini Klondike · Depot, Grab and Keep</figcaption>
         </figure>
       </article>
       <ol class="keep-steps">
-        <li><h3 data-l10n="keep.step1">Make room for your game</h3><p data-l10n="keep.step1-text">Stamp a depot for each pile your game needs.</p></li>
-        <li><h3 data-l10n="keep.step2">Deal it out</h3><p data-l10n="keep.step2-text">Deal cards from the stock onto them, face up or face down.</p></li>
+        <li><h3 data-l10n="keep.step1">Make room for your game</h3><p data-l10n="keep.step1-text">Use Pile for the waste and four foundations, then Column for the four tableau piles.</p></li>
+        <li><h3 data-l10n="keep.step2">Deal it out</h3><p data-l10n="keep.step2-text">Drag one card from the stock. For the next three columns, press 2, 3, then 4 before dragging. Grab accepts any number from 2 to 9. Double-click each top card to flip it.</p></li>
         <li><h3 data-l10n="keep.step3">Keep it</h3><p data-l10n="keep.step3-text">Choose Keep and name your table. Leave <em>Deal the cards as they lie</em> ticked to save the deal too.</p></li>
         <li><h3 data-l10n="keep.step4">Come back and play</h3><p data-l10n="keep.step4-text">Find it in Your games. Every new game shuffles and deals your table again.</p></li>
       </ol>
-      <p class="keep-note" data-l10n="keep.note">A kept deal is its shape, not its cards: three face down and one face up on this pile, never the ace of spades. Cards loose on the felt are left out.</p>
+      <p class="keep-note" data-l10n="keep.note">Keep saves the number of cards in each depot and which way they face. Loose cards stay out of the deal. You play by your own rules.</p>
       <a class="feature-link" href="make-a-game.html" data-l10n="keep.make">Want rules too? Make your own game <span aria-hidden="true">→</span></a>
     </section>
     <section class="sandbox-cta"><h2 data-l10n="cta.heading">What will you<br>do with the deck?</h2>
@@ -318,6 +330,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>Solitaire, your way.</p><div><a href="games/">Games</a><a href="decks.html">Decks</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Make a game</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Privacy</a><a href="mailto:cardz@roderic.dev">Contact</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="mode-demos.js?v=863bb74b"></script>
+  <script src="mode-demos.js?v=22081625"></script>
 </body>
 </html>

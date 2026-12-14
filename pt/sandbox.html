@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Monte sua própria mesa de cartas no Sandbox do Cardz. Mova as cartas à vontade, guarde a disposição e sua distribuição, e jogue de novo em Seus jogos.">
   <meta name="theme-color" content="#100f14">
+  <style>
+    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
+    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
+    @media (max-width: 640px) {
+      .demo-seek input { order: -1; flex-basis: 100%; }
+      .demo-seek:not([hidden]) { justify-content: space-between; }
+    }
+  </style>
   <title>Sandbox — Cardz</title>
   <link rel="icon" href="../assets/cardz-logo.png">
   <link rel="stylesheet" href="../styles.css?v=abf1d9e9">
@@ -289,24 +297,28 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Depósito</h3></div>
-          <p>Escolha Depósito e clique ou toque no feltro para criar um lugar de pouso sem regras: uma pilha, coluna, linha ou leque. Coloque-o sobre uma pilha bagunçada e as cartas tomam a forma dele. Clique com o botão direito no chip, ou mantenha-o pressionado, para escolher a forma.</p>
-          <p id="depot-description">Veja um lugar de pouso em leque cair sobre uma pilha bagunçada, e cada carta tomar a forma dele.</p>
+          <p>Escolha Depósito e selecione uma forma na barra de ferramentas. Clique no feltro para colocar cada depósito. As guias ajudam a alinhá-los. Pressione Esc para terminar.</p>
+          <p id="depot-description">Veja como criar o Mini Klondike. Salve a distribuição com Keep e o Cardz abre o novo jogo com outras cartas.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Demonstração do modo Depósito" aria-describedby="depot-description">
+          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Demonstração do modo Depósito" aria-describedby="depot-description">
             <source src="../assets/demos/depot.mp4" type="video/mp4">
             <a href="../assets/demos/depot.mp4">Assista à demonstração do Depósito</a>
           </video>
-          <figcaption>Gravado no Cardz · Depósito</figcaption>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Avançar ou retroceder na demonstração de Mini Klondike">
+            <button type="button" class="demo-toggle">Tela cheia</button>
+          </div>
+          <figcaption>Mini Klondike · Depósito, Grab e Keep</figcaption>
         </figure>
       </article>
       <ol class="keep-steps">
-        <li><h3>Abra espaço para o seu jogo</h3><p>Crie um depósito para cada pilha de que o seu jogo precisa.</p></li>
-        <li><h3>Distribua as cartas</h3><p>Distribua cartas do monte sobre eles, viradas para cima ou para baixo.</p></li>
+        <li><h3>Abra espaço para o seu jogo</h3><p>Use Pilha para o descarte e as quatro fundações, depois Coluna para as quatro pilhas do tabuleiro.</p></li>
+        <li><h3>Distribua as cartas</h3><p>Arraste uma carta do monte. Para as próximas três colunas, pressione 2, 3 e 4, respectivamente, antes de arrastar. Grab aceita qualquer número de 2 a 9. Clique duas vezes na carta de cima de cada coluna para virá-la.</p></li>
         <li><h3>Guarde</h3><p>Escolha Keep e dê um nome à sua mesa. Deixe <em>Distribuir as cartas como estão</em> marcado para salvar a distribuição também.</p></li>
         <li><h3>Volte e jogue</h3><p>Encontre-a em Seus jogos. Cada nova partida embaralha e distribui sua mesa de novo.</p></li>
       </ol>
-      <p class="keep-note">Uma distribuição guardada é a sua forma, não as suas cartas: três viradas para baixo e uma para cima nesta pilha, nunca o ás de espadas. Cartas soltas no feltro ficam de fora.</p>
+      <p class="keep-note">Keep salva a quantidade de cartas em cada depósito e quais ficam viradas para cima ou para baixo. As cartas soltas ficam fora da distribuição. Você decide as regras.</p>
       <a class="feature-link" href="make-a-game.html">Quer regras também? Crie seu próprio jogo <span aria-hidden="true">→</span></a>
     </section>
     <section class="sandbox-cta"><h2>O que você vai<br>fazer com o baralho?</h2>
@@ -318,6 +330,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>Paciência do seu jeito.</p><div><a href="games/">Jogos</a><a href="decks.html">Baralhos</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Crie um jogo</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Privacidade</a><a href="mailto:cardz@roderic.dev">Contato</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="../mode-demos.js?v=863bb74b"></script>
+  <script src="../mode-demos.js?v=22081625"></script>
 </body>
 </html>

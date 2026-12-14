@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Monta tu propia mesa de cartas en el Sandbox de Cardz. Mueve las cartas libremente, guarda tu disposición y su reparto, y vuelve a jugarla desde Tus juegos.">
   <meta name="theme-color" content="#100f14">
+  <style>
+    .demo-seek:not([hidden]) { display: flex; align-items: center; gap: 0 .75rem; flex-wrap: wrap; }
+    .demo-seek input { flex: 1 1 8rem; min-width: 5rem; accent-color: var(--ivory); margin-top: .6rem; }
+    @media (max-width: 640px) {
+      .demo-seek input { order: -1; flex-basis: 100%; }
+      .demo-seek:not([hidden]) { justify-content: space-between; }
+    }
+  </style>
   <title>Sandbox — Cardz</title>
   <link rel="icon" href="../assets/cardz-logo.png">
   <link rel="stylesheet" href="../styles.css?v=abf1d9e9">
@@ -289,24 +297,28 @@
       <article class="mode-demo" id="depot-demo" aria-labelledby="depot-title">
         <div class="mode-demo-copy">
           <div class="mode-top"><span class="mode-key" aria-hidden="true">P</span><h3 id="depot-title">Depósito</h3></div>
-          <p>Elige Depósito y haz clic o toca el tapete para crear un lugar de destino sin reglas: una pila, columna, fila o abanico. Ponlo sobre un montón desordenado y las cartas toman su forma. Haz clic derecho en el chip, o mantenlo pulsado, para elegir la forma.</p>
-          <p id="depot-description">Mira cómo un lugar de destino en abanico cae sobre un montón desordenado, y cada carta toma su forma.</p>
+          <p>Elige Depósito y selecciona una forma en la barra de herramientas. Haz clic en el tapete para colocar cada depósito. Las guías te ayudan a alinearlos. Pulsa Esc para terminar.</p>
+          <p id="depot-description">Mira cómo se crea Mini Klondike. Guarda el reparto con Keep y Cardz abre el juego nuevo con otras cartas.</p>
         </div>
         <figure class="mode-demo-film">
-          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1210" height="500" aria-label="Demostración del modo Depósito" aria-describedby="depot-description">
+          <video controls playsinline preload="none" poster="../assets/demos/depot-poster.webp" width="1650" height="1104" aria-label="Demostración del modo Depósito" aria-describedby="depot-description">
             <source src="../assets/demos/depot.mp4" type="video/mp4">
             <a href="../assets/demos/depot.mp4">Ver la demostración de Depósito</a>
           </video>
-          <figcaption>Grabado en Cardz · Depósito</figcaption>
+          <div class="demo-seek" hidden>
+            <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Avanzar o retroceder en la demo de Mini Klondike">
+            <button type="button" class="demo-toggle">Pantalla completa</button>
+          </div>
+          <figcaption>Mini Klondike · Depósito, Grab y Keep</figcaption>
         </figure>
       </article>
       <ol class="keep-steps">
-        <li><h3>Haz sitio para tu juego</h3><p>Crea un depósito para cada montón que necesite tu juego.</p></li>
-        <li><h3>Reparte</h3><p>Reparte cartas del mazo sobre ellos, boca arriba o boca abajo.</p></li>
+        <li><h3>Haz sitio para tu juego</h3><p>Usa Pila para el descarte y las cuatro bases, y Columna para las cuatro pilas del tablero.</p></li>
+        <li><h3>Reparte</h3><p>Arrastra una carta del mazo. Para las tres columnas siguientes, pulsa 2, 3 y 4 respectivamente antes de arrastrar. Grab acepta cualquier número del 2 al 9. Haz doble clic en la carta superior de cada columna para darle la vuelta.</p></li>
         <li><h3>Guárdalo</h3><p>Elige Keep y ponle nombre a tu mesa. Deja marcada <em>Repartir las cartas como están</em> para guardar también el reparto.</p></li>
         <li><h3>Vuelve y juega</h3><p>Encuéntrala en Tus juegos. Cada partida nueva baraja y reparte tu mesa otra vez.</p></li>
       </ol>
-      <p class="keep-note">Un reparto guardado es su forma, no sus cartas: tres boca abajo y una boca arriba en este montón, nunca el as de picas. Las cartas sueltas en el tapete quedan fuera.</p>
+      <p class="keep-note">Keep guarda cuántas cartas hay en cada depósito y cuáles están boca arriba o boca abajo. Las cartas sueltas quedan fuera del reparto. Tú decides las reglas.</p>
       <a class="feature-link" href="make-a-game.html">¿También quieres reglas? Crea tu propio juego <span aria-hidden="true">→</span></a>
     </section>
     <section class="sandbox-cta"><h2>¿Qué harás<br>con la baraja?</h2>
@@ -318,6 +330,6 @@
 <!-- build:footer -->
   <footer><a class="brand" href="index.html"><span aria-hidden="true">✣</span> Cardz</a><p>El solitario, a tu manera.</p><div><a href="games/">Juegos</a><a href="decks.html">Barajas</a><a href="sandbox.html">Sandbox</a><a href="make-a-game.html">Crea un juego</a><a href="lite.html">Cardz Lite</a><a href="privacy.html">Privacidad</a><a href="mailto:cardz@roderic.dev">Contacto</a></div><small>© 2026 Cardz</small></footer>
 <!-- /build:footer -->
-  <script src="../mode-demos.js?v=863bb74b"></script>
+  <script src="../mode-demos.js?v=22081625"></script>
 </body>
 </html>
