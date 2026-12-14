@@ -12,19 +12,72 @@
       .demo-seek input { order: -1; flex-basis: 100%; }
       .demo-seek:not([hidden]) { justify-content: space-between; }
     }
-    .mode-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
-    .mode-links div { display: flex; flex-wrap: wrap; gap: 1px; background: var(--slot); border: 1px solid var(--slot); border-radius: .75rem; overflow: hidden; }
-    .mode-links a { flex: auto; padding: .8rem .7rem; text-align: center; background: var(--felt-deep); color: var(--ivory); font-size: .9rem; text-decoration: none; }
-    .mode-links a:hover, .mode-links a:focus-visible { background: var(--card); color: var(--ink); outline-offset: -4px; }
-    .mode-demo, .keep-steps { scroll-margin-top: 1.5rem; }
-    @media (min-width: 641px) and (max-width: 990px) {
-      .mode-links { display: grid; grid-template-columns: 1fr 1fr; }
-      .mode-links div { display: grid; grid-template-columns: repeat(3, 1fr); }
-      .mode-links div:last-child { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+    .mode-links {
+      --rim: color-mix(in srgb, var(--focus) 52%, transparent);
+      display: grid;
+      grid-template-columns: 6fr 6fr 2.4fr;
+      gap: .55rem;
+      margin-top: 1.5rem;
+      padding: .65rem;
+      background: var(--felt-deep);
+      border: 1px solid var(--slot);
+      border-radius: 1.25rem;
+      box-shadow: var(--lift);
     }
-    @media (max-width: 640px) {
-      .mode-links div { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
-      .mode-links div:last-child { grid-template-columns: 1fr 1fr; }
+    .mode-links div {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      padding: .2rem;
+      border: 1px solid var(--slot);
+      border-color: var(--rim);
+      border-radius: .85rem;
+    }
+    .mode-links div:last-child { grid-template-columns: 1fr 1fr; }
+    .mode-links a {
+      position: relative;
+      display: grid;
+      justify-items: center;
+      gap: .35rem;
+      padding: .55rem .15rem;
+      border-radius: .55rem;
+      color: var(--ivory);
+      font: 650 .72rem/1.15 var(--sans);
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .mode-links a + a::before {
+      content: "";
+      position: absolute;
+      inset: .45rem auto .45rem 0;
+      border-left: 1px solid var(--slot);
+    }
+    .mode-links svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .mode-links a:hover, .mode-links a:focus-visible, .mode-links a:active {
+      background: var(--focus);
+      color: var(--felt-deep);
+      outline-offset: 1px;
+    }
+    .mode-demo, .keep-steps { scroll-margin-top: 1.5rem; }
+    @media (min-width: 62rem) and (max-width: 70rem) {
+      .mode-links a { font-size: .68rem; letter-spacing: .04em; }
+    }
+    @media (max-width: 62rem) {
+      .mode-links { grid-template-columns: 1fr 1fr; }
+      .mode-links div { grid-template-columns: repeat(3, 1fr); row-gap: .35rem; }
+      .mode-links div:last-child { grid-column: 1 / -1; }
+      .mode-links a:nth-child(4)::before { display: none; }
+    }
+    @media (max-width: 40rem) {
+      .mode-links { grid-template-columns: 1fr; }
     }
   </style>
   <title>Sandbox — Cardz</title>
@@ -74,24 +127,66 @@
       <h2 id="modes-title">Modos de mesa</h2>
       <nav class="mode-links" aria-labelledby="modes-title">
         <div>
-          <a href="#all-demo">All</a>
-          <a href="#spread-demo">Spread</a>
-          <a href="#order-demo">Order</a>
-          <a href="#fish-demo">Fish</a>
-          <a href="#hand-demo">Hand</a>
-          <a href="#corral-demo">Corral</a>
+          <a href="#all-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#all"></use></svg>
+            <span>All</span>
+          </a>
+          <a href="#spread-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#spread"></use></svg>
+            <span>Spread</span>
+          </a>
+          <a href="#order-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#order"></use></svg>
+            <span>Order</span>
+          </a>
+          <a href="#fish-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#fish"></use></svg>
+            <span>Fish</span>
+          </a>
+          <a href="#hand-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#hand"></use></svg>
+            <span>Hand</span>
+          </a>
+          <a href="#corral-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#corral"></use></svg>
+            <span>Corral</span>
+          </a>
         </div>
         <div>
-          <a href="#grab-demo">Grab</a>
-          <a href="#trawl-demo">Trawl</a>
-          <a href="#rotate-demo">Rotate</a>
-          <a href="#dive-demo">Dive</a>
-          <a href="#shuffle-demo">Shuffle</a>
-          <a href="#orient-demo">Orient</a>
+          <a href="#grab-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#grab"></use></svg>
+            <span>Grab</span>
+          </a>
+          <a href="#trawl-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#trawl"></use></svg>
+            <span>Trawl</span>
+          </a>
+          <a href="#rotate-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#rotate"></use></svg>
+            <span>Rotate</span>
+          </a>
+          <a href="#dive-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#dive"></use></svg>
+            <span>Dive</span>
+          </a>
+          <a href="#shuffle-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#shuffle"></use></svg>
+            <span>Shuffle</span>
+          </a>
+          <a href="#orient-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#orient"></use></svg>
+            <span>Orient</span>
+          </a>
         </div>
         <div>
-          <a href="#depot-demo">Depósito</a>
-          <a href="#keep-steps">Keep</a>
+          <a href="#depot-demo">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#depot"></use></svg>
+            <span>Depósito</span>
+          </a>
+          <a href="#keep-steps">
+            <svg aria-hidden="true" focusable="false"><use href="../assets/tool-island.svg#keep"></use></svg>
+            <span>Keep</span>
+          </a>
         </div>
       </nav>
       <article class="mode-demo" id="all-demo" aria-labelledby="all-title">
