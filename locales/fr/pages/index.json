@@ -64,8 +64,8 @@
     "text": "Toutes les cartes à découvert"
   },
   "tile.freecell.deck": {
-    "en": "Deepfield deck",
-    "text": "Jeu Deepfield"
+    "en": "Whist deck",
+    "text": "Jeu Whist"
   },
   "tile.yukon.text": {
     "en": "Move whole tails at once",
@@ -232,8 +232,8 @@
     "text": "Une pyramide de cartes du jeu égyptien Scarab"
   },
   "tile.freecell.alt": {
-    "en": "FreeCell with the minimal Deepfield deck on a dark table",
-    "text": "FreeCell avec le jeu minimaliste Deepfield sur une table sombre"
+    "en": "FreeCell with the plain English-pattern Whist deck on green baize",
+    "text": "FreeCell avec le jeu Whist, sobre et de portrait anglais, sur un tapis vert"
   },
   "tile.yukon.alt": {
     "en": "Yukon with richly illustrated Filigree cards",

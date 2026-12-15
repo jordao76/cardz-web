@@ -3,7 +3,7 @@
   "entries": [
     { "slug": "klondike", "tagline": "Draw 1 & Draw 3 · The timeless original", "capture": { "file": "01-klondike-felthouse.png", "deck": "Felt House" } },
     { "slug": "spider", "tagline": "1, 2 & 4 suits · Eight perfect runs", "capture": { "file": "12-spider-ornamental.png", "deck": "Ornamental" } },
-    { "slug": "freecell", "tagline": "Every card in plain sight", "capture": { "file": "11-freecell-deepfield.png", "deck": "Deepfield" } },
+    { "slug": "freecell", "tagline": "Every card in plain sight", "capture": { "file": "11-freecell-whist.png", "deck": "Whist" } },
     { "slug": "eight-off", "tagline": "Eight cells, and room to think", "capture": { "file": "21-eightoff-monosolid.png", "deck": "Monosolid" } },
     { "slug": "seahaven-towers", "tagline": "Free the Kings first", "capture": { "file": "17-seahaven-filigree.png", "deck": "Filigree" } },
     { "slug": "yukon", "tagline": "Move whole tails at once", "capture": { "file": "08-yukon-filigree.png", "deck": "Filigree" } },

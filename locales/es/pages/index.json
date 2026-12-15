@@ -64,8 +64,8 @@
     "text": "Todas las cartas a la vista"
   },
   "tile.freecell.deck": {
-    "en": "Deepfield deck",
-    "text": "Baraja Deepfield"
+    "en": "Whist deck",
+    "text": "Baraja Whist"
   },
   "tile.yukon.text": {
     "en": "Move whole tails at once",
@@ -232,8 +232,8 @@
     "text": "Una pirámide de cartas de la baraja egipcia Scarab"
   },
   "tile.freecell.alt": {
-    "en": "FreeCell with the minimal Deepfield deck on a dark table",
-    "text": "FreeCell con la baraja minimalista Deepfield sobre una mesa oscura"
+    "en": "FreeCell with the plain English-pattern Whist deck on green baize",
+    "text": "FreeCell con la baraja Whist, sencilla y de patrón inglés, sobre un tapete verde"
   },
   "tile.yukon.alt": {
     "en": "Yukon with richly illustrated Filigree cards",
