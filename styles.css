@@ -53,6 +53,7 @@ figure { margin: 0; }
 .eyebrow { margin: 0 0 .5rem; font: italic .95rem var(--serif); color: var(--soft); }
 .eyebrow > span:empty, .court-band { display: none; }
 .lede { font-size: 1.15rem; color: var(--soft); max-width: 32rem; }
+.decks-pocket { color: var(--soft); max-width: 32rem; margin-top: .4rem; font-size: .95rem; }
 
 /* Header: brand, a row of landing spots, the Store button. */
 .site-header { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; padding: 1.2rem var(--gutter); }
@@ -100,6 +101,11 @@ figure { margin: 0; }
 .table-tile p { margin: 0; }
 .table-tile small, .game-card-facts, .game-card .eyebrow { color: var(--dim); }
 .deck-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+/* The iPhone: three screenshots held upright, in the phone's own rounded corners. */
+.phone-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 15rem)); gap: 2rem 1.5rem; }
+.phone-shot { margin: 0; }
+.phone-shot img { display: block; width: 100%; height: auto; border-radius: 1.6rem; box-shadow: var(--lift); }
+.phone-shot figcaption { margin-top: .8rem; color: var(--soft); font-size: .85rem; }
 .deck-fan { text-decoration: none; }
 .deck-fan img, .deck-card img { filter: drop-shadow(0 12px 18px rgba(0, 0, 0, .4)); }
 .deck-fan span { display: block; margin-top: .8rem; font: 1.25rem var(--serif); }
@@ -269,6 +275,9 @@ code { font-family: "Cascadia Code", Consolas, monospace; font-size: .86em; }
   .site-header .button { margin-left: auto; white-space: nowrap; }
 }
 @media (max-width: 560px) {
+  /* Three phones still fit across, smaller, rather than one tall screen after another. */
+  .phone-strip { gap: .8rem; }
+  .phone-shot img { border-radius: .9rem; }
   /* The brand, the deck picker and the button share the first row. */
   .site-header { column-gap: .6rem; }
   .brand { font-size: 1.35rem; }

@@ -1,6 +1,6 @@
 # Cardz web
 
-The website for Cardz (Windows, the Mac and the iPad) and Cardz Lite (Windows): the home page, the game pages,
+The website for Cardz (Windows, the Mac, the iPhone and the iPad) and Cardz Lite (Windows): the home page, the game pages,
 the deck gallery, Sandbox, Make a game, and the privacy policy.
 
 ## Run locally

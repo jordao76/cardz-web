@@ -368,7 +368,11 @@
     "text": "Télécharger dans le Mac App Store"
   },
   "badge.ipad": {
-    "en": "Download on the App Store",
-    "text": "Télécharger dans l'App Store"
+    "en": "Download on the App Store for iPhone and iPad",
+    "text": "Télécharger dans l'App Store pour iPhone et iPad"
+  },
+  "decks.pocket": {
+    "en": "On an iPhone, most decks play in a pocket version, redrawn to read at a phone's size.",
+    "text": "Sur iPhone, la plupart des jeux de cartes se jouent dans une version de poche, redessinée pour se lire à la taille d'un téléphone."
   }
 }

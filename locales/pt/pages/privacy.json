@@ -20,8 +20,8 @@
     "text": "Última atualização: 26 de novembro de 2026"
   },
   "intro": {
-    "en": "Cardz and Cardz Lite are single-player card games that run entirely on your device. This policy covers both: Cardz on Windows, the Mac and the iPad, and Cardz Lite on Windows.",
-    "text": "O Cardz e o Cardz Lite são jogos de cartas para um jogador que funcionam inteiramente no seu dispositivo. Esta política vale para os dois: o Cardz no Windows, no Mac e no iPad, e o Cardz Lite no Windows."
+    "en": "Cardz and Cardz Lite are single-player card games that run entirely on your device. This policy covers both: Cardz on Windows, the Mac, the iPhone and the iPad, and Cardz Lite on Windows.",
+    "text": "O Cardz e o Cardz Lite são jogos de cartas para um jogador que funcionam inteiramente no seu dispositivo. Esta política vale para os dois: o Cardz no Windows, no Mac, no iPhone e no iPad, e o Cardz Lite no Windows."
   },
   "collect.heading": {
     "en": "What we collect",
@@ -80,8 +80,8 @@
     "text": "Compras"
   },
   "purchase.text": {
-    "en": "On Windows, Cardz is bought from the Microsoft Store. On the Mac and the iPad, Cardz is free to download and one in-app purchase unlocks the rest, through Apple's App Store; checking or restoring that purchase is also the App Store's doing, not a connection Cardz makes. The store handles the payment and your account with it. We receive no payment details and no personal information from it. Each store's own privacy policy covers its part: <a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft's</a> and <a href=\"https://www.apple.com/legal/privacy/\">Apple's</a>.",
-    "text": "No Windows, o Cardz é comprado na Microsoft Store. No Mac e no iPad, o Cardz é baixado de graça e uma única compra no app libera o resto, pela App Store da Apple; verificar ou restaurar essa compra também fica por conta da App Store, não é uma conexão que o Cardz faz. A loja cuida do pagamento e da sua conta nela. Não recebemos dela nenhum dado de pagamento nem nenhuma informação pessoal. A política de privacidade de cada loja cobre a parte dela: <a href=\"https://privacy.microsoft.com/privacystatement\">a da Microsoft</a> e <a href=\"https://www.apple.com/legal/privacy/\">a da Apple</a>."
+    "en": "On Windows, Cardz is bought from the Microsoft Store. On the Mac, the iPhone and the iPad, Cardz is free to download and one in-app purchase unlocks the rest, through Apple's App Store; checking or restoring that purchase is also the App Store's doing, not a connection Cardz makes. The store handles the payment and your account with it. We receive no payment details and no personal information from it. Each store's own privacy policy covers its part: <a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft's</a> and <a href=\"https://www.apple.com/legal/privacy/\">Apple's</a>.",
+    "text": "No Windows, o Cardz é comprado na Microsoft Store. No Mac, no iPhone e no iPad, o Cardz é baixado de graça e uma única compra no app libera o resto, pela App Store da Apple; verificar ou restaurar essa compra também fica por conta da App Store, não é uma conexão que o Cardz faz. A loja cuida do pagamento e da sua conta nela. Não recebemos dela nenhum dado de pagamento nem nenhuma informação pessoal. A política de privacidade de cada loja cobre a parte dela: <a href=\"https://privacy.microsoft.com/privacystatement\">a da Microsoft</a> e <a href=\"https://www.apple.com/legal/privacy/\">a da Apple</a>."
   },
   "crash.heading": {
     "en": "Crash reports",
@@ -104,8 +104,8 @@
     "text": "Além disso, o Windows pode oferecer o envio de um relatório de diagnóstico ao desenvolvedor pelo sistema padrão de relatórios de integridade da Microsoft Store. Esses relatórios contêm apenas informações técnicas sobre a falha (como o ponto do código onde o erro ocorreu) e nenhum dado pessoal. Eles são regidos pela <a href=\"https://privacy.microsoft.com/privacystatement\">declaração de privacidade da Microsoft</a>."
   },
   "crash.apple": {
-    "en": "On the Mac and the iPad, Cardz does not offer a report of its own. If you have chosen to share analytics with app developers in your device's settings, Apple may pass on to us crash reports, which hold technical crash information only and no personal data. They are governed by <a href=\"https://www.apple.com/legal/privacy/\">Apple's privacy policy</a>.",
-    "text": "No Mac e no iPad, o Cardz não oferece um relatório próprio. Se você escolheu, nos ajustes do seu dispositivo, compartilhar análises com desenvolvedores de apps, a Apple pode nos repassar relatórios de falha, que contêm apenas informações técnicas sobre a falha e nenhum dado pessoal. Eles são regidos pela <a href=\"https://www.apple.com/legal/privacy/\">política de privacidade da Apple</a>."
+    "en": "On the Mac, the iPhone and the iPad, Cardz does not offer a report of its own. If you have chosen to share analytics with app developers in your device's settings, Apple may pass on to us crash reports, which hold technical crash information only and no personal data. They are governed by <a href=\"https://www.apple.com/legal/privacy/\">Apple's privacy policy</a>.",
+    "text": "No Mac, no iPhone e no iPad, o Cardz não oferece um relatório próprio. Se você escolheu, nos ajustes do seu dispositivo, compartilhar análises com desenvolvedores de apps, a Apple pode nos repassar relatórios de falha, que contêm apenas informações técnicas sobre a falha e nenhum dado pessoal. Eles são regidos pela <a href=\"https://www.apple.com/legal/privacy/\">política de privacidade da Apple</a>."
   },
   "children.heading": {
     "en": "Children's privacy",
@@ -132,7 +132,7 @@
     "text": "Dúvidas sobre esta política: <a href=\"mailto:cardz@roderic.dev\">cardz@roderic.dev</a>"
   },
   "meta.description": {
-    "en": "Privacy policy for Cardz on Windows, the Mac and the iPad, and for Cardz Lite.",
-    "text": "Política de privacidade do Cardz no Windows, no Mac e no iPad, e do Cardz Lite."
+    "en": "Privacy policy for Cardz on Windows, the Mac, the iPhone and the iPad, and for Cardz Lite.",
+    "text": "Política de privacidade do Cardz no Windows, no Mac, no iPhone e no iPad, e do Cardz Lite."
   }
 }

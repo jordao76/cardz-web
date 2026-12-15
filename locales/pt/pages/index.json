@@ -8,8 +8,8 @@
     "text": "Pular para o conteúdo"
   },
   "hero.eyebrow": {
-    "en": "Solitaire for Windows, Mac and iPad",
-    "text": "Paciência para Windows, Mac e iPad"
+    "en": "Solitaire for Windows, Mac, iPhone and iPad",
+    "text": "Paciência para Windows, Mac, iPhone e iPad"
   },
   "hero.heading": {
     "en": "Solitaire.<br><em>Your way.</em>",
@@ -20,8 +20,8 @@
     "text": "Jogue os clássicos seguindo as regras, desligue as regras quando quiser, ou comece somente com um baralho e invente um jogo só seu."
   },
   "hero.free": {
-    "en": "Free to start on the Mac and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
-    "text": "Grátis para começar no Mac e no iPad. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
+    "en": "Free to start on the Mac, the iPhone and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
+    "text": "Grátis para começar no Mac, no iPhone e no iPad. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
   },
   "hero.no-ads": {
     "en": "No ads",
@@ -196,24 +196,24 @@
     "text": "Dê as cartas.<br><em>A mesa é sua.</em>"
   },
   "final.free": {
-    "en": "On the Mac and the iPad, Cardz is free to start: the seven games of Cardz Lite, and one purchase unlocks the rest. On the App Store, look for Cardz Solitaire. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
-    "text": "No Mac e no iPad, o Cardz é grátis para começar: os sete jogos do Cardz Lite, e uma única compra libera o resto. Na App Store, procure por Cardz Solitaire. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
+    "en": "On the Mac, the iPhone and the iPad, Cardz is free to start: the seven games of Cardz Lite, and one purchase unlocks the rest. On the App Store, look for Cardz Solitaire. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
+    "text": "No Mac, no iPhone e no iPad, o Cardz é grátis para começar: os sete jogos do Cardz Lite, e uma única compra libera o resto. Na App Store, procure por Cardz Solitaire. No Windows, <a href=\"lite.html\">experimente o Cardz Lite, grátis</a>."
   },
   "final.platforms": {
-    "en": "Windows 10 and 11 · macOS 15 and later · iPadOS 17 and later",
-    "text": "Windows 10 e 11 · macOS 15 ou posterior · iPadOS 17 ou posterior"
+    "en": "Windows 10 and 11 · macOS 15 and later · iOS and iPadOS 17 and later",
+    "text": "Windows 10 e 11 · macOS 15 ou posterior · iOS e iPadOS 17 ou posterior"
   },
   "meta.description": {
-    "en": "Cardz is a solitaire collection for Windows, the Mac and the iPad. Play the classics by the book, switch the rules off, or make a game of your own. No ads, no accounts, fully offline.",
-    "text": "O Cardz é uma coleção de jogos de paciência para Windows, Mac e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu. Sem anúncios, sem contas, totalmente offline."
+    "en": "Cardz is a solitaire collection for Windows, the Mac, the iPhone and the iPad. Play the classics by the book, switch the rules off, or make a game of your own. No ads, no accounts, fully offline.",
+    "text": "O Cardz é uma coleção de jogos de paciência para Windows, Mac, iPhone e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu. Sem anúncios, sem contas, totalmente offline."
   },
   "meta.og-title": {
     "en": "Cardz — Solitaire, your way",
     "text": "Cardz — Paciência do seu jeito"
   },
   "meta.og-description": {
-    "en": "A solitaire collection for Windows, the Mac and the iPad. Play the classics by the book, switch the rules off, or make a game of your own.",
-    "text": "Uma coleção de jogos de paciência para Windows, Mac e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu."
+    "en": "A solitaire collection for Windows, the Mac, the iPhone and the iPad. Play the classics by the book, switch the rules off, or make a game of your own.",
+    "text": "Uma coleção de jogos de paciência para Windows, Mac, iPhone e iPad. Jogue os clássicos seguindo as regras, desligue as regras ou crie um jogo seu."
   },
   "hero.qualities": {
     "en": "Product qualities",
@@ -274,5 +274,29 @@
   "sandbox.alt": {
     "en": "Sandbox with Monosolid cards arranged in columns and a fan, empty landing spots, and the table tools open",
     "text": "O Sandbox com as cartas do baralho Monosolid dispostas em colunas e em leque, espaços vazios e as ferramentas da mesa abertas"
+  },
+  "iphone.eyebrow": {
+    "en": "iPhone",
+    "text": "iPhone"
+  },
+  "iphone.heading": {
+    "en": "In your pocket.",
+    "text": "No seu bolso."
+  },
+  "iphone.lede": {
+    "en": "Held upright, nearly thirty games lay out for the phone, and turn with it. Most decks have a pocket version, redrawn to read at a phone's size.",
+    "text": "Com o celular em pé, quase trinta jogos se arrumam para a tela, e giram junto com ele. A maioria dos baralhos tem uma versão de bolso, redesenhada para ser lida no tamanho de um celular."
+  },
+  "iphone.klondike.alt": {
+    "en": "Klondike mid-game on an iPhone, with the pocket version of the Whist deck",
+    "text": "Klondike no meio da partida em um iPhone, com a versão de bolso do baralho Whist"
+  },
+  "iphone.crazy-quilt.alt": {
+    "en": "Crazy Quilt turned upright on an iPhone, with Valhalla cards",
+    "text": "Crazy Quilt em pé em um iPhone, com as cartas do baralho Valhalla"
+  },
+  "iphone.la-belle-lucie.alt": {
+    "en": "La Belle Lucie on an iPhone, its fans in three columns, with Olympus cards",
+    "text": "La Belle Lucie em um iPhone, com seus leques em três colunas e as cartas do baralho Olympus"
   }
 }

@@ -29,8 +29,9 @@ import { LOCALES, NEUTRAL, Catalog, localizePage, pagePath } from "./i18n.mjs";
 const root = dirname(fileURLToPath(import.meta.url));
 const STORE = "https://apps.microsoft.com/detail/9N96G6H34XCT";
 const LITE_STORE = "https://apps.microsoft.com/detail/9PL2LZN8H36G";
-// One App Store record for the Mac and the iPad; `platform` opens the page on that
-// device's listing.
+// One App Store record for the Mac, the iPhone and the iPad; `platform` opens the page
+// on that device's listing. The App Store badge carries none, so Apple opens the
+// listing for the device the visitor is on.
 const APP_STORE = "https://apps.apple.com/app/id6837759947";
 const SITE = "https://cardz.roderic.dev/";
 
@@ -42,13 +43,15 @@ const HAND_WRITTEN = ["index", "lite", "sandbox", "make-a-game", "privacy"];
 // The one navigation every page wears, generated or hand-written. Home is the brand
 // link, and Privacy and Contact sit in the footer. Labels are English; s() gives
 // them in the page's language.
+// The header's row: the site's pages, in the home page's order. Cardz Lite is in the
+// footer and in the pages that mention it, not in the header (FOOTER).
 const NAV = [
   ["games", "games/", "Games"],
-  ["decks", "decks.html", "Decks"],
   ["sandbox", "sandbox.html", "Sandbox"],
+  ["decks", "decks.html", "Decks"],
   ["make-a-game", "make-a-game.html", "Make a game"],
-  ["lite", "lite.html", "Cardz Lite"],
 ];
+const FOOTER = [...NAV, ["lite", "lite.html", "Cardz Lite"]];
 
 // ---------------------------------------------------------------- data
 
@@ -164,7 +167,7 @@ function badge(file) {
 
 /**
  * Where to get the app, as the stores' own badges in the language being built:
- * the Microsoft Store for Windows, the App Store for the Mac and the iPad. Apple and
+ * the Microsoft Store for Windows, the App Store for the Mac, the iPhone and the iPad. Apple and
  * Microsoft ask for their badge art, not a button of our own. Cardz Lite is Windows
  * alone, so its page passes `apple: false` and its own Store page.
  */
@@ -175,7 +178,7 @@ function storeBadges(root, { microsoft = STORE, apple = true } = {}) {
   if (apple)
     links.push(
       `<a href="${APP_STORE}?platform=mac">${img("mac-app-store", s("badge.mac", "Download on the Mac App Store"))}</a>`,
-      `<a href="${APP_STORE}?platform=ipad">${img("app-store", s("badge.ipad", "Download on the App Store"))}</a>`
+      `<a href="${APP_STORE}">${img("app-store", s("badge.ipad", "Download on the App Store for iPhone and iPad"))}</a>`
     );
   return `<div class="store-badges">${links.join("")}</div>`;
 }
@@ -520,7 +523,7 @@ ${alternates ? `${alternates}\n` : ""}${`${scriptStrings}${offers}${languageScri
         : `<a class="button button-small" href="${link("index.html")}#get">${s("header.get", "Get Cardz")}</a>`
     }
   </header>`,
-    footer: `  <footer><a class="brand" href="${link("index.html")}"><span aria-hidden="true">✣</span> Cardz</a><p>${s("footer.tagline", "Solitaire, your way.")}</p><div>${NAV.map(
+    footer: `  <footer><a class="brand" href="${link("index.html")}"><span aria-hidden="true">✣</span> Cardz</a><p>${s("footer.tagline", "Solitaire, your way.")}</p><div>${FOOTER.map(
       ([slug, href, label]) => `<a href="${link(href)}">${s(`nav.${slug}`, label)}</a>`
     ).join("")}<a href="${link("privacy.html")}">${s("footer.privacy", "Privacy")}</a><a href="mailto:cardz@roderic.dev">${s("footer.contact", "Contact")}</a></div><small>© 2026 Cardz</small></footer>`,
   };
@@ -858,6 +861,7 @@ ${header("decks")}
       <p class="eyebrow"><span></span> ${s("nav.decks", "Decks")}</p>
       <h1>${s("decks.heading", "Change the deck.<br><em>Change the table.</em>")}</h1>
       <p class="lede">${s("decks.lede", "Switch at any time, even mid-game.")}</p>
+      <p class="decks-pocket">${s("decks.pocket", "On an iPhone, most decks play in a pocket version, redrawn to read at a phone's size.")}</p>
     </header>
     <section class="deck-grid" aria-label="${s("decks.grid", "Illustrated decks")}">
 ${cards}
