@@ -16,8 +16,8 @@
     "text": "El solitario.<br><em>A tu manera.</em>"
   },
   "hero.lede": {
-    "en": "Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
-    "text": "Juega los clásicos según las reglas, desactiva las reglas cuando quieras, o empieza con una baraja sin más e inventa un juego tuyo."
+    "en": "Cardz is a different kind of solitaire. Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
+    "text": "Cardz es un solitario distinto. Juega los clásicos según las reglas, desactiva las reglas cuando quieras, o empieza con una baraja sin más e inventa un juego tuyo."
   },
   "hero.free": {
     "en": "Free to start on the Mac, the iPhone and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
@@ -48,8 +48,8 @@
     "text": "Juegos"
   },
   "games.heading": {
-    "en": "More than forty games.",
-    "text": "Más de cuarenta juegos."
+    "en": "More than fifty games.",
+    "text": "Más de cincuenta juegos."
   },
   "tile.pyramid.text": {
     "en": "Pairs add up to thirteen",
@@ -128,8 +128,8 @@
     "text": "Una baraja.<br><em>Ninguna regla.</em>"
   },
   "sandbox.lede": {
-    "en": "A table and a deck. Move cards anywhere and make up a game as you go.",
-    "text": "Una mesa y una baraja. Mueve las cartas a donde quieras e inventa un juego sobre la marcha."
+    "en": "Sandbox is the heart of Cardz: just a table and a deck. Move cards anywhere and make up a game as you go.",
+    "text": "El Sandbox es el corazón de Cardz: solo una mesa y una baraja. Mueve las cartas a donde quieras e inventa un juego sobre la marcha."
   },
   "sandbox.modes": {
     "en": "Thirteen table modes",
@@ -298,5 +298,9 @@
   "iphone.la-belle-lucie.alt": {
     "en": "La Belle Lucie on an iPhone, its fans in three columns, with Olympus cards",
     "text": "La Belle Lucie en un iPhone, con sus abanicos en tres columnas y las cartas de la baraja Olympus"
+  },
+  "games.lede": {
+    "en": "From Klondike, Spider and FreeCell to forgotten favourites from the old patience books, and some interesting finds.",
+    "text": "De Klondike, Spider y FreeCell a favoritos olvidados de los viejos libros de solitarios, y algunos hallazgos interesantes."
   }
 }

@@ -16,8 +16,8 @@
     "text": "Le solitaire.<br><em>À votre façon.</em>"
   },
   "hero.lede": {
-    "en": "Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
-    "text": "Jouez les classiques dans les règles, désactivez les règles quand l'envie vous prend, ou partez d'un jeu de cartes nu et inventez votre propre jeu."
+    "en": "Cardz is a different kind of solitaire. Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
+    "text": "Cardz est un solitaire pas comme les autres. Jouez les classiques dans les règles, désactivez les règles quand l'envie vous prend, ou partez d'un jeu de cartes nu et inventez votre propre jeu."
   },
   "hero.free": {
     "en": "Free to start on the Mac, the iPhone and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
@@ -48,8 +48,8 @@
     "text": "Jeux"
   },
   "games.heading": {
-    "en": "More than forty games.",
-    "text": "Plus de quarante jeux."
+    "en": "More than fifty games.",
+    "text": "Plus de cinquante jeux."
   },
   "tile.pyramid.text": {
     "en": "Pairs add up to thirteen",
@@ -128,8 +128,8 @@
     "text": "Un jeu de cartes.<br><em>Aucune règle.</em>"
   },
   "sandbox.lede": {
-    "en": "A table and a deck. Move cards anywhere and make up a game as you go.",
-    "text": "Une table et un jeu de cartes. Posez les cartes où vous voulez et inventez un jeu au fil de la partie."
+    "en": "Sandbox is the heart of Cardz: just a table and a deck. Move cards anywhere and make up a game as you go.",
+    "text": "Le Sandbox est le cœur de Cardz : juste une table et un jeu de cartes. Posez les cartes où vous voulez et inventez un jeu au fil de la partie."
   },
   "sandbox.modes": {
     "en": "Thirteen table modes",
@@ -298,5 +298,9 @@
   "iphone.la-belle-lucie.alt": {
     "en": "La Belle Lucie on an iPhone, its fans in three columns, with Olympus cards",
     "text": "La Belle Lucie sur un iPhone, ses éventails sur trois colonnes, avec les cartes du jeu Olympus"
+  },
+  "games.lede": {
+    "en": "From Klondike, Spider and FreeCell to forgotten favourites from the old patience books, and some interesting finds.",
+    "text": "De Klondike, Spider et FreeCell aux favoris oubliés des vieux recueils de patiences, et quelques trouvailles intéressantes."
   }
 }

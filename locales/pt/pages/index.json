@@ -16,8 +16,8 @@
     "text": "Paciência.<br><em>Do seu jeito.</em>"
   },
   "hero.lede": {
-    "en": "Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
-    "text": "Jogue os clássicos seguindo as regras, desligue as regras quando quiser, ou comece somente com um baralho e invente um jogo só seu."
+    "en": "Cardz is a different kind of solitaire. Play the classics by the book, switch the rules off when you want to, or start from a bare deck and make up a game of your own.",
+    "text": "O Cardz é um jogo de paciência diferente. Jogue os clássicos seguindo as regras, desligue as regras quando quiser, ou comece somente com um baralho e invente um jogo só seu."
   },
   "hero.free": {
     "en": "Free to start on the Mac, the iPhone and the iPad. On Windows, <a href=\"lite.html\">try Cardz Lite, free</a>.",
@@ -48,8 +48,8 @@
     "text": "Jogos"
   },
   "games.heading": {
-    "en": "More than forty games.",
-    "text": "Mais de quarenta jogos."
+    "en": "More than fifty games.",
+    "text": "Mais de cinquenta jogos."
   },
   "tile.pyramid.text": {
     "en": "Pairs add up to thirteen",
@@ -128,8 +128,8 @@
     "text": "Um baralho.<br><em>Nenhuma regra.</em>"
   },
   "sandbox.lede": {
-    "en": "A table and a deck. Move cards anywhere and make up a game as you go.",
-    "text": "Uma mesa e um baralho. Mova as cartas para onde quiser e invente um jogo enquanto joga."
+    "en": "Sandbox is the heart of Cardz: just a table and a deck. Move cards anywhere and make up a game as you go.",
+    "text": "O Sandbox é o coração do Cardz: só uma mesa e um baralho. Mova as cartas para onde quiser e invente um jogo enquanto joga."
   },
   "sandbox.modes": {
     "en": "Thirteen table modes",
@@ -298,5 +298,9 @@
   "iphone.la-belle-lucie.alt": {
     "en": "La Belle Lucie on an iPhone, its fans in three columns, with Olympus cards",
     "text": "La Belle Lucie em um iPhone, com seus leques em três colunas e as cartas do baralho Olympus"
+  },
+  "games.lede": {
+    "en": "From Klondike, Spider and FreeCell to forgotten favourites from the old patience books, and some interesting finds.",
+    "text": "De Klondike, Spider e FreeCell a favoritos esquecidos dos velhos livros de paciência, e algumas descobertas interessantes."
   }
 }
