@@ -12,8 +12,8 @@
     "text": "Paciência.<br><em>Grátis.</em>"
   },
   "hero.lede": {
-    "en": "Cardz Lite is the free edition of Cardz for Windows: seven solitaire games and six decks, with hints, scores and statistics.",
-    "text": "O Cardz Lite é a edição gratuita do Cardz para Windows: sete jogos de paciência e seis baralhos, com dicas, pontuações e estatísticas."
+    "en": "Cardz Lite is the free edition of Cardz for Windows: seven solitaire games and seven decks, with hints, scores and statistics.",
+    "text": "O Cardz Lite é a edição gratuita do Cardz para Windows: sete jogos de paciência e sete baralhos, com dicas, pontuações e estatísticas."
   },
   "hero.games": {
     "en": "See the games <span aria-hidden=\"true\">↓</span>",
@@ -124,12 +124,12 @@
     "text": "Partidas, vitórias, derrotas e sequências de cada jogo. Klondike, Spider, Golf, Tri Peaks e Pyramid pontuam cada partida."
   },
   "details.decks": {
-    "en": "Six decks",
-    "text": "Seis baralhos"
+    "en": "Seven decks",
+    "text": "Sete baralhos"
   },
   "details.decks-text": {
-    "en": "Felt House, Scarab, Neon and Monosolid, plus a high-contrast deck and a colourblind-friendly one.",
-    "text": "Felt House, Scarab, Neon e Monosolid, além de um baralho de alto contraste e um adequado para daltônicos."
+    "en": "Felt House, Whist, Scarab, Neon and Monosolid, plus a high-contrast deck and a colourblind-friendly one.",
+    "text": "Felt House, Whist, Scarab, Neon e Monosolid, além de um baralho de alto contraste e um adequado para daltônicos."
   },
   "details.saves": {
     "en": "Saves as you play",
@@ -200,8 +200,8 @@
     "text": "Cardz Lite — Paciência grátis para Windows"
   },
   "meta.og-description": {
-    "en": "The free edition of Cardz: seven solitaire games and six decks, with no ads, no accounts and nothing online.",
-    "text": "A edição gratuita do Cardz: sete jogos de paciência e seis baralhos, sem anúncios, sem contas e sem nada online."
+    "en": "The free edition of Cardz: seven solitaire games and seven decks, with no ads, no accounts and nothing online.",
+    "text": "A edição gratuita do Cardz: sete jogos de paciência e sete baralhos, sem anúncios, sem contas e sem nada online."
   },
   "hero.qualities": {
     "en": "Product qualities",

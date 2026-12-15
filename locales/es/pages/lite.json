@@ -12,8 +12,8 @@
     "text": "El solitario.<br><em>Gratis.</em>"
   },
   "hero.lede": {
-    "en": "Cardz Lite is the free edition of Cardz for Windows: seven solitaire games and six decks, with hints, scores and statistics.",
-    "text": "Cardz Lite es la edición gratuita de Cardz para Windows: siete solitarios y seis barajas, con pistas, puntuaciones y estadísticas."
+    "en": "Cardz Lite is the free edition of Cardz for Windows: seven solitaire games and seven decks, with hints, scores and statistics.",
+    "text": "Cardz Lite es la edición gratuita de Cardz para Windows: siete solitarios y siete barajas, con pistas, puntuaciones y estadísticas."
   },
   "hero.games": {
     "en": "See the games <span aria-hidden=\"true\">↓</span>",
@@ -124,12 +124,12 @@
     "text": "Repartos, victorias, derrotas y rachas de cada juego. Klondike, Spider, Golf, Tri Peaks y Pyramid puntúan cada reparto."
   },
   "details.decks": {
-    "en": "Six decks",
-    "text": "Seis barajas"
+    "en": "Seven decks",
+    "text": "Siete barajas"
   },
   "details.decks-text": {
-    "en": "Felt House, Scarab, Neon and Monosolid, plus a high-contrast deck and a colourblind-friendly one.",
-    "text": "Felt House, Scarab, Neon y Monosolid, además de una baraja de alto contraste y otra apta para daltónicos."
+    "en": "Felt House, Whist, Scarab, Neon and Monosolid, plus a high-contrast deck and a colourblind-friendly one.",
+    "text": "Felt House, Whist, Scarab, Neon y Monosolid, además de una baraja de alto contraste y otra apta para daltónicos."
   },
   "details.saves": {
     "en": "Saves as you play",
@@ -200,8 +200,8 @@
     "text": "Cardz Lite — Solitario gratis para Windows"
   },
   "meta.og-description": {
-    "en": "The free edition of Cardz: seven solitaire games and six decks, with no ads, no accounts and nothing online.",
-    "text": "La edición gratuita de Cardz: siete solitarios y seis barajas, sin anuncios, sin cuentas y sin nada en línea."
+    "en": "The free edition of Cardz: seven solitaire games and seven decks, with no ads, no accounts and nothing online.",
+    "text": "La edición gratuita de Cardz: siete solitarios y siete barajas, sin anuncios, sin cuentas y sin nada en línea."
   },
   "hero.qualities": {
     "en": "Product qualities",
