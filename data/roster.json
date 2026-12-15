@@ -48,13 +48,13 @@
     { "slug": "baroness", "tagline": "Pairs to thirteen, Kings alone", "capture": { "file": "48-baroness-scarab.png", "deck": "Scarab" } },
     { "slug": "captive-queens", "tagline": "Fives down, Sixes up, round a court of Queens", "capture": { "file": "49-captivequeens-herbarium.png", "deck": "Herbarium" } },
     { "slug": "faerie-queen", "tagline": "Every card dealt onto the newest King", "capture": { "file": "50-faeriequeen-ornamental.png", "deck": "Ornamental" } },
-    { "slug": "mount-olympus", "tagline": "A mountain of Aces and Twos, climbing by twos" },
+    { "slug": "mount-olympus", "tagline": "A mountain of Aces and Twos, climbing by twos", "capture": { "file": "51-mountolympus-olympus.png", "deck": "Olympus" } },
     { "slug": "penguin", "tagline": "The beak picks the rank every foundation starts from", "capture": { "file": "53-penguin-neon.png", "deck": "Neon" } },
-    { "slug": "braid", "tagline": "Twenty cards braided down the middle", "capture": { "file": "52-braid-frightnight.png", "deck": "Fright Night" } },
-    { "slug": "saratoga", "tagline": "Draw 1 & Draw 3 · Klondike with nothing hidden" },
-    { "slug": "terrace", "tagline": "Thirteen on the terrace, and you choose the base" },
-    { "slug": "british-constitution", "tagline": "Climb row by row to the Privy Council" },
-    { "slug": "persian", "tagline": "Two piquet packs, eight columns, two redeals", "new": true },
-    { "slug": "boomerang", "tagline": "Up from the Seven to the Ace, and back down", "new": true }
+    { "slug": "braid", "tagline": "Twenty cards braided down the middle", "capture": { "file": "52-braid-inkandsteel.png", "deck": "Ink and Steel" } },
+    { "slug": "saratoga", "tagline": "Draw 1 & Draw 3 · Klondike with nothing hidden", "capture": { "file": "55-saratoga-mono.png", "deck": "Mono" } },
+    { "slug": "terrace", "tagline": "Thirteen on the terrace, and you choose the base", "capture": { "file": "54-terrace-whist.png", "deck": "Whist" } },
+    { "slug": "british-constitution", "tagline": "Climb row by row to the Privy Council", "capture": { "file": "56-constitution-frightnight.png", "deck": "Fright Night" } },
+    { "slug": "persian", "tagline": "Two piquet packs, eight columns, two redeals", "capture": { "file": "57-persian-inkandsteel.png", "deck": "Ink and Steel" }, "new": true },
+    { "slug": "boomerang", "tagline": "Up from the Seven to the Ace, and back down", "capture": { "file": "58-boomerang-whist.png", "deck": "Whist" }, "new": true }
   ]
 }
