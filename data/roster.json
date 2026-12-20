@@ -9,7 +9,7 @@
     { "slug": "yukon", "tagline": "Move whole tails at once", "capture": { "file": "08-yukon-filigree.png", "deck": "Filigree" } },
     { "slug": "scorpion", "tagline": "Lift a card, buried and all", "capture": { "file": "15-scorpion-dread.png", "deck": "Dread" } },
     { "slug": "forty-thieves", "tagline": "Two decks. No second chances.", "capture": { "file": "13-fortythieves-valhalla.png", "deck": "Valhalla" } },
-    { "slug": "beleaguered-castle", "tagline": "Eight open wings, no stock", "capture": { "file": "22-beleaguered-deepfield.png", "deck": "Deepfield" } },
+    { "slug": "beleaguered-castle", "tagline": "Eight open wings, no stock", "capture": { "file": "22-beleaguered-whist.png", "deck": "Whist" } },
     { "slug": "bisley", "tagline": "Build each suit from both ends", "capture": { "file": "14-bisley-herbarium.png", "deck": "Herbarium" } },
     { "slug": "flower-garden", "tagline": "Reach anywhere in the bouquet", "capture": { "file": "19-flowergarden-olympus.png", "deck": "Olympus" } },
     { "slug": "bakers-dozen", "tagline": "Thirteen columns, Kings sunk first", "capture": { "file": "39-bakersdozen-monosolid.png", "deck": "Monosolid" } },
